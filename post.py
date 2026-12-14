@@ -61,18 +61,22 @@ class Builder:
 
 
 def build(deal: Deal, description: str) -> Builder:
+    """Формат поста: жирний заголовок, опис, рядок з ціною. Без емодзі та хештегів."""
     b = Builder()
-    b.add(TICKET, "custom_emoji", id=os.getenv("EMOJI_TICKET_ID"))
-    b.add(" ").add("Знижка дня —", "bold").add(" ").add(deal.name, "text_link", url=deal.url)
+    head = "Знижка дня — "
+    b.entities.append(("bold", 0, _u16(head + deal.name), {}))
+    b.add(head).add(deal.name, "text_link", url=deal.url)
     if description:
         b.add("\n\n").add(description)
     b.add("\n\n")
-    b.add(POINT, "custom_emoji", id=os.getenv("EMOJI_POINT_ID"))
-    price = f"{deal.new_price}{deal.currency_sign}" if deal.new_price != "0" else "безкоштовно"
-    b.add("Всього за " if deal.new_price != "0" else "Забирай ").add(price, "bold")
+    sign = deal.currency_sign
+    if deal.new_price == "0":
+        b.add("Безкоштовно", "bold")
+    else:
+        b.add(f"{deal.new_price}{sign}", "bold")
+    b.add(f" замість {deal.old_price}{sign}")
     end = ends_text(deal.ends_at)
-    if end:
-        b.add(f" до {end}")
+    b.add(f" до {end}." if end else ".")
     return b
 
 
