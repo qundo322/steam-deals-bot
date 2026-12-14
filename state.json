@@ -1,5 +1,5 @@
 {
- "offset": 150305193,
+ "offset": 150305194,
  "seen": {},
  "pending": {
   "6": {
@@ -1138,73 +1138,165 @@
    "note": null,
    "shot_idx": 0,
    "cover_idx": 2
-  }
- },
- "commands_set": 2,
- "queue": {
-  "613100": {
+  },
+  "40": {
    "deal": {
     "appid": 613100,
     "name": "House Flipper",
     "discount": 90,
     "review_percent": 94,
     "reviews": 45891,
-    "old_price": "",
-    "new_price": "",
+    "old_price": "515",
+    "new_price": "51",
     "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
+    "description": "House Flipper — це унікальний шанс стати уособленням команди ремонтників. Купуйте, ремонтуйте і перебудовуйте домівки. Вдихайте в них нове життя і продавайте з прибутком!",
+    "description_lang_ok": true,
+    "developers": [
+     "Empyrean"
+    ],
+    "genres": [
+     "Бойовики",
+     "Пригоди",
+     "Казуальні ігри",
+     "Інді",
+     "MMO",
+     "Симулятори",
+     "Стратегії"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/ss_66b4628cedb499f8c72661125cc9c800eef17ae1.1920x1080.jpg?t=1796328472",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/ss_3f556347267bfb571fbdba2eca76a83888570682.1920x1080.jpg?t=1796328472",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/ss_47c2f0a7765e97ff531acac0be7481eaf0084d8f.1920x1080.jpg?t=1796328472",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/ss_d60e717912e65c85243393552c96b96efe949d96.1920x1080.jpg?t=1796328472",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/ss_b64845472594e09fe51dec5471d8da6599ec57a4.1920x1080.jpg?t=1796328472",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/ss_7edd1f1c639fd9d0997078d06d3ae54d255c6880.1920x1080.jpg?t=1796328472",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/ss_76bacf38b6c6391b26d47ae9088aa1fd5a8d0165.1920x1080.jpg?t=1796328472",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/ss_48948693e47ab6a31dd663ca1a5d54b5ae8343b4.1920x1080.jpg?t=1796328472",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/ss_caab9e297747fadd8dfd72e7db4a635df0866ec9.1920x1080.jpg?t=1796328472",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/ss_81c7b6394023ca0e8f2db2b001e726c7926a0342.1920x1080.jpg?t=1796328472",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/ss_a2063a86277145a9ec7429b68e824983b7fa095c.1920x1080.jpg?t=1796328472",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/ss_7fa5d0e9ef2805ac926bf2d3bc0f3482249be904.1920x1080.jpg?t=1796328472",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/ss_a020beb1369b9aca13a03a6bf578a04e3046b2b2.1920x1080.jpg?t=1796328472",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/ss_7f0da624d33d7fc40d44c54ebd843f7279099b6d.1920x1080.jpg?t=1796328472",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/ss_1cc28d87420010ab9d579e4480a62cc9f492a383.1920x1080.jpg?t=1796328472",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/ss_b9aaab784fa745c8aa4adfb6cb5a821b4cd87d36.1920x1080.jpg?t=1796328472",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/ss_13b9ba0235eeabe78fc7daf9c4c2326d6050f1f3.1920x1080.jpg?t=1796328472",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/ss_cc86830b7acf055a3aaaf745585dd65a185d8d69.1920x1080.jpg?t=1796328472",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/ss_b8d0758dd7609909228bce6a368cadc6db81e39a.1920x1080.jpg?t=1796328472",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/ss_9dd6120721d0f75eee8c6fa4ff72b83e8882901e.1920x1080.jpg?t=1796328472"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/6cee40fe293f0bab47534e78bcda64487902efc1/header.jpg?t=1796328472"
+    ],
+    "ends_at": 1797530400,
     "kind": "good"
    },
-   "t": 1797287278
+   "description": "Це унікальний симулятор від студії Empyrean, де ви зможете купувати занедбані домівки, самостійно ремонтувати їх, переплановувати простір та продавати з вигодою.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
   },
-  "204450": {
+  "41": {
    "deal": {
     "appid": 204450,
     "name": "Call of Juarez: Gunslinger",
     "discount": 90,
     "review_percent": 94,
     "reviews": 10346,
-    "old_price": "",
-    "new_price": "",
+    "old_price": "390",
+    "new_price": "39",
     "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
+    "description": "З курявою в золотих копальнях і брудом у салунах гра Call of Juarez® Gunslinger віддає шану байкам і оповідкам Дикого Заходу. На вас чекає епічний і кривавий шлях безжального мисливця за головами, який вистежує найсумнозвісніших злочинців Заходу.",
+    "description_lang_ok": true,
+    "developers": [
+     "Techland"
+    ],
+    "genres": [
+     "Бойовики"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/204450/ss_14c9773f4d27f7111bf4588c7038a9a078224c66.1920x1080.jpg?t=1794323968",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/204450/ss_d511184b414b2d8a1613902d63bf110bc8b8f14a.1920x1080.jpg?t=1794323968",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/204450/ss_54676713ef6ce46bfb7cedc448945d7f2128360c.1920x1080.jpg?t=1794323968",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/204450/ss_3b93b09720a9073d63ea0dc92a71b7ddb4067e7d.1920x1080.jpg?t=1794323968",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/204450/ss_dc932e0a5e497bb2f3e3ce48eb0469e3e6d84ebf.1920x1080.jpg?t=1794323968",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/204450/ss_9d39feeade858a2fdf07ac804156f11fa66a9505.1920x1080.jpg?t=1794323968",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/204450/ss_4727912127cf95130b1593bef261fe846f013ebc.1920x1080.jpg?t=1794323968",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/204450/ss_f908ddb6fa5f1715e3cc1b3721e2908664e7f65c.1920x1080.jpg?t=1794323968",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/204450/ss_4cf16feec62d432aebd1c46469c50e9ec935510d.1920x1080.jpg?t=1794323968",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/204450/ss_0fd110e797f1f507d16d8e21da96b9b4826a7ba3.1920x1080.jpg?t=1794323968"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/204450/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/204450/header.jpg?t=1794323968"
+    ],
+    "ends_at": 1797530400,
     "kind": "good"
    },
-   "t": 1797287278
+   "description": "З курявою в золотих копальнях і брудом у салунах гра Call of Juarez® Gunslinger віддає шану байкам і оповідкам Дикого Заходу.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
   },
-  "254700": {
+  "42": {
    "deal": {
     "appid": 254700,
     "name": "Resident Evil 4 (2005)",
     "discount": 75,
     "review_percent": 93,
     "reviews": 27189,
-    "old_price": "",
-    "new_price": "",
+    "old_price": "649",
+    "new_price": "162",
     "currency_sign": "₴",
-    "description": "",
+    "description": "(Release: 2014) Special agent Leon S. Kennedy is sent on a mission to rescue the U.S. President’s daughter who has been kidnapped.",
     "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
+    "developers": [
+     "Capcom"
+    ],
+    "genres": [
+     "Бойовики",
+     "Пригоди"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/254700/ss_c357417228e56321988362e8bda271b58a840277.1920x1080.jpg?t=1768960618",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/254700/ss_967184a307f57c18fbe140c23eaf137ba26b5282.1920x1080.jpg?t=1768960618",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/254700/ss_82e7509b972bd648bce288c714973a5c3c02ce0b.1920x1080.jpg?t=1768960618",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/254700/ss_a135a701db01338704482c144e0b8d601b489571.1920x1080.jpg?t=1768960618",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/254700/ss_f38fd0468a6bafa40e2b044f5ddd280763353be9.1920x1080.jpg?t=1768960618",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/254700/ss_9ba3d77ccfd65c19aef0e8505acbe871c1b1b2c0.1920x1080.jpg?t=1768960618",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/254700/ss_cc35b277b9aec0eecc5be0147f6d02f4d737a429.1920x1080.jpg?t=1768960618",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/254700/ss_8df8632701d590bc89a713d31cf3c76a6a75eed2.1920x1080.jpg?t=1768960618",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/254700/ss_f2b4d9427106ed821e3d5c677f0e1cde03c6440f.1920x1080.jpg?t=1768960618",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/254700/ss_254ff088257d644c493be6735bc75caf0f8930c7.1920x1080.jpg?t=1768960618",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/254700/ss_086909eb4e53901635bce05de2771c589dbd171e.1920x1080.jpg?t=1768960618",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/254700/ss_36881b4c4856d112276b6466c00c724131462dc3.1920x1080.jpg?t=1768960618",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/254700/ss_626a1a93979a338a192417831fe54ed09fff704f.1920x1080.jpg?t=1768960618",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/254700/ss_5da6bdd607884031440b5e5ea214deaa8a4e6451.1920x1080.jpg?t=1768960618",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/254700/ss_f7cc9be5bc96569cad4072b938d4e6215e52b9ac.1920x1080.jpg?t=1768960618",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/254700/ss_bcdfc9969441c586cc0ae33655bad899d5a5d688.1920x1080.jpg?t=1768960618",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/254700/ss_861fafe49ddfd788eb6fc5a03f7ef408107cac2e.1920x1080.jpg?t=1768960618",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/254700/ss_3a1441f27c301f53d72891324dd0f42d1ca5d964.1920x1080.jpg?t=1768960618",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/254700/ss_8ed85a3fd7d84918d46fe6a649de40c7b30af83e.1920x1080.jpg?t=1768960618"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/254700/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/254700/header.jpg?t=1768960618"
+    ],
+    "ends_at": 1797530400,
     "kind": "good"
    },
-   "t": 1797287278
-  },
+   "description": "Це пригодницький бойовик від Capcom про спецагента Леона Кеннеді, якого відправляють на небезпечне завдання з порятунку викраденої доньки президента США у Resident Evil 4.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
+  }
+ },
+ "commands_set": 2,
+ "queue": {
   "1205450": {
    "deal": {
     "appid": 1205450,
@@ -1776,5 +1868,5 @@
    "discount": 50
   }
  },
- "last_flush": 1797287164
+ "last_flush": 1797287521
 }
