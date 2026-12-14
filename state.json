@@ -875,6 +875,138 @@
    "note": null,
    "shot_idx": 0,
    "cover_idx": 0
+  },
+  "24": {
+   "deal": {
+    "appid": 1424330,
+    "name": "Wobbledogs",
+    "discount": 75,
+    "review_percent": 98,
+    "reviews": 12177,
+    "old_price": "279",
+    "new_price": "69",
+    "currency_sign": "₴",
+    "description": "A 3D pet simulation where you raise your own personal hive of mutating dogs, physically simulated all the way down to their guts! Wobbledogs is a casual and chill sandbox for players of all ages who want to care for their very own virtual pets in a surprising, unique, and stress-free environment.",
+    "description_lang_ok": false,
+    "developers": [
+     "Animal Uprising"
+    ],
+    "genres": [
+     "Казуальні ігри",
+     "Інді",
+     "Симулятори"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1424330/ss_27afbac2ecd090a58e5023659784cdfbcf71ff12.1920x1080.jpg?t=1796811542",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1424330/ss_8769f086355a3e38dc137dfa1138dfa7e06001f1.1920x1080.jpg?t=1796811542",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1424330/ss_b10d95977a5ceb28b639db5eb1cbba35cf388d9b.1920x1080.jpg?t=1796811542",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1424330/ss_2f9d205fb873a69154f7d4daa372f48f8c3fae52.1920x1080.jpg?t=1796811542",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1424330/ss_8e25498e224dcd13298073eac787a22448f5a0ce.1920x1080.jpg?t=1796811542",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1424330/ss_f04e65a7a0708ef03b5de7c6fe362bc2dd2c75b1.1920x1080.jpg?t=1796811542",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1424330/ss_da4c42b5c00121141d7fd9f65f2ea60e66dbba3e.1920x1080.jpg?t=1796811542",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1424330/ss_7c1d0feb4ba10ec0ac38869239c7e4f8f33fc456.1920x1080.jpg?t=1796811542",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1424330/981038d5d7b9e61cd51839a5116d0a97c7c08bc7/ss_981038d5d7b9e61cd51839a5116d0a97c7c08bc7.1920x1080.jpg?t=1796811542",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1424330/d84c673622d76dbb2a4e560befab1ad9e925ff85/ss_d84c673622d76dbb2a4e560befab1ad9e925ff85.1920x1080.jpg?t=1796811542",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1424330/51ac108d263fb040ebb80df200d59a0f7d06811f/ss_51ac108d263fb040ebb80df200d59a0f7d06811f.1920x1080.jpg?t=1796811542",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1424330/bfcd186c867e8f4d03e4bac4f79efb43d3453158/ss_bfcd186c867e8f4d03e4bac4f79efb43d3453158.1920x1080.jpg?t=1796811542"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1424330/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1424330/498b7789bba24acb8c172640e7604eb141d733c3/header_alt_assets_0.jpg?t=1796811542"
+    ],
+    "ends_at": 1797530400
+   },
+   "description": "Це розслаблюючий 3D-симулятор від Animal Uprising про догляд за власними віртуальними тваринами з унікальною системою мутацій та фізичною симуляцією.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
+  },
+  "25": {
+   "deal": {
+    "appid": 681280,
+    "name": "Descenders",
+    "discount": 75,
+    "review_percent": 95,
+    "reviews": 11794,
+    "old_price": "329",
+    "new_price": "82",
+    "currency_sign": "₴",
+    "description": "Descenders is extreme downhill freeriding for the modern era, with procedurally generated worlds, and where mistakes have real consequences. Will you lead your team to glory and become the next legendary Descender?",
+    "description_lang_ok": false,
+    "developers": [
+     "RageSquid"
+    ],
+    "genres": [
+     "Бойовики",
+     "Перегони",
+     "Спорт"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/681280/ss_b7e963fce1b77981b97a0b8d7e4c06ea99a034b6.1920x1080.jpg?t=1764690930",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/681280/ss_cb09687931b1498f1d3be2dd1fa530e1ca948d75.1920x1080.jpg?t=1764690930",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/681280/ss_196726f31de9f543c63360e004d43a14d3cb7cc2.1920x1080.jpg?t=1764690930",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/681280/ss_f36781e202c2e8d6d8e84c0fc58573bd3c6be687.1920x1080.jpg?t=1764690930",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/681280/ss_deb153fca70d3ed5b0d1293227fb91ee088907d9.1920x1080.jpg?t=1764690930",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/681280/ss_6f2f45ca082b16038f584eb435d67dc48c1e9ca0.1920x1080.jpg?t=1764690930",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/681280/ss_d9e15604a133fcc72322e58dab802aaa73ebf7e8.1920x1080.jpg?t=1764690930",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/681280/ss_576e7b2a9ab1e30e20f75328ec8da04484950764.1920x1080.jpg?t=1764690930",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/681280/ss_1181f30337b71335b8dc34bb52025ee7932c3762.1920x1080.jpg?t=1764690930",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/681280/ss_45d7b5ad4b3efc20b4e833a41fafcb25223115f0.1920x1080.jpg?t=1764690930"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/681280/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/681280/header.jpg?t=1764690930"
+    ],
+    "ends_at": 1797530400
+   },
+   "description": "Це екстремальний велосипедний симулятор від RageSquid із процедурно згенерованими трасами, де кожна помилка може стати фатальною для вашої кар'єри гонщика.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
+  },
+  "26": {
+   "deal": {
+    "appid": 787480,
+    "name": "Phoenix Wright: Ace Attorney Trilogy",
+    "discount": 75,
+    "review_percent": 97,
+    "reviews": 10501,
+    "old_price": "999",
+    "new_price": "249",
+    "currency_sign": "₴",
+    "description": "Станьте Фініксом Райтом і відчуйте напруженість судової зали, борючись за порятунок невинних клієнтів. Пройдіть усі 14 епізодів трьох перших ігор у межах одного чудового видання.",
+    "description_lang_ok": true,
+    "developers": [
+     "CAPCOM Co., Ltd."
+    ],
+    "genres": [
+     "Пригоди"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/787480/ss_4d25ad6f263d48f04550c8ed0d4e787e5a1b6080.1920x1080.jpg?t=1768866317",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/787480/04cc6bd6f7fb90e9e94925b6d716896a549d0ca9/ss_04cc6bd6f7fb90e9e94925b6d716896a549d0ca9.1920x1080.jpg?t=1768866317",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/787480/ss_d978b5da2b909c5a9019cd294343f1f7bf3889aa.1920x1080.jpg?t=1768866317",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/787480/9e75d866afef80dcaa4d321539662672e661b04f/ss_9e75d866afef80dcaa4d321539662672e661b04f.1920x1080.jpg?t=1768866317",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/787480/2748d236a13441d7fa6a423c1d40ffa522a4974b/ss_2748d236a13441d7fa6a423c1d40ffa522a4974b.1920x1080.jpg?t=1768866317",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/787480/ss_cd4c805e0024051928647933f0d4b43e5f81763a.1920x1080.jpg?t=1768866317",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/787480/62ee4d6b12f41491b841dae319665ff023a1c98b/ss_62ee4d6b12f41491b841dae319665ff023a1c98b.1920x1080.jpg?t=1768866317",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/787480/186060bc74805d87b7aeb3a6682e275178d8334d/ss_186060bc74805d87b7aeb3a6682e275178d8334d.1920x1080.jpg?t=1768866317",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/787480/bd045a38faa21f460c59fad181386e4a8b9dafa2/ss_bd045a38faa21f460c59fad181386e4a8b9dafa2.1920x1080.jpg?t=1768866317",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/787480/9527117b8dcee01625bfc27e0842ad4ac160513f/ss_9527117b8dcee01625bfc27e0842ad4ac160513f.1920x1080.jpg?t=1768866317"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/787480/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/787480/header.jpg?t=1768866317"
+    ],
+    "ends_at": 1797530400
+   },
+   "description": "Це пригодницька гра від CAPCOM, у якій ви стаєте адвокатом Фініксом Райтом, щоб захищати невинних клієнтів у напружених судових засіданнях та пройти чотирнадцять епізодів.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
   }
  }
 }
