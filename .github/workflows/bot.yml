@@ -1,9 +1,15 @@
-name: Find deals
+name: Bot
 
 on:
   schedule:
-    - cron: "17 7,15 * * *"   # 09:17 и 17:17 по Киеву зимой (UTC+2)
+    - cron: "*/5 * * * *"   # кожні 5 хвилин (GitHub іноді запускає із запізненням)
   workflow_dispatch:
+    inputs:
+      mode:
+        description: "tick — звичайний запуск, find — надіслати пачку знижок зараз"
+        default: tick
+        type: choice
+        options: [tick, find]
 
 permissions:
   contents: write
@@ -13,7 +19,7 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  find:
+  run:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -23,26 +29,32 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
-      - name: Find and send previews
+      - name: Run bot
         env:
           TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
           TG_ADMIN_ID: ${{ secrets.TG_ADMIN_ID }}
+          TG_CHANNEL: ${{ secrets.TG_CHANNEL }}
+          TG_API_ID: ${{ secrets.TG_API_ID }}
+          TG_API_HASH: ${{ secrets.TG_API_HASH }}
+          TG_SESSION: ${{ secrets.TG_SESSION }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           ITAD_API_KEY: ${{ secrets.ITAD_API_KEY }}
-          MIN_DISCOUNT_SPECIAL: ${{ vars.MIN_DISCOUNT_SPECIAL }}
           MIN_DISCOUNT: ${{ vars.MIN_DISCOUNT }}
+          MIN_DISCOUNT_SPECIAL: ${{ vars.MIN_DISCOUNT_SPECIAL }}
           MIN_REVIEW_PERCENT: ${{ vars.MIN_REVIEW_PERCENT }}
           MIN_REVIEWS: ${{ vars.MIN_REVIEWS }}
           MAX_PREVIEWS: ${{ vars.MAX_PREVIEWS }}
+          MAX_INSTANT: ${{ vars.MAX_INSTANT }}
           EMOJI_TICKET_ID: ${{ vars.EMOJI_TICKET_ID }}
           EMOJI_POINT_ID: ${{ vars.EMOJI_POINT_ID }}
+          USE_CUSTOM_EMOJI: ${{ vars.USE_CUSTOM_EMOJI }}
           USE_CUSTOM_EMOJI_IN_PREVIEW: ${{ vars.USE_CUSTOM_EMOJI_IN_PREVIEW }}
-        run: python main.py find
+        run: python main.py ${{ inputs.mode || 'tick' }}
       - name: Save state
         if: always()
         run: |
           git config user.name "deals-bot"
           git config user.email "deals-bot@users.noreply.github.com"
           git add state.json 2>/dev/null || true
-          git diff --cached --quiet || (git commit -m "state: find" && git pull --rebase -q && git push)
+          git diff --cached --quiet || (git commit -m "state" && git pull --rebase -q && git push)

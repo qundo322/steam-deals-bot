@@ -216,37 +216,46 @@ def _hero_with_logo(appid: int) -> Image.Image:
 KIND_PRIORITY = {"first": 2, "record": 1, "good": 0}
 
 
-def find_deals(min_discount, min_review, min_reviews, skip_ids, limit, min_special=None):
-    """Первые и рекордные скидки идут вперёд и проходят с порогом min_special,
-    обычные — только с порогом min_discount."""
+def scan(min_discount, min_special, min_review, min_reviews, skip_ids, cache, max_new=25):
+    """Швидкий прохід по знижках без деталей гри. Тип знижки кешується на добу,
+    щоб не питати IsThereAnyDeal кожні 5 хвилин про ті самі ігри."""
     from itad import classify
-    min_special = min_discount if min_special is None else min_special
+    now = time.time()
     low = min(min_discount, min_special)
-    candidates = [d for d in search_specials()
-                  if d.discount >= low and d.review_percent >= min_review
-                  and d.reviews >= min_reviews and str(d.appid) not in skip_ids]
-    candidates.sort(key=lambda d: d.score, reverse=True)
-    picked = []
-    for d in candidates[:40]:
-        d.kind = classify(d.appid, d.discount)
+    found = [d for d in search_specials()
+             if d.discount >= low and d.review_percent >= min_review
+             and d.reviews >= min_reviews and str(d.appid) not in skip_ids]
+    found.sort(key=lambda d: d.score, reverse=True)
+    result, asked = [], 0
+    for d in found[:60]:
+        c = cache.get(str(d.appid))
+        if c and c.get("discount") == d.discount and now - c.get("t", 0) < 86400:
+            d.kind = c["kind"]
+        else:
+            if asked >= max_new:
+                continue
+            d.kind = classify(d.appid, d.discount)
+            cache[str(d.appid)] = {"t": int(now), "kind": d.kind, "discount": d.discount}
+            asked += 1
+            time.sleep(0.3)
         need = min_special if d.kind in ("first", "record") else min_discount
         if d.discount >= need:
-            picked.append(d)
-        time.sleep(0.3)
-    picked.sort(key=lambda d: (KIND_PRIORITY[d.kind], d.score), reverse=True)
-    print("Кандидати: " + ", ".join(f"{d.name} −{d.discount}% [{d.kind}]" for d in picked[:15]))
-    result = []
-    for d in picked:
-        if len(result) >= limit:
-            break
-        kind = d.kind
-        try:
-            full = enrich(d)
-        except requests.RequestException as e:
-            print(f"appdetails {d.appid}: {e}")
-            full = None
-        time.sleep(1.5)
-        if full and len(full.screenshots) >= 2:
-            full.kind = kind
-            result.append(full)
+            result.append(d)
+    for k in [k for k, v in cache.items() if now - v.get("t", 0) > 3 * 86400]:
+        del cache[k]
     return result
+
+
+def prepare(d: Deal) -> Deal | None:
+    """Повні дані гри для посту; None, якщо знижка вже неактуальна або бракує скріншотів."""
+    kind = d.kind
+    try:
+        full = enrich(d)
+    except requests.RequestException as e:
+        print(f"appdetails {d.appid}: {e}")
+        return None
+    time.sleep(1)
+    if not full or not full.discount or len(full.screenshots) < 2:
+        return None
+    full.kind = kind
+    return full

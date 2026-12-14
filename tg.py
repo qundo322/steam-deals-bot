@@ -58,10 +58,20 @@ class Bot:
 
 def preview_markup(appid):
     return {"inline_keyboard": [
-        [{"text": "✅ Опублікувати", "callback_data": f"pub:{appid}"}],
-        [{"text": "🖼 Інші скріншоти", "callback_data": f"shot:{appid}"},
-         {"text": "🎨 Інша обкладинка", "callback_data": f"cover:{appid}"}],
-        [{"text": "⏭ Пропустити", "callback_data": f"skip:{appid}"}],
+        [{"text": "Опублікувати зараз", "callback_data": f"pub:{appid}", "style": "success"}],
+        [{"text": "О наступній :00", "callback_data": f"at:{appid}"},
+         {"text": "Через годину", "callback_data": f"in1h:{appid}"}],
+        [{"text": "Інші скріншоти", "callback_data": f"shot:{appid}"},
+         {"text": "Інша обкладинка", "callback_data": f"cover:{appid}"}],
+        [{"text": "Пропустити", "callback_data": f"skip:{appid}"}],
+    ]}
+
+
+def scheduled_markup(appid, when_text):
+    return {"inline_keyboard": [
+        [{"text": f"Заплановано на {when_text}", "callback_data": "noop"}],
+        [{"text": "Опублікувати зараз", "callback_data": f"pub:{appid}"},
+         {"text": "Скасувати", "callback_data": f"cancel:{appid}", "style": "danger"}],
     ]}
 
 

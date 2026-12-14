@@ -1,7 +1,8 @@
 """Точка входа.
 
-  python main.py find   — найти скидки и прислать превью в личку
-  python main.py poll   — обработать нажатия кнопок и ответы на превью
+  python main.py tick   — кожні 5 хвилин: кнопки, пошук, відмінні знижки одразу, решта раз на 2 години
+  python main.py find   — пошук і негайне надсилання пачки
+  python main.py poll   — лише обробка кнопок і відповідей
   python main.py demo   — отрендерить тестовую карточку без сети
 """
 import io
@@ -9,7 +10,9 @@ import json
 import os
 import sys
 import time
+from datetime import datetime, timedelta
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).parent
 STATE = ROOT / "state.json"
@@ -67,36 +70,110 @@ def caption(p, for_preview: bool):
     return b.text, b.telethon(channel_emoji())
 
 
-# ---------- find ----------
+# ---------- пошук і черга ----------
 
-def cmd_find():
-    from post import pick_description
-    from steam import find_deals
-    from tg import Bot, preview_markup
+FLUSH_SECONDS = 2 * 3600
 
-    st = load_state()
+
+def _skip_ids(st):
     now = time.time()
     skip = {k for k, v in st["seen"].items() if now - v.get("t", 0) < REPOST_AFTER_DAYS * 86400}
     skip |= {str(p["deal"]["appid"]) for p in st["pending"].values()}
+    return skip
 
-    deals = find_deals(env_int("MIN_DISCOUNT", 70), env_int("MIN_REVIEW_PERCENT", 80),
-                       env_int("MIN_REVIEWS", 1000), skip, env_int("MAX_PREVIEWS", 3),
-                       env_int("MIN_DISCOUNT_SPECIAL", 40))
-    print(f"Найдено подходящих: {len(deals)}")
-    bot = Bot(os.environ["TG_BOT_TOKEN"])
+
+def _send_preview(bot, admin, st, deal):
+    from post import pick_description
+    from steam import prepare
+    from tg import preview_markup
+    full = prepare(deal)
+    if not full:
+        return False
+    desc, note = pick_description(full)
+    p = {"deal": full.to_dict(), "description": desc, "note": note, "shot_idx": 0, "cover_idx": 0}
+    try:
+        png = make_card(p)
+    except Exception as e:
+        print(f"Рендер {full.name} не вдався: {e}")
+        return False
+    text, ents = caption(p, True)
+    msg = bot.send_photo(admin, png, text, ents, preview_markup(full.appid))
+    st["pending"][str(msg["message_id"])] = p
+    print(f"Превʼю: {full.name} −{full.discount}% [{full.kind}]")
+    return True
+
+
+def scan_and_send(bot, st, force_flush=False):
+    from steam import Deal, KIND_PRIORITY, scan
     admin = os.environ["TG_ADMIN_ID"]
-    for deal in deals:
-        desc, note = pick_description(deal)
-        p = {"deal": deal.to_dict(), "description": desc, "note": note, "shot_idx": 0, "cover_idx": 0}
+    st.setdefault("queue", {})
+    st.setdefault("cache", {})
+    st.setdefault("last_flush", 0)
+    now = time.time()
+
+    deals = scan(env_int("MIN_DISCOUNT", 70), env_int("MIN_DISCOUNT_SPECIAL", 40),
+                 env_int("MIN_REVIEW_PERCENT", 80), env_int("MIN_REVIEWS", 1000),
+                 _skip_ids(st), st["cache"])
+
+    # Відмінні знижки (перша або рекордна) — одразу
+    sent_now = 0
+    for d in deals:
+        if d.kind in ("first", "record") and sent_now < env_int("MAX_INSTANT", 3):
+            st["queue"].pop(str(d.appid), None)
+            if _send_preview(bot, admin, st, d):
+                sent_now += 1
+        elif d.kind == "good" and str(d.appid) not in st["queue"]:
+            st["queue"][str(d.appid)] = {"deal": d.to_dict(), "t": int(now)}
+
+    # Звичайні — накопичуємо й надсилаємо пачкою раз на 2 години
+    for k in [k for k, v in st["queue"].items() if now - v["t"] > 86400]:
+        del st["queue"][k]
+    if force_flush or now - st["last_flush"] >= FLUSH_SECONDS:
+        st["last_flush"] = int(now)
+        queued = sorted((Deal.from_dict(v["deal"]) for v in st["queue"].values()),
+                        key=lambda d: (KIND_PRIORITY.get(d.kind, 0), d.score), reverse=True)
+        sent = 0
+        for d in queued:
+            if sent >= env_int("MAX_PREVIEWS", 3):
+                break
+            st["queue"].pop(str(d.appid), None)
+            if _send_preview(bot, admin, st, d):
+                sent += 1
+        print(f"Пачка: надіслано {sent}, у черзі лишилось {len(st['queue'])}")
+    print(f"Одразу надіслано: {sent_now}, у черзі: {len(st['queue'])}")
+
+
+def cmd_tick():
+    """Кожні 5 хвилин: кнопки, пошук знижок, публікації за розкладом."""
+    from tg import Bot
+    st = load_state()
+    bot = Bot(os.environ["TG_BOT_TOKEN"])
+    handle_updates(bot, st)
+    save_state(st)
+    if os.getenv("TG_ADMIN_ID", "").strip():
+        if not st.get("commands_set"):
+            try:
+                bot.call("setMyCommands", commands=[
+                    {"command": "deals", "description": "Надіслати актуальні знижки зараз"}])
+                st["commands_set"] = True
+            except Exception as e:
+                print(f"setMyCommands: {e}")
         try:
-            png = make_card(p)
+            scan_and_send(bot, st, force_flush=st.pop("force_flush", False))
         except Exception as e:
-            print(f"Рендер {deal.name} не удался: {e}")
-            continue
-        text, ents = caption(p, True)
-        msg = bot.send_photo(admin, png, text, ents, preview_markup(deal.appid))
-        st["pending"][str(msg["message_id"])] = p
-        print(f"Превью: {deal.name} −{deal.discount}% [{deal.kind}]")
+            print(f"Пошук не вдався: {e}")
+        save_state(st)
+        handle_updates(bot, st)  # натискання, що прийшли під час пошуку
+        publish_due(bot, st)
+    save_state(st)
+
+
+def cmd_find():
+    """Ручний запуск: пошук і негайне надсилання пачки."""
+    from tg import Bot
+    st = load_state()
+    bot = Bot(os.environ["TG_BOT_TOKEN"])
+    scan_and_send(bot, st, force_flush=True)
     save_state(st)
 
 
@@ -110,10 +187,14 @@ def _pending_by_appid(st, appid):
 
 
 def cmd_poll():
-    from tg import Bot, preview_markup, publish, status_markup
-
+    from tg import Bot
     st = load_state()
-    bot = Bot(os.environ["TG_BOT_TOKEN"])
+    handle_updates(Bot(os.environ["TG_BOT_TOKEN"]), st)
+    save_state(st)
+
+
+def handle_updates(bot, st):
+    from tg import preview_markup, publish, status_markup
     admin = os.getenv("TG_ADMIN_ID", "").strip()
 
     me = bot.call("getMe")
@@ -134,7 +215,6 @@ def cmd_poll():
                 except Exception:
                     pass
         save_state(st)  # после каждого шага, чтобы не повторить публикацию
-    save_state(st)
 
 
 def _on_message(bot, st, admin, m):
@@ -159,8 +239,14 @@ def _on_message(bot, st, admin, m):
         cap, ents = caption(p, True)
         bot.edit_caption(chat, reply["message_id"], cap, ents, preview_markup(p["deal"]["appid"]))
         return
+    if text.startswith("/deals"):
+        st["force_flush"] = True
+        bot.send(chat, f"Шукаю актуальні знижки, надішлю за кілька хвилин. "
+                       f"У черзі зараз: {len(st.get('queue', {}))}.")
+        return
     if text.startswith("/start"):
-        bot.send(chat, "Бот працює. Превʼю знижок приходитимуть сюди.")
+        bot.send(chat, "Бот працює. Превʼю знижок приходитимуть сюди.\n"
+                       "/deals — надіслати актуальні знижки зараз")
 
 
 def _on_button(bot, st, admin, q, preview_markup, publish, status_markup):
@@ -183,31 +269,77 @@ def _on_button(bot, st, admin, q, preview_markup, publish, status_markup):
     if action == "skip":
         st["seen"][appid] = {"t": time.time(), "status": "skipped"}
         del st["pending"][mid]
-        bot.edit_markup(chat, mid, status_markup("⏭ Пропущено"))
+        bot.edit_markup(chat, mid, status_markup("Пропущено"))
         bot.answer(q["id"])
     elif action in ("shot", "cover"):
         p["shot_idx" if action == "shot" else "cover_idx"] += 1
         png = make_card(p)
         cap, ents = caption(p, True)
-        bot.edit_photo(chat, mid, png, cap, ents, preview_markup(appid))
+        markup = preview_markup(appid) if not p.get("publish_at") else \
+            _scheduled(appid, p["publish_at"])
+        bot.edit_photo(chat, mid, png, cap, ents, markup)
         bot.answer(q["id"])
+    elif action in ("at", "in1h"):
+        now = datetime.now(KYIV)
+        when = (now.replace(minute=0, second=0, microsecond=0) + timedelta(hours=1)
+                if action == "at" else now + timedelta(hours=1))
+        p["publish_at"] = int(when.timestamp())
+        bot.edit_markup(chat, mid, _scheduled(appid, p["publish_at"]))
+        bot.answer(q["id"], f"Заплановано на {when:%H:%M}")
+    elif action == "cancel":
+        p.pop("publish_at", None)
+        bot.edit_markup(chat, mid, preview_markup(appid))
+        bot.answer(q["id"], "Скасовано")
     elif action == "pub":
-        png = make_card(p)
-        if os.getenv("TG_SESSION"):
-            text, ents = caption(p, False)
-            publish(png, text, ents)
-        else:  # второго аккаунта нет — публикует сам бот (обычные эмодзи)
-            from post import build
-            from steam import Deal
-            deal = Deal.from_dict(p["deal"])
-            b = build(deal, p.get("description", ""))
-            style = {"record": "danger", "first": "success"}.get(deal.kind, "primary")
-            buy = {"inline_keyboard": [[{"text": "Відкрити в Steam", "url": deal.url, "style": style}]]}
-            bot.send_photo(os.environ["TG_CHANNEL"].strip(), png, b.text, b.bot_api(False), buy)
-        st["seen"][appid] = {"t": time.time(), "status": "published"}
-        del st["pending"][mid]
-        bot.edit_markup(chat, mid, status_markup("✅ Опубліковано"))
+        do_publish(bot, st, mid, chat)
         bot.answer(q["id"], "Опубліковано")
+
+
+KYIV = ZoneInfo("Europe/Kyiv")
+
+
+def _scheduled(appid, ts):
+    from tg import scheduled_markup
+    return scheduled_markup(appid, f"{datetime.fromtimestamp(ts, KYIV):%H:%M}")
+
+
+def do_publish(bot, st, mid, chat):
+    from tg import publish, status_markup
+    p = st["pending"][mid]
+    appid = str(p["deal"]["appid"])
+    png = make_card(p)
+    if os.getenv("TG_SESSION"):
+        text, ents = caption(p, False)
+        publish(png, text, ents)
+    else:  # публікує сам бот
+        from post import build
+        from steam import Deal
+        deal = Deal.from_dict(p["deal"])
+        b = build(deal, p.get("description", ""))
+        style = {"record": "danger", "first": "success"}.get(deal.kind, "primary")
+        buy = {"inline_keyboard": [[{"text": "Відкрити в Steam", "url": deal.url, "style": style}]]}
+        bot.send_photo(os.environ["TG_CHANNEL"].strip(), png, b.text, b.bot_api(False), buy)
+    st["seen"][appid] = {"t": time.time(), "status": "published"}
+    del st["pending"][mid]
+    bot.edit_markup(chat, mid, status_markup(f"Опубліковано о {datetime.now(KYIV):%H:%M}"))
+    save_state(st)
+
+
+def publish_due(bot, st, window=330):
+    """Публікує заплановані пости. Ті, що настають у найближчі ~5 хвилин, чекає й викладає точно вчасно."""
+    admin = os.getenv("TG_ADMIN_ID", "").strip()
+    due = sorted((p["publish_at"], mid) for mid, p in st["pending"].items()
+                 if p.get("publish_at") and p["publish_at"] <= time.time() + window)
+    for at, mid in due:
+        wait = at - time.time()
+        if wait > 0:
+            time.sleep(wait)
+        try:
+            do_publish(bot, st, mid, admin)
+            print(f"Заплановану публікацію виконано: {mid}")
+        except Exception as e:
+            print(f"Заплановану публікацію {mid} не вдалося: {e}")
+            bot.send(admin, f"Не вдалося опублікувати за розкладом: {e}")
 
 
 # ---------- demo ----------
@@ -231,4 +363,4 @@ def cmd_demo():
 
 
 if __name__ == "__main__":
-    {"find": cmd_find, "poll": cmd_poll, "demo": cmd_demo}[sys.argv[1] if len(sys.argv) > 1 else "demo"]()
+    {"tick": cmd_tick, "find": cmd_find, "poll": cmd_poll, "demo": cmd_demo}[sys.argv[1] if len(sys.argv) > 1 else "demo"]()
