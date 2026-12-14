@@ -1,0 +1,4 @@
+-r ../requirements.txt
+feedparser>=6.0
+rembg[cpu]>=2.0.60
+opencv-python-headless>=4.9

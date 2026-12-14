@@ -31,6 +31,7 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - run: |
+          echo "STARTED=$(date +%s)" >> $GITHUB_ENV
           git config user.name "deals-bot"
           git config user.email "deals-bot@users.noreply.github.com"
       - name: Run bot
@@ -66,4 +67,9 @@ jobs:
         if: always() && (inputs.mode || 'loop') == 'loop'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: gh workflow run bot.yml --ref main -R ${{ github.repository }}
+          HAS_TOKEN: ${{ secrets.TG_BOT_TOKEN != '' }}
+        run: |
+          # Перезапускаємо одразу, лише якщо бот пропрацював довше 5 хвилин (інакше чекаємо розкладу)
+          if [ "$HAS_TOKEN" = "true" ] && [ $(( $(date +%s) - ${STARTED:-0} )) -gt 300 ]; then
+            gh workflow run bot.yml --ref main -R ${{ github.repository }}
+          fi

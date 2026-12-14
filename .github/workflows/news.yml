@@ -1,0 +1,72 @@
+name: News
+
+on:
+  schedule:
+    - cron: "7,37 * * * *"  # запасний перезапуск: якщо бот уже працює, новий запуск чекає в черзі
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "loop — безперервна робота, once — одна новина зараз"
+        default: loop
+        type: choice
+        options: [loop, once]
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: news-state
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r news/requirements.txt
+      - uses: actions/cache@v4
+        with:
+          path: /home/runner/.u2net
+          key: rembg-isnet-general-use
+      - run: |
+          echo "STARTED=$(date +%s)" >> $GITHUB_ENV
+          git config user.name "news-bot"
+          git config user.email "news-bot@users.noreply.github.com"
+      - name: Run news bot
+        env:
+          PYTHONUNBUFFERED: "1"
+          U2NET_HOME: /home/runner/.u2net
+          NEWS_BOT_TOKEN: ${{ secrets.NEWS_BOT_TOKEN }}
+          NEWS_CHANNEL: ${{ secrets.NEWS_CHANNEL }}
+          TG_ADMIN_ID: ${{ secrets.TG_ADMIN_ID }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          NEWS_FEEDS: ${{ vars.NEWS_FEEDS }}
+          NEWS_SLOTS: ${{ vars.NEWS_SLOTS }}
+          NEWS_MIN_SOURCES: ${{ vars.NEWS_MIN_SOURCES }}
+          NEWS_PER_CHECK: ${{ vars.NEWS_PER_CHECK }}
+          NEWS_CHECK_MINUTES: ${{ vars.NEWS_CHECK_MINUTES }}
+          NEWS_FROM_HOUR: ${{ vars.NEWS_FROM_HOUR }}
+          NEWS_TO_HOUR: ${{ vars.NEWS_TO_HOUR }}
+        run: python -m news.bot ${{ inputs.mode || 'loop' }}
+      - name: Save state
+        if: always()
+        run: |
+          git add news_state.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "news state" && git pull --rebase -q && git push)
+      - name: Restart
+        if: always() && (inputs.mode || 'loop') == 'loop'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          HAS_TOKEN: ${{ secrets.NEWS_BOT_TOKEN != '' }}
+        run: |
+          # Перезапускаємо одразу, лише якщо бот пропрацював довше 5 хвилин (інакше чекаємо розкладу)
+          if [ "$HAS_TOKEN" = "true" ] && [ $(( $(date +%s) - ${STARTED:-0} )) -gt 300 ]; then
+            gh workflow run news.yml --ref main -R ${{ github.repository }}
+          fi
