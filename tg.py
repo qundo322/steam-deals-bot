@@ -51,9 +51,15 @@ class Bot:
         return self.call("sendMessage", chat_id=chat_id, text=text,
                          reply_parameters={"message_id": reply_to} if reply_to else None)
 
-    def updates(self, offset):
-        return self.call("getUpdates", offset=offset, timeout=0,
-                         allowed_updates=["message", "callback_query"])
+    def updates(self, offset, wait=0):
+        """wait > 0 — довге опитування: Telegram тримає запит, доки не прийде подія."""
+        data = {"offset": offset, "timeout": wait,
+                "allowed_updates": json.dumps(["message", "callback_query"])}
+        r = requests.post(API.format(token=self.token, method="getUpdates"), data=data, timeout=wait + 30)
+        res = r.json()
+        if not res.get("ok"):
+            raise RuntimeError(f"getUpdates: {res.get('description')}")
+        return res["result"]
 
 
 def preview_markup(appid):

@@ -169,6 +169,56 @@ def cmd_tick():
     save_state(st)
 
 
+def _sync(st, last):
+    """Зберігає state.json у репозиторії, якщо він змінився."""
+    import subprocess
+    save_state(st)
+    cur = STATE.read_text(encoding="utf-8")
+    if cur == last or not os.getenv("GITHUB_ACTIONS"):
+        return cur
+    cmds = [["git", "add", "state.json"], ["git", "commit", "-qm", "state"],
+            ["git", "pull", "--rebase", "-q"], ["git", "push", "-q"]]
+    for c in cmds:
+        r = subprocess.run(c, cwd=ROOT, capture_output=True, text=True)
+        if r.returncode != 0 and c[1] != "commit":
+            print(f"git {c[1]}: {r.stderr.strip()[:200]}")
+            break
+    return cur
+
+
+def cmd_loop():
+    """Безперервна робота ~5,5 години: кнопки миттєво, пошук кожні 5 хвилин, розклад точно вчасно."""
+    from tg import Bot
+    st = load_state()
+    bot = Bot(os.environ["TG_BOT_TOKEN"])
+    deadline = time.time() + env_int("LOOP_MINUTES", 330) * 60
+    last_scan, last = 0, None
+    if st.get("commands_set") != 2:
+        try:
+            bot.call("setMyCommands", commands=[
+                {"command": "deals", "description": "Надіслати актуальні знижки зараз"},
+                {"command": "queue", "description": "Показати чергу публікацій"}])
+            st["commands_set"] = 2
+        except Exception as e:
+            print(f"setMyCommands: {e}")
+    print("Бот слухає Telegram")
+    while time.time() < deadline:
+        try:
+            handle_updates(bot, st, wait=20)
+        except Exception as e:
+            print(f"getUpdates: {e}")
+            time.sleep(5)
+        if st.get("force_flush") or time.time() - last_scan >= 300:
+            try:
+                scan_and_send(bot, st, force_flush=st.pop("force_flush", False))
+            except Exception as e:
+                print(f"Пошук не вдався: {e}")
+            last_scan = time.time()
+        publish_due(bot, st, window=0)
+        last = _sync(st, last)
+    _sync(st, last)
+
+
 def cmd_find():
     """Ручний запуск: пошук і негайне надсилання пачки."""
     from tg import Bot
@@ -194,13 +244,13 @@ def cmd_poll():
     save_state(st)
 
 
-def handle_updates(bot, st):
+def handle_updates(bot, st, wait=0):
     from tg import preview_markup, publish, status_markup
     admin = os.getenv("TG_ADMIN_ID", "").strip()
 
-    me = bot.call("getMe")
-    updates = bot.updates(st.get("offset", 0))
-    print(f"Бот: @{me.get('username')} (id {me.get('id')}), новых событий: {len(updates)}")
+    updates = bot.updates(st.get("offset", 0), wait)
+    if updates:
+        print(f"Нових подій: {len(updates)}")
     for upd in updates:
         st["offset"] = upd["update_id"] + 1
         try:
@@ -410,4 +460,4 @@ def cmd_demo():
 
 
 if __name__ == "__main__":
-    {"tick": cmd_tick, "find": cmd_find, "poll": cmd_poll, "demo": cmd_demo}[sys.argv[1] if len(sys.argv) > 1 else "demo"]()
+    {"loop": cmd_loop, "tick": cmd_tick, "find": cmd_find, "poll": cmd_poll, "demo": cmd_demo}[sys.argv[1] if len(sys.argv) > 1 else "demo"]()
