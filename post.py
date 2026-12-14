@@ -159,7 +159,7 @@ _MODELS_CACHE = {}
 
 
 def ai_description(deal: Deal) -> str | None:
-    """Одно речення українською через безкоштовний Gemini API, запасний варіант — Claude API."""
+    """Одне речення українською через безкоштовний Gemini API."""
     prompt = _prompt(deal)
     _ALLOWED_LATIN.clear()
     for src in [deal.name, *deal.developers]:
@@ -193,20 +193,6 @@ def ai_description(deal: Deal) -> str | None:
                 except Exception as e:
                     print(f"Gemini ({model}) спроба {attempt + 1} не вдалася: {str(e)[:200]}")
                     time.sleep(5)
-    akey = os.getenv("ANTHROPIC_API_KEY")
-    if akey:
-        try:
-            r = requests.post("https://api.anthropic.com/v1/messages", timeout=60, headers={
-                "x-api-key": akey, "anthropic-version": "2023-06-01", "content-type": "application/json",
-            }, data=json.dumps({
-                "model": os.getenv("ANTHROPIC_MODEL", "claude-haiku-5-5"),
-                "max_tokens": 300,
-                "messages": [{"role": "user", "content": prompt}],
-            }))
-            r.raise_for_status()
-            return _clean("".join(c.get("text", "") for c in r.json().get("content", [])))
-        except Exception as e:
-            print(f"Claude API не вдалося: {e}")
     return None
 
 

@@ -28,7 +28,6 @@ jobs:
           TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
           TG_ADMIN_ID: ${{ secrets.TG_ADMIN_ID }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           ITAD_API_KEY: ${{ secrets.ITAD_API_KEY }}
           MIN_DISCOUNT_SPECIAL: ${{ vars.MIN_DISCOUNT_SPECIAL }}
