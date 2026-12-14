@@ -112,7 +112,7 @@ def scan_and_send(bot, st, force_flush=False):
     now = time.time()
 
     deals = scan(env_int("MIN_DISCOUNT", 70), env_int("MIN_DISCOUNT_SPECIAL", 40),
-                 env_int("MIN_REVIEW_PERCENT", 80), env_int("MIN_REVIEWS", 1000),
+                 env_int("MIN_REVIEW_PERCENT", 80), env_int("MIN_REVIEWS", 20000),
                  _skip_ids(st), st["cache"])
 
     # Відмінні знижки (перша або рекордна) — одразу
@@ -124,6 +124,12 @@ def scan_and_send(bot, st, force_flush=False):
                 sent_now += 1
         elif d.kind == "good" and str(d.appid) not in st["queue"]:
             st["queue"][str(d.appid)] = {"deal": d.to_dict(), "t": int(now)}
+
+    # Прибираємо з черги ігри, що не проходять поточні фільтри популярності
+    for k in [k for k, v in st["queue"].items()
+              if v["deal"].get("reviews", 0) < env_int("MIN_REVIEWS", 20000)
+              or v["deal"].get("review_percent", 0) < env_int("MIN_REVIEW_PERCENT", 80)]:
+        del st["queue"][k]
 
     # Звичайні — накопичуємо й надсилаємо пачкою раз на 2 години
     for k in [k for k, v in st["queue"].items() if now - v["t"] > 86400]:

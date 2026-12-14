@@ -73,7 +73,7 @@ def _get(url, **kw):
     return r
 
 
-def search_specials(pages=3):
+def search_specials(pages=5):
     """Список игр со скидкой, отсортированный по отзывам (сначала популярные)."""
     found = []
     for page in range(pages):
@@ -144,14 +144,32 @@ def enrich(deal: Deal) -> Deal | None:
     deal.genres = [g["description"] for g in d.get("genres", [])]
     deal.screenshots = [s["path_full"] for s in d.get("screenshots", [])]
     deal.covers = ["hero_logo", f"{CDN}/{deal.appid}/capsule_616x353.jpg", d.get("header_image", "")]
-    deal.ends_at = sale_end(deal.appid)
+    html = store_page(deal.appid)
+    if uses_ai(html):
+        print(f"Пропускаю {deal.name}: гра використовує ШІ-контент")
+        return None
+    deal.ends_at = sale_end(deal.appid, html)
     return deal
 
 
-def sale_end(appid: int) -> int | None:
+AI_MARKERS = ("AI Generated Content Disclosure", "AI-generated content", "uses AI generated content")
+
+
+def store_page(appid: int) -> str:
     try:
-        html = _get(f"{STORE}/app/{appid}/", params={"cc": "ua", "l": "english"}).text
+        return _get(f"{STORE}/app/{appid}/", params={"cc": "ua", "l": "english"}).text
     except requests.RequestException:
+        return ""
+
+
+def uses_ai(html: str) -> bool:
+    """Steam показує розділ «AI Generated Content Disclosure», якщо розробник заявив про ШІ-контент."""
+    return any(m.lower() in html.lower() for m in AI_MARKERS)
+
+
+def sale_end(appid: int, html: str | None = None) -> int | None:
+    html = store_page(appid) if html is None else html
+    if not html:
         return None
     m = re.search(r"InitDailyDealTimer\(\s*\$\w+,\s*(\d{9,})", html)
     if m:
