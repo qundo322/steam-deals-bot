@@ -1,0 +1,48 @@
+name: Find deals
+
+on:
+  schedule:
+    - cron: "17 7,15 * * *"   # 09:17 и 17:17 по Киеву зимой (UTC+2)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  models: read
+
+concurrency:
+  group: bot-state
+  cancel-in-progress: false
+
+jobs:
+  find:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Find and send previews
+        env:
+          TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+          TG_ADMIN_ID: ${{ secrets.TG_ADMIN_ID }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GH_MODEL: ${{ vars.GH_MODEL }}
+          MIN_DISCOUNT: ${{ vars.MIN_DISCOUNT }}
+          MIN_REVIEW_PERCENT: ${{ vars.MIN_REVIEW_PERCENT }}
+          MIN_REVIEWS: ${{ vars.MIN_REVIEWS }}
+          MAX_PREVIEWS: ${{ vars.MAX_PREVIEWS }}
+          EMOJI_TICKET_ID: ${{ vars.EMOJI_TICKET_ID }}
+          EMOJI_POINT_ID: ${{ vars.EMOJI_POINT_ID }}
+          USE_CUSTOM_EMOJI_IN_PREVIEW: ${{ vars.USE_CUSTOM_EMOJI_IN_PREVIEW }}
+        run: python main.py find
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name "deals-bot"
+          git config user.email "deals-bot@users.noreply.github.com"
+          git add state.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "state: find" && git pull --rebase -q && git push)
