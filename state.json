@@ -415,6 +415,141 @@
    "note": null,
    "shot_idx": 0,
    "cover_idx": 0
+  },
+  "15": {
+   "deal": {
+    "appid": 282140,
+    "name": "SOMA",
+    "discount": 80,
+    "review_percent": 95,
+    "reviews": 25114,
+    "old_price": "600",
+    "new_price": "120",
+    "currency_sign": "₴",
+    "description": "From the creators of Amnesia: The Dark Descent comes SOMA, a sci-fi horror game set below the waves of the Atlantic ocean. Struggle to survive a hostile world that will make you question your very existence.",
+    "description_lang_ok": false,
+    "developers": [
+     "Frictional Games"
+    ],
+    "genres": [
+     "Бойовики",
+     "Пригоди",
+     "Інді"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282140/ss_21b43d4cb49ef3332eefbb4957ec96e075543ef1.1920x1080.jpg?t=1786607913",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282140/ss_5ee5231b847ec7397554af8b2efe25caeef5d7c5.1920x1080.jpg?t=1786607913",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282140/ss_4f83ec9749915f42276cf6a96ee9e8e5d8fcec60.1920x1080.jpg?t=1786607913",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282140/ss_e19b8e8b9b453aff00651ebd3e8a2639b581bc73.1920x1080.jpg?t=1786607913",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282140/ss_d2fa7284b9610be9655700c6fa60bf44f7affce8.1920x1080.jpg?t=1786607913",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282140/ss_710730af566289fac26be35af9eeb9580020f6e8.1920x1080.jpg?t=1786607913",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282140/ss_cc5e86ae76cfd6503b9de42bd67dc2be8fface59.1920x1080.jpg?t=1786607913",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282140/ss_17154e69032890890c1fa5920786d858968d8f9c.1920x1080.jpg?t=1786607913",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282140/ss_f72532983850e64b32428fd0e4b09e0ff8fcfc55.1920x1080.jpg?t=1786607913"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282140/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282140/header.jpg?t=1786607913"
+    ],
+    "ends_at": 1797440400
+   },
+   "description": "",
+   "note": "Немає українського опису в Steam. Відповідай на це превʼю текстом — і я вставлю його як опис.",
+   "shot_idx": 0,
+   "cover_idx": 0
+  },
+  "16": {
+   "deal": {
+    "appid": 1092790,
+    "name": "Inscryption",
+    "discount": 75,
+    "review_percent": 96,
+    "reviews": 77543,
+    "old_price": "349",
+    "new_price": "87",
+    "currency_sign": "₴",
+    "description": "Inscryption is an inky black card-based odyssey that blends the deckbuilding roguelike, escape-room style puzzles, and psychological horror into a blood-laced smoothie. Darker still are the secrets inscrybed upon the cards...",
+    "description_lang_ok": false,
+    "developers": [
+     "Daniel Mullins Games"
+    ],
+    "genres": [
+     "Пригоди",
+     "Інді",
+     "Стратегії"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1092790/ss_0191a69b0e94a9a7784f5b81e27f06379910645a.1920x1080.jpg?t=1777572925",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1092790/ss_3b714682e9e0a214df1630a234e9f6764528eece.1920x1080.jpg?t=1777572925",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1092790/ss_7bfe728822807d232398df1cb1a5d64addd3d8fb.1920x1080.jpg?t=1777572925",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1092790/ss_79a146c36a3f0b728a8e0085327cec8c7fba82d6.1920x1080.jpg?t=1777572925",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1092790/ss_738220c84b63522c4ca8c77fbff1ddb252ea0fe9.1920x1080.jpg?t=1777572925",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1092790/ss_e3338b329e4d92b56121f2e849486ee805a56169.1920x1080.jpg?t=1777572925",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1092790/ss_5fd7a0e8967cdd05264988c6b397e18f99e78eef.1920x1080.jpg?t=1777572925",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1092790/ss_1db397016a48d454a7f65b18b88b7775d202c853.1920x1080.jpg?t=1777572925"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1092790/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1092790/header.jpg?t=1777572925"
+    ],
+    "ends_at": 1797530400
+   },
+   "description": "",
+   "note": "Немає українського опису в Steam. Відповідай на це превʼю текстом — і я вставлю його як опис.",
+   "shot_idx": 0,
+   "cover_idx": 0
+  },
+  "17": {
+   "deal": {
+    "appid": 2050650,
+    "name": "Resident Evil 4",
+    "discount": 75,
+    "review_percent": 96,
+    "reviews": 75404,
+    "old_price": "1200",
+    "new_price": "300",
+    "currency_sign": "₴",
+    "description": "Виживання — це лише початок. Resident Evil 4 — це відродження флагмана індустрії. На вас чекає модернізований ігровий процес, перероблений сюжет і яскрава деталізована графіка. Наново проживіть жахіття, яке повністю змінило жанр ігор хорор на виживання.",
+    "description_lang_ok": true,
+    "developers": [
+     "CAPCOM Co., Ltd."
+    ],
+    "genres": [
+     "Бойовики",
+     "Пригоди"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/ss_59d1b19964cc532213df92c8287b75a0bffeb33c.1920x1080.jpg?t=1772502922",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/ss_ab807f8ad9e968a620777caf483cb6020367b9ee.1920x1080.jpg?t=1772502922",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/ss_0442f7fb4327d79802c2db8ea8d23d228a28d896.1920x1080.jpg?t=1772502922",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/ss_69810f4cd155912fdfdd21da70181df7d454c874.1920x1080.jpg?t=1772502922",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/ss_0596bac955340495562f3ff2538756ebd9a7f073.1920x1080.jpg?t=1772502922",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/ss_0554b945aafc847d55f780f7968de00aafa968a3.1920x1080.jpg?t=1772502922",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/ss_29ffb23060c862bcbe1d1434e83d41ab10484d8e.1920x1080.jpg?t=1772502922",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/ss_22d21ef8c4e54cc5f8418f9b233178bf7869ee01.1920x1080.jpg?t=1772502922",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/ss_5a4297e594297a13f1f4c665966eb3d88d37b58d.1920x1080.jpg?t=1772502922",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/ss_440756cbcb0231dd325991d38b85d3b60d976b95.1920x1080.jpg?t=1772502922",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/ss_72888d13c9e3995f05a2886a51f0dc8791e28afa.1920x1080.jpg?t=1772502922",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/ss_d90819dc43141eee26b69a6cab43be00164adcb0.1920x1080.jpg?t=1772502922",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/ss_b9fbb8b2d7e1204a074033e9bb9a19fa54f765fb.1920x1080.jpg?t=1772502922",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/ss_d8967ced32ccbbd94f852b3843a5b76febf3ef16.1920x1080.jpg?t=1772502922",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/ss_98d9687b6acf5feff600b483d9f30e52079091e9.1920x1080.jpg?t=1772502922",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/ss_82cef99075c8e19ec71d2aae8b0a19815695c5a7.1920x1080.jpg?t=1772502922",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/ss_2f026b10ab2facd11820737453512b3b88c5a863.1920x1080.jpg?t=1772502922"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/header.jpg?t=1772502922"
+    ],
+    "ends_at": 1797530400
+   },
+   "description": "Виживання — це лише початок.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
   }
  }
 }
