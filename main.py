@@ -304,8 +304,8 @@ def _on_message(bot, st, admin, m):
         return
     if text.startswith("/deals"):
         st["force_flush"] = True
-        bot.send(chat, f"Шукаю актуальні знижки, надішлю за кілька хвилин. "
-                       f"У черзі зараз: {len(st.get('queue', {}))}.")
+        bot.send(chat, f"Шукаю актуальні знижки, надішлю за хвилину. "
+                       f"Вже знайдено й чекають надсилання: {len(st.get('queue', {}))}.")
         return
     if text.startswith("/start"):
         bot.send(chat, "Бот працює. Превʼю знижок приходитимуть сюди.\n"
