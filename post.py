@@ -112,8 +112,10 @@ def ai_description(deal: Deal) -> str | None:
                                   "messages": [{"role": "user", "content": prompt}],
                                   "max_tokens": 300, "temperature": 0.4,
                               }))
-            r.raise_for_status()
+            if r.status_code != 200:
+                raise RuntimeError(f"HTTP {r.status_code}: {r.text[:300]}")
             text = _clean(r.json()["choices"][0]["message"]["content"])
+            print(f"GitHub Models: {text!r}")
             if text:
                 return text
         except Exception as e:
