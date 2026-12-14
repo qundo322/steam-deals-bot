@@ -77,20 +77,18 @@ def _what_is(description: str) -> str:
 
 
 def build(deal: Deal, description: str) -> Builder:
-    """Пост-картка: заголовок за типом знижки, «Що це», ціна, термін. Без емодзі та хештегів."""
+    """Пост-картка: жирні заголовок і назви рядків, без емодзі та хештегів."""
     b = Builder()
     head = HEADLINES.get(deal.kind, HEADLINES["good"])
     b.entities.append(("bold", 0, _u16(head + deal.name), {}))
     b.add(head).add(deal.name, "text_link", url=deal.url)
     if description:
-        b.add("\n\nЩо це: ").add(_what_is(description))
-    sign = deal.currency_sign
-    b.add("\n\nЦіна: ")
-    b.add("безкоштовно" if deal.new_price == "0" else f"{deal.new_price}{sign}", "bold")
-    b.add(f" замість {deal.old_price}{sign} (−{deal.discount}%)")
+        b.add("\n\n").add("Що це:", "bold").add(" " + _what_is(description))
+    price = "безкоштовно" if deal.new_price == "0" else f"{deal.new_price}{deal.currency_sign}"
+    b.add("\n\n").add("Ціна:", "bold").add(f" {price}")
     end = ends_text(deal.ends_at)
     if end:
-        b.add(f"\n\nДіє до: {end}")
+        b.add("\n\n").add("Діє до:", "bold").add(f" {end}")
     return b
 
 

@@ -107,13 +107,39 @@ def _paste_shot(canvas, img, box):
     canvas.paste(shot, (x, y), mask)
 
 
+LOGO_CENTER = (58, 59)   # центр місця під логотип у вирізі обкладинки
+LOGO_SIZE = 60
+SHADE_CORE, SHADE_EDGE = 44, 78  # радіуси затемнення під логотипом
+
+
+def _shade(canvas):
+    """Темна м'яка пляма під логотипом: перекриває старий логотип шаблону й дає контраст."""
+    import numpy as np
+    w, h = canvas.size
+    yy, xx = np.mgrid[0:h, 0:w]
+    d = np.hypot(xx - LOGO_CENTER[0], yy - LOGO_CENTER[1])
+    a = np.clip((SHADE_EDGE - d) / (SHADE_EDGE - SHADE_CORE), 0, 1) ** 1.5
+    layer = Image.new("RGBA", (w, h), (8, 2, 3, 0))
+    layer.putalpha(Image.fromarray((a * 245).astype("uint8")))
+    canvas.alpha_composite(layer)
+
+
+def _paste_logo(canvas):
+    logo = Image.open(TPL / "logo.png").convert("RGBA")
+    s = LOGO_SIZE / max(logo.size)
+    logo = logo.resize((round(logo.width * s), round(logo.height * s)), Image.LANCZOS)
+    canvas.alpha_composite(logo, (LOGO_CENTER[0] - logo.width // 2, LOGO_CENTER[1] - logo.height // 2))
+
+
 def render(cover: Image.Image, shot1: Image.Image, shot2: Image.Image,
            discount: int, old_price: int, new_price: int) -> Image.Image:
     canvas = Image.open(TPL / "background.png").convert("RGBA")
+    _shade(canvas)
     x, y, w, h = COVER
     mask = Image.open(TPL / "cover_mask.png").convert("L")
     canvas.paste(_cover_fit(cover, w, h), (x, y), mask)
     _paste_shot(canvas, shot1, SHOT1)
     _paste_shot(canvas, shot2, SHOT2)
     _draw_badge(canvas, f"-{discount}%", f"{old_price}₴", f"{new_price}₴")
+    _paste_logo(canvas)
     return canvas.convert("RGB")
