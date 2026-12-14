@@ -199,8 +199,12 @@ def _on_button(bot, st, admin, q, preview_markup, publish, status_markup):
         else:  # второго аккаунта нет — публикует сам бот (обычные эмодзи)
             from post import build
             from steam import Deal
-            b = build(Deal.from_dict(p["deal"]), p.get("description", ""))
-            bot.send_photo(os.environ["TG_CHANNEL"].strip(), png, b.text, b.bot_api(False), None)
+            deal = Deal.from_dict(p["deal"])
+            b = build(deal, p.get("description", ""))
+            label = ("Забрати безкоштовно" if deal.new_price == "0"
+                     else f"Купити за {deal.new_price}{deal.currency_sign}")
+            buy = {"inline_keyboard": [[{"text": label, "url": deal.url}]]}
+            bot.send_photo(os.environ["TG_CHANNEL"].strip(), png, b.text, b.bot_api(False), buy)
         st["seen"][appid] = {"t": time.time(), "status": "published"}
         del st["pending"][mid]
         bot.edit_markup(chat, mid, status_markup("✅ Опубліковано"))
