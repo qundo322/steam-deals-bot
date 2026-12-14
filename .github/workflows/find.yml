@@ -7,7 +7,6 @@ on:
 
 permissions:
   contents: write
-  models: read
 
 concurrency:
   group: bot-state
@@ -28,9 +27,9 @@ jobs:
         env:
           TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
           TG_ADMIN_ID: ${{ secrets.TG_ADMIN_ID }}
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          GH_MODEL: ${{ vars.GH_MODEL }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           MIN_DISCOUNT: ${{ vars.MIN_DISCOUNT }}
           MIN_REVIEW_PERCENT: ${{ vars.MIN_REVIEW_PERCENT }}
           MIN_REVIEWS: ${{ vars.MIN_REVIEWS }}

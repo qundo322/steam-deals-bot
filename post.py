@@ -99,38 +99,55 @@ def _clean(text: str) -> str | None:
     return text if 20 <= len(text) <= 400 else None
 
 
+_GEMINI = "https://generativelanguage.googleapis.com/v1beta"
+
+
+def _gemini_model(key: str) -> str | None:
+    """Модель из GEMINI_MODEL или самая свежая Flash из списка доступных."""
+    if os.getenv("GEMINI_MODEL"):
+        return os.environ["GEMINI_MODEL"]
+    r = requests.get(f"{_GEMINI}/models", params={"key": key, "pageSize": 200}, timeout=30)
+    r.raise_for_status()
+    names = []
+    for m in r.json().get("models", []):
+        n = m["name"].split("/")[-1]
+        if ("generateContent" in m.get("supportedGenerationMethods", []) and "flash" in n
+                and not any(x in n for x in ("image", "tts", "live", "audio", "thinking", "exp"))):
+            names.append(n)
+    if not names:
+        return None
+    def rank(n):
+        nums = [float(x) for x in re.findall(r"\d+(?:\.\d+)?", n)[:1]] or [0]
+        return ("preview" not in n, nums[0], "lite" not in n, -len(n))
+    return max(names, key=rank)
+
+
 def ai_description(deal: Deal) -> str | None:
-    """Одно речення українською: спочатку безкоштовні GitHub Models, потім Claude API (якщо є ключ)."""
+    """Одно речення українською через безкоштовний Gemini API, запасний варіант — Claude API."""
     prompt = _prompt(deal)
-    gh = os.getenv("GITHUB_TOKEN")
-    if gh:
+    key = os.getenv("GEMINI_API_KEY")
+    if key:
         try:
-            r = requests.post("https://models.github.ai/inference/chat/completions", timeout=60,
-                              headers={"Authorization": f"Bearer {gh}", "Content-Type": "application/json",
-                                       "Accept": "application/vnd.github+json",
-                                       "X-GitHub-Api-Version": "2022-11-28"},
-                              data=json.dumps({
-                                  "model": os.getenv("GH_MODEL", "openai/gpt-4o-mini"),
-                                  "messages": [{"role": "user", "content": prompt}],
-                                  "max_tokens": 300, "temperature": 0.4,
-                              }))
-            try:
-                body = r.json()
-            except ValueError:
-                raise RuntimeError(f"HTTP {r.status_code}, {r.headers.get('content-type')}: {r.text[:300]!r}")
+            model = _gemini_model(key)
+            r = requests.post(f"{_GEMINI}/models/{model}:generateContent", params={"key": key},
+                              timeout=60, json={
+                                  "contents": [{"parts": [{"text": prompt}]}],
+                                  "generationConfig": {"temperature": 0.4, "maxOutputTokens": 400},
+                              })
             if r.status_code != 200:
-                raise RuntimeError(f"HTTP {r.status_code}: {str(body)[:300]}")
-            text = _clean(body["choices"][0]["message"]["content"])
-            print(f"GitHub Models: {text!r}")
+                raise RuntimeError(f"HTTP {r.status_code}: {r.text[:300]}")
+            parts = r.json()["candidates"][0]["content"]["parts"]
+            text = _clean("".join(x.get("text", "") for x in parts))
+            print(f"Gemini ({model}): {text!r}")
             if text:
                 return text
         except Exception as e:
-            print(f"GitHub Models не вдалося: {e}")
-    key = os.getenv("ANTHROPIC_API_KEY")
-    if key:
+            print(f"Gemini не вдалося: {e}")
+    akey = os.getenv("ANTHROPIC_API_KEY")
+    if akey:
         try:
             r = requests.post("https://api.anthropic.com/v1/messages", timeout=60, headers={
-                "x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json",
+                "x-api-key": akey, "anthropic-version": "2023-06-01", "content-type": "application/json",
             }, data=json.dumps({
                 "model": os.getenv("ANTHROPIC_MODEL", "claude-haiku-5-5"),
                 "max_tokens": 300,
