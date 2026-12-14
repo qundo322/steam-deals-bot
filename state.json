@@ -288,6 +288,133 @@
    "note": null,
    "shot_idx": 0,
    "cover_idx": 0
+  },
+  "12": {
+   "deal": {
+    "appid": 990630,
+    "name": "The Last Campfire",
+    "discount": 90,
+    "review_percent": 97,
+    "reviews": 6062,
+    "old_price": "325",
+    "new_price": "32",
+    "currency_sign": "₴",
+    "description": "The Last Campfire is an adventure, a story of a lost ember trapped in a puzzling place, searching for meaning and a way home.",
+    "description_lang_ok": false,
+    "developers": [
+     "Hello Games"
+    ],
+    "genres": [
+     "Пригоди",
+     "Інді"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990630/ss_53eb7deeea17b3acfd80d69bb0493fd10d102a1b.1920x1080.jpg?t=1725272727",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990630/ss_7298ef3edcf78f50f7d16fc06c19ad943c45564f.1920x1080.jpg?t=1725272727",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990630/ss_14b7540bc9a7ecfef19bcb6bf2610669bf8afdf3.1920x1080.jpg?t=1725272727",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990630/ss_6c73ac5b7dea7678940c28d056d3e9707a25ce30.1920x1080.jpg?t=1725272727",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990630/ss_269d54853f5cad48a54d9849fb895f20a9cfb467.1920x1080.jpg?t=1725272727",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990630/ss_4482f2ad803e1e0f6e4f363cb6b8f2a98c2b7fc9.1920x1080.jpg?t=1725272727",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990630/ss_df1a96c2c7c61cbabfca4db7213c80a1dd3e0378.1920x1080.jpg?t=1725272727",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990630/ss_9702741a56a4cd109c721cc03d154302cbc45824.1920x1080.jpg?t=1725272727",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990630/ss_d8540f97d8c25158d251c3a5d3ad7cf6f9d5549f.1920x1080.jpg?t=1725272727",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990630/ss_be6fdf381be40333bfa327b57e89af9c868bb0a3.1920x1080.jpg?t=1725272727",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990630/ss_fbb4ebc4f7924778f51c38fd8d578ddb3ae0fb88.1920x1080.jpg?t=1725272727",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990630/ss_54043d6bbd1f4f019341c6a9dca58087e9659bb8.1920x1080.jpg?t=1725272727",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990630/ss_1f395b0c5197e04d1eff573162fb7451f02ae050.1920x1080.jpg?t=1725272727"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990630/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990630/header.jpg?t=1725272727"
+    ],
+    "ends_at": 1797444000
+   },
+   "description": "",
+   "note": "Немає українського опису в Steam. Відповідай на це превʼю текстом — і я вставлю його як опис.",
+   "shot_idx": 0,
+   "cover_idx": 0
+  },
+  "13": {
+   "deal": {
+    "appid": 883710,
+    "name": "Resident Evil 2",
+    "discount": 80,
+    "review_percent": 96,
+    "reviews": 61534,
+    "old_price": "1200",
+    "new_price": "240",
+    "currency_sign": "₴",
+    "description": "A deadly virus engulfs the residents of Raccoon City in September of 1998, plunging the city into chaos as flesh eating zombies roam the streets for survivors. An unparalleled adrenaline rush, gripping storyline, and unimaginable horrors await you. Witness the return of Resident Evil 2.",
+    "description_lang_ok": false,
+    "developers": [
+     "CAPCOM Co., Ltd."
+    ],
+    "genres": [
+     "Бойовики"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/ss_1392581cd29817e44099cf05416b70ffb159c58b.1920x1080.jpg?t=1779433152",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/ss_153bd5afa0b45e74b0242a3805dc29aab9f1685e.1920x1080.jpg?t=1779433152",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/ss_cb998634747b70bbcf2dba34a2aef34808d039bf.1920x1080.jpg?t=1779433152",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/ss_cd289d2e809b3fcb236a4f193a43a16787c6bc87.1920x1080.jpg?t=1779433152",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/ss_bfbd61cde09efcfa36f6bc0b976b1ce5fda77bfe.1920x1080.jpg?t=1779433152",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/ss_2a5d36713b40b27d1b8ed68ddcbf408af76ec1a1.1920x1080.jpg?t=1779433152",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/ss_3d6d32d7e17c139e81a6fc64954ef35c73e5478d.1920x1080.jpg?t=1779433152",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/ss_a4adb597c2d4387df495fd997a3636d58ffeeac1.1920x1080.jpg?t=1779433152",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/ss_12fb940f490e3ec565fd41417156969632260d5a.1920x1080.jpg?t=1779433152",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/ss_90cc41d4c52d56f5ab26ad64223922a93b60eba6.1920x1080.jpg?t=1779433152"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/header.jpg?t=1779433152"
+    ],
+    "ends_at": 1797530400
+   },
+   "description": "",
+   "note": "Немає українського опису в Steam. Відповідай на це превʼю текстом — і я вставлю його як опис.",
+   "shot_idx": 0,
+   "cover_idx": 0
+  },
+  "14": {
+   "deal": {
+    "appid": 646570,
+    "name": "Slay the Spire",
+    "discount": 75,
+    "review_percent": 97,
+    "reviews": 77782,
+    "old_price": "499",
+    "new_price": "124",
+    "currency_sign": "₴",
+    "description": "Ми поєднали карткові та мандрівні ігри, створивши найкращий однокористувацький складальник колоди, який ми тільки могли. Створіть свою унікальну колоду, зустріньтесь із чудернацькими істотами, знайдіть амулети надприродної сили, та підкоріть Вежу!",
+    "description_lang_ok": true,
+    "developers": [
+     "Mega Crit"
+    ],
+    "genres": [
+     "Інді",
+     "Стратегії"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/646570/ss_c171816f7ecd35b5b46d2fa27532f4c5b8ca3cc5.1920x1080.jpg?t=1774015376",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/646570/ss_01aa3e7759e457bfbf2422f31c325d7b3ba8a6eb.1920x1080.jpg?t=1774015376",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/646570/ss_b757436d08ba08292796bfed9c60e7cc99d5f2c3.1920x1080.jpg?t=1774015376",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/646570/ss_1299d7fe55771cf564848c5046fbef7936178440.1920x1080.jpg?t=1774015376",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/646570/ss_8af73365121b1b1e2d8004fca2cbffb9b9f6d7a5.1920x1080.jpg?t=1774015376",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/646570/ss_5b2b32f09da5a5bed99d5c5168b50fd681a4690c.1920x1080.jpg?t=1774015376"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/646570/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/646570/header.jpg?t=1774015376"
+    ],
+    "ends_at": 1797530400
+   },
+   "description": "Ми поєднали карткові та мандрівні ігри, створивши найкращий однокористувацький складальник колоди, який ми тільки могли.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
   }
  }
 }
