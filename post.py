@@ -95,14 +95,20 @@ def first_sentence(text: str, limit=260) -> str:
 
 def _prompt(deal: Deal) -> str:
     return (
-        "Напиши одне коротке речення (до 200 символів) літературною українською мовою, "
-        "без русизмів, без емодзі, для телеграм-каналу про знижки на ігри. "
-        "Формат як у прикладі: «Це кооперативний open-world шутер від Ubisoft про боротьбу "
-        "проти диктатора Антона Кастільйо на вигаданому тропічному острові Яра.» "
+        "Напиши одне коротке речення (до 200 символів) літературною українською мовою для "
+        "телеграм-каналу про знижки на ігри. Тільки українські слова: жодних англійських "
+        "термінів на кшталт open-world, roguelike, RPG, indie, co-op — заміни їх українськими "
+        "(«з відкритим світом», «рольова гра», «незалежна», «кооперативний»). Латиницею можна "
+        "писати лише назву гри та назву студії. Без русизмів, без емодзі, без лапок. "
+        "Почни з «Це». Приклад: «Це кооперативний шутер з відкритим світом від Ubisoft про "
+        "боротьбу проти диктатора Антона Кастільйо на вигаданому тропічному острові Яра.» "
         "Поверни лише речення.\n\n"
         f"Гра: {deal.name}\nРозробник: {', '.join(deal.developers)}\n"
         f"Жанри: {', '.join(deal.genres)}\nОпис зі Steam: {deal.description}"
     )
+
+
+_ALLOWED_LATIN = set()
 
 
 def _clean(text: str) -> str | None:
@@ -113,6 +119,9 @@ def _clean(text: str) -> str | None:
     letters = re.findall(r"[A-Za-zА-Яа-яІіЇїЄєҐґ]", text)
     cyr = re.findall(r"[А-Яа-яІіЇїЄєҐґ]", text)
     if not letters or len(cyr) / len(letters) < 0.6 or re.search(r"[ыэъё]", text.lower()):
+        return None
+    latin = {w.lower() for w in re.findall(r"[A-Za-z][A-Za-z0-9'’.-]*", text)}
+    if latin - _ALLOWED_LATIN:
         return None
     return text if text[-1] in ".!…" else text + "."
 
@@ -144,6 +153,9 @@ _MODELS_CACHE = {}
 def ai_description(deal: Deal) -> str | None:
     """Одно речення українською через безкоштовний Gemini API, запасний варіант — Claude API."""
     prompt = _prompt(deal)
+    _ALLOWED_LATIN.clear()
+    for src in [deal.name, *deal.developers]:
+        _ALLOWED_LATIN.update(w.lower() for w in re.findall(r"[A-Za-z][A-Za-z0-9'’.-]*", src))
     key = os.getenv("GEMINI_API_KEY")
     if key:
         try:
