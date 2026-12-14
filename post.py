@@ -106,15 +106,21 @@ def ai_description(deal: Deal) -> str | None:
     if gh:
         try:
             r = requests.post("https://models.github.ai/inference/chat/completions", timeout=60,
-                              headers={"Authorization": f"Bearer {gh}", "Content-Type": "application/json"},
+                              headers={"Authorization": f"Bearer {gh}", "Content-Type": "application/json",
+                                       "Accept": "application/vnd.github+json",
+                                       "X-GitHub-Api-Version": "2022-11-28"},
                               data=json.dumps({
                                   "model": os.getenv("GH_MODEL", "openai/gpt-4o-mini"),
                                   "messages": [{"role": "user", "content": prompt}],
                                   "max_tokens": 300, "temperature": 0.4,
                               }))
+            try:
+                body = r.json()
+            except ValueError:
+                raise RuntimeError(f"HTTP {r.status_code}, {r.headers.get('content-type')}: {r.text[:300]!r}")
             if r.status_code != 200:
-                raise RuntimeError(f"HTTP {r.status_code}: {r.text[:300]}")
-            text = _clean(r.json()["choices"][0]["message"]["content"])
+                raise RuntimeError(f"HTTP {r.status_code}: {str(body)[:300]}")
+            text = _clean(body["choices"][0]["message"]["content"])
             print(f"GitHub Models: {text!r}")
             if text:
                 return text
