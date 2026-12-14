@@ -6,6 +6,7 @@
 import json
 import os
 import re
+import time
 
 import requests
 
@@ -102,10 +103,10 @@ def _clean(text: str) -> str | None:
 _GEMINI = "https://generativelanguage.googleapis.com/v1beta"
 
 
-def _gemini_model(key: str) -> str | None:
-    """Модель из GEMINI_MODEL или самая свежая Flash из списка доступных."""
+def _gemini_models(key: str) -> list[str]:
+    """Модели-кандидаты: GEMINI_MODEL или свежие Flash (сначала стабильные и лёгкие — они быстрее)."""
     if os.getenv("GEMINI_MODEL"):
-        return os.environ["GEMINI_MODEL"]
+        return [os.environ["GEMINI_MODEL"]]
     r = requests.get(f"{_GEMINI}/models", params={"key": key, "pageSize": 200}, timeout=30)
     r.raise_for_status()
     names = []
@@ -114,12 +115,13 @@ def _gemini_model(key: str) -> str | None:
         if ("generateContent" in m.get("supportedGenerationMethods", []) and "flash" in n
                 and not any(x in n for x in ("image", "tts", "live", "audio", "thinking", "exp"))):
             names.append(n)
-    if not names:
-        return None
     def rank(n):
         nums = [float(x) for x in re.findall(r"\d+(?:\.\d+)?", n)[:1]] or [0]
-        return ("preview" not in n, nums[0], "lite" not in n, -len(n))
-    return max(names, key=rank)
+        return ("preview" not in n, nums[0], "lite" in n, -len(n))
+    return sorted(names, key=rank, reverse=True)[:4]
+
+
+_MODELS_CACHE = {}
 
 
 def ai_description(deal: Deal) -> str | None:
@@ -128,21 +130,32 @@ def ai_description(deal: Deal) -> str | None:
     key = os.getenv("GEMINI_API_KEY")
     if key:
         try:
-            model = _gemini_model(key)
-            r = requests.post(f"{_GEMINI}/models/{model}:generateContent", params={"key": key},
-                              timeout=60, json={
-                                  "contents": [{"parts": [{"text": prompt}]}],
-                                  "generationConfig": {"temperature": 0.4, "maxOutputTokens": 400},
-                              })
-            if r.status_code != 200:
-                raise RuntimeError(f"HTTP {r.status_code}: {r.text[:300]}")
-            parts = r.json()["candidates"][0]["content"]["parts"]
-            text = _clean("".join(x.get("text", "") for x in parts))
-            print(f"Gemini ({model}): {text!r}")
-            if text:
-                return text
+            if "list" not in _MODELS_CACHE:
+                _MODELS_CACHE["list"] = _gemini_models(key)
+                print(f"Gemini моделі: {_MODELS_CACHE['list']}")
+            models = _MODELS_CACHE["list"]
         except Exception as e:
-            print(f"Gemini не вдалося: {e}")
+            print(f"Gemini список моделей не вдалося: {e}")
+            models = []
+        for model in models:
+            for attempt in range(2):
+                try:
+                    r = requests.post(f"{_GEMINI}/models/{model}:generateContent", params={"key": key},
+                                      timeout=40, json={
+                                          "contents": [{"parts": [{"text": prompt}]}],
+                                          "generationConfig": {"temperature": 0.4, "maxOutputTokens": 800},
+                                      })
+                    if r.status_code != 200:
+                        raise RuntimeError(f"HTTP {r.status_code}: {r.text[:200]}")
+                    parts = r.json()["candidates"][0]["content"]["parts"]
+                    text = _clean("".join(x.get("text", "") for x in parts if not x.get("thought")))
+                    print(f"Gemini ({model}): {text!r}")
+                    if text:
+                        return text
+                    break
+                except Exception as e:
+                    print(f"Gemini ({model}) спроба {attempt + 1} не вдалася: {str(e)[:200]}")
+                    time.sleep(5)
     akey = os.getenv("ANTHROPIC_API_KEY")
     if akey:
         try:
