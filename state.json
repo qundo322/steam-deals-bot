@@ -1007,6 +1007,646 @@
    "note": null,
    "shot_idx": 0,
    "cover_idx": 0
+  },
+  "27": {
+   "deal": {
+    "appid": 1337010,
+    "name": "Alba: A Wildlife Adventure",
+    "discount": 80,
+    "review_percent": 97,
+    "reviews": 3302,
+    "old_price": "329",
+    "new_price": "65",
+    "currency_sign": "₴",
+    "description": "Even the smallest person can make a big difference. Join Alba, as she sets out to save her beautiful island and its wildlife. And possibly start a revolution.",
+    "description_lang_ok": false,
+    "developers": [
+     "ustwo games"
+    ],
+    "genres": [
+     "Пригоди",
+     "Казуальні ігри"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1337010/ss_042f8b0fd51f97b7e09d0e9e658c22b3304b0a2a.1920x1080.jpg?t=1789140377",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1337010/ss_ce424baa7b22e8436e71b98b8c4b5c9c151ebb6c.1920x1080.jpg?t=1789140377",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1337010/ss_36f4c381c6c034debd6509832fe8951ae8b003f6.1920x1080.jpg?t=1789140377",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1337010/ss_64c4f9dddee83635ad4b8ce2c5a961dcd7269784.1920x1080.jpg?t=1789140377",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1337010/ss_7825153f6e71a6fcc3df12160e5871a3c8db51b6.1920x1080.jpg?t=1789140377"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1337010/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1337010/header.jpg?t=1789140377"
+    ],
+    "ends_at": 1797530400,
+    "kind": "good"
+   },
+   "description": "Це пригодницька казуальна гра від ustwo games про дівчину Албу, яка вирушає на рятування свого мальовничого острова та його дикої природи.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
+  },
+  "28": {
+   "deal": {
+    "appid": 406150,
+    "name": "Refunct",
+    "discount": 76,
+    "review_percent": 95,
+    "reviews": 7506,
+    "old_price": "74",
+    "new_price": "18",
+    "currency_sign": "₴",
+    "description": "Refunct - це мирний, короткий платформер від першої особи про відновлення барвистого світу.",
+    "description_lang_ok": true,
+    "developers": [
+     "Dominique Grieshofer"
+    ],
+    "genres": [
+     "Пригоди",
+     "Казуальні ігри",
+     "Інді"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/406150/ss_c4eab9d7ae04fa70b14a9bb3eebed012c076d841.1920x1080.jpg?t=1695751806",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/406150/ss_78509c22c2e6c44258622595a3cb2f5f2f7558a7.1920x1080.jpg?t=1695751806",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/406150/ss_d4326019320d9d05cb4a0f60d2a6aa0f727cb103.1920x1080.jpg?t=1695751806",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/406150/ss_23dd48b99dcf9e2db26218d49cf49ad0329486bd.1920x1080.jpg?t=1695751806",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/406150/ss_4c618ae1f56a149e0252b356b218be42fff63aac.1920x1080.jpg?t=1695751806",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/406150/ss_6b1c892aa4e7d2e51a121c7e2143677d95140aab.1920x1080.jpg?t=1695751806",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/406150/ss_4f2ba11ac5e0e27cd844fcc982d16f0f1be33b34.1920x1080.jpg?t=1695751806",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/406150/ss_1d45590cc483a25e291e7638093aa9c334f264f1.1920x1080.jpg?t=1695751806",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/406150/ss_2594806c5b7de5a49a0483de3adae35138873006.1920x1080.jpg?t=1695751806"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/406150/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/406150/header.jpg?t=1695751806"
+    ],
+    "ends_at": 1797530400,
+    "kind": "good"
+   },
+   "description": "Це коротка та мирна пригодницька гра від першої особи від студії Dominique Grieshofer про відновлення барвистого світу.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
+  },
+  "29": {
+   "deal": {
+    "appid": 296490,
+    "name": "GemCraft - Chasing Shadows",
+    "discount": 80,
+    "review_percent": 95,
+    "reviews": 2649,
+    "old_price": "225",
+    "new_price": "45",
+    "currency_sign": "₴",
+    "description": "An epic, challenging tower defense game with an emphasis on strategy and replayability. Summon gems of immense magical potency and harness their unique abilities against a seemingly endless horde of monsters. The archdemon seeks to swallow the world, and you must journey to stand against her.",
+    "description_lang_ok": false,
+    "developers": [
+     "Game in a Bottle"
+    ],
+    "genres": [
+     "Бойовики",
+     "Інді",
+     "Стратегії"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/296490/ss_0fe6b7d1b1aa7df3483636799d8fc5f9a0095f79.1920x1080.jpg?t=1726580940",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/296490/ss_2759621268a07851a8229c4b82e7cf61e526008f.1920x1080.jpg?t=1726580940",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/296490/ss_3f0bb02e70d90587d7ca2673e1e3d0e0aade68d8.1920x1080.jpg?t=1726580940",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/296490/ss_48b81fa3b68e8526e497f8a2e3028797dfbc875e.1920x1080.jpg?t=1726580940",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/296490/ss_4c7c249d5439553bc4e450bc7c9a906d6a757f18.1920x1080.jpg?t=1726580940",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/296490/ss_1d74c4560775a39bc1737469b1aa1d157aabf833.1920x1080.jpg?t=1726580940",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/296490/ss_be1341f1ae86c4e365e33e2e8f7f9dcacb4dbfd3.1920x1080.jpg?t=1726580940",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/296490/ss_e6b28b9f10073ae22df524ee92fd51818fcbef1e.1920x1080.jpg?t=1726580940",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/296490/ss_dd20617c1c748ef73f9e62bb7ff8e784824023ee.1920x1080.jpg?t=1726580940",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/296490/ss_326233d87dba6850527f932e58ca143857a9fefe.1920x1080.jpg?t=1726580940",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/296490/ss_434cb3c8e8714f290356980a2574372f1ee6718e.1920x1080.jpg?t=1726580940",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/296490/ss_84df7896319d5289a096a7704ec339f491b9c9f7.1920x1080.jpg?t=1726580940",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/296490/ss_9f686c11a0f69fb9e47ef9c4f038175f8b4f2d33.1920x1080.jpg?t=1726580940"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/296490/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/296490/header.jpg?t=1726580940"
+    ],
+    "ends_at": 1797530400,
+    "kind": "good"
+   },
+   "description": "Це стратегічна незалежна гра GemCraft - Chasing Shadows від студії Game in a Bottle про створення магічних самоцвітів для захисту від нескінченних орд монстрів.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
   }
- }
+ },
+ "commands_set": true,
+ "queue": {
+  "3083300": {
+   "deal": {
+    "appid": 3083300,
+    "name": "Proverbs",
+    "discount": 80,
+    "review_percent": 96,
+    "reviews": 1985,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good"
+   },
+   "t": 1797285803
+  },
+  "844590": {
+   "deal": {
+    "appid": 844590,
+    "name": "Hypnospace Outlaw",
+    "discount": 75,
+    "review_percent": 96,
+    "reviews": 4475,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good"
+   },
+   "t": 1797285803
+  },
+  "473950": {
+   "deal": {
+    "appid": 473950,
+    "name": "Manifold Garden",
+    "discount": 75,
+    "review_percent": 95,
+    "reviews": 4558,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good"
+   },
+   "t": 1797285803
+  },
+  "610370": {
+   "deal": {
+    "appid": 610370,
+    "name": "Desperados III",
+    "discount": 75,
+    "review_percent": 95,
+    "reviews": 4430,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good"
+   },
+   "t": 1797285803
+  },
+  "348550": {
+   "deal": {
+    "appid": 348550,
+    "name": "GUILTY GEAR XX ACCENT CORE PLUS R",
+    "discount": 75,
+    "review_percent": 97,
+    "reviews": 4048,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good"
+   },
+   "t": 1797285803
+  },
+  "2883280": {
+   "deal": {
+    "appid": 2883280,
+    "name": "Dog Brew",
+    "discount": 79,
+    "review_percent": 96,
+    "reviews": 1536,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good"
+   },
+   "t": 1797285803
+  },
+  "1574820": {
+   "deal": {
+    "appid": 1574820,
+    "name": "Until Then",
+    "discount": 70,
+    "review_percent": 97,
+    "reviews": 9921,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good"
+   },
+   "t": 1797285803
+  },
+  "236450": {
+   "deal": {
+    "appid": 236450,
+    "name": "PAC-MAN™ Championship Edition DX+",
+    "discount": 75,
+    "review_percent": 95,
+    "reviews": 3194,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good"
+   },
+   "t": 1797285803
+  },
+  "1227650": {
+   "deal": {
+    "appid": 1227650,
+    "name": "Bang-On Balls: Chronicles",
+    "discount": 78,
+    "review_percent": 95,
+    "reviews": 1512,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good"
+   },
+   "t": 1797285803
+  },
+  "333600": {
+   "deal": {
+    "appid": 333600,
+    "name": "NEKOPARA Vol. 1",
+    "discount": 70,
+    "review_percent": 93,
+    "reviews": 7753,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good"
+   },
+   "t": 1797285803
+  },
+  "914710": {
+   "deal": {
+    "appid": 914710,
+    "name": "Cat Quest II",
+    "discount": 75,
+    "review_percent": 94,
+    "reviews": 2027,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good"
+   },
+   "t": 1797285803
+  },
+  "1730700": {
+   "deal": {
+    "appid": 1730700,
+    "name": "We Love Katamari REROLL+ Royal Reverie",
+    "discount": 75,
+    "review_percent": 95,
+    "reviews": 1696,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good"
+   },
+   "t": 1797285803
+  },
+  "324680": {
+   "deal": {
+    "appid": 324680,
+    "name": "Impossible Creatures Steam Edition",
+    "discount": 75,
+    "review_percent": 96,
+    "reviews": 1603,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good"
+   },
+   "t": 1797285803
+  },
+  "251130": {
+   "deal": {
+    "appid": 251130,
+    "name": "Chroma Squad",
+    "discount": 75,
+    "review_percent": 92,
+    "reviews": 1468,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good"
+   },
+   "t": 1797285803
+  },
+  "860950": {
+   "deal": {
+    "appid": 860950,
+    "name": "Mark of the Ninja: Remastered",
+    "discount": 70,
+    "review_percent": 96,
+    "reviews": 2758,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good"
+   },
+   "t": 1797285803
+  },
+  "1269640": {
+   "deal": {
+    "appid": 1269640,
+    "name": "Beacon Pines",
+    "discount": 70,
+    "review_percent": 97,
+    "reviews": 2613,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good"
+   },
+   "t": 1797285803
+  },
+  "1969080": {
+   "deal": {
+    "appid": 1969080,
+    "name": "A Building Full of Cats",
+    "discount": 70,
+    "review_percent": 99,
+    "reviews": 2102,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good"
+   },
+   "t": 1797285803
+  },
+  "602520": {
+   "deal": {
+    "appid": 602520,
+    "name": "NEKOPARA Vol. 3",
+    "discount": 70,
+    "review_percent": 96,
+    "reviews": 2245,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good"
+   },
+   "t": 1797285803
+  }
+ },
+ "cache": {
+  "1337010": {
+   "t": 1797285803,
+   "kind": "good",
+   "discount": 80
+  },
+  "406150": {
+   "t": 1797285803,
+   "kind": "good",
+   "discount": 76
+  },
+  "296490": {
+   "t": 1797285803,
+   "kind": "good",
+   "discount": 80
+  },
+  "3083300": {
+   "t": 1797285803,
+   "kind": "good",
+   "discount": 80
+  },
+  "844590": {
+   "t": 1797285803,
+   "kind": "good",
+   "discount": 75
+  },
+  "473950": {
+   "t": 1797285803,
+   "kind": "good",
+   "discount": 75
+  },
+  "610370": {
+   "t": 1797285803,
+   "kind": "good",
+   "discount": 75
+  },
+  "348550": {
+   "t": 1797285803,
+   "kind": "good",
+   "discount": 75
+  },
+  "2883280": {
+   "t": 1797285803,
+   "kind": "good",
+   "discount": 79
+  },
+  "1574820": {
+   "t": 1797285803,
+   "kind": "good",
+   "discount": 70
+  },
+  "236450": {
+   "t": 1797285803,
+   "kind": "good",
+   "discount": 75
+  },
+  "1227650": {
+   "t": 1797285803,
+   "kind": "good",
+   "discount": 78
+  },
+  "333600": {
+   "t": 1797285803,
+   "kind": "good",
+   "discount": 70
+  },
+  "914710": {
+   "t": 1797285803,
+   "kind": "good",
+   "discount": 75
+  },
+  "1730700": {
+   "t": 1797285803,
+   "kind": "good",
+   "discount": 75
+  },
+  "324680": {
+   "t": 1797285803,
+   "kind": "good",
+   "discount": 75
+  },
+  "636480": {
+   "t": 1797285803,
+   "kind": "good",
+   "discount": 60
+  },
+  "251130": {
+   "t": 1797285803,
+   "kind": "good",
+   "discount": 75
+  },
+  "1562430": {
+   "t": 1797285803,
+   "kind": "good",
+   "discount": 60
+  },
+  "418370": {
+   "t": 1797285803,
+   "kind": "good",
+   "discount": 60
+  },
+  "860950": {
+   "t": 1797285803,
+   "kind": "good",
+   "discount": 70
+  },
+  "1269640": {
+   "t": 1797285803,
+   "kind": "good",
+   "discount": 70
+  },
+  "756800": {
+   "t": 1797285803,
+   "kind": "good",
+   "discount": 64
+  },
+  "1969080": {
+   "t": 1797285803,
+   "kind": "good",
+   "discount": 70
+  },
+  "602520": {
+   "t": 1797285803,
+   "kind": "good",
+   "discount": 70
+  }
+ },
+ "last_flush": 1797285803
 }
