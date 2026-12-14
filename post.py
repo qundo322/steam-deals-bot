@@ -60,23 +60,29 @@ class Builder:
         return out
 
 
+HEADLINES = {
+    "first": "{name} вперше отримала знижку",
+    "record": "{name} отримала рекордну знижку",
+    "good": "{name} отримала знижку",
+}
+
+
 def build(deal: Deal, description: str) -> Builder:
-    """Формат поста: жирний заголовок, опис, рядок з ціною. Без емодзі та хештегів."""
+    """Пост: жирний заголовок за типом знижки, опис, рядок з ціною. Без емодзі та хештегів."""
     b = Builder()
-    head = "Знижка дня — "
-    b.entities.append(("bold", 0, _u16(head + deal.name), {}))
-    b.add(head).add(deal.name, "text_link", url=deal.url)
+    pre, post = HEADLINES.get(deal.kind, HEADLINES["good"]).split("{name}")
+    b.entities.append(("bold", 0, _u16(pre + deal.name + post), {}))
+    b.add(pre).add(deal.name, "text_link", url=deal.url).add(post)
     if description:
         b.add("\n\n").add(description)
     b.add("\n\n")
-    sign = deal.currency_sign
+    end = ends_text(deal.ends_at)
     if deal.new_price == "0":
         b.add("Безкоштовно", "bold")
     else:
-        b.add(f"{deal.new_price}{sign}", "bold")
-    b.add(f" замість {deal.old_price}{sign}")
-    end = ends_text(deal.ends_at)
-    b.add(f" до {end}." if end else ".")
+        b.add("Всього за ").add(f"{deal.new_price}{deal.currency_sign}", "bold")
+    if end:
+        b.add(f" до {end}")
     return b
 
 

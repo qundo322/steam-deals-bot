@@ -80,7 +80,8 @@ def cmd_find():
     skip |= {str(p["deal"]["appid"]) for p in st["pending"].values()}
 
     deals = find_deals(env_int("MIN_DISCOUNT", 70), env_int("MIN_REVIEW_PERCENT", 80),
-                       env_int("MIN_REVIEWS", 1000), skip, env_int("MAX_PREVIEWS", 3))
+                       env_int("MIN_REVIEWS", 1000), skip, env_int("MAX_PREVIEWS", 3),
+                       env_int("MIN_DISCOUNT_SPECIAL", 40))
     print(f"Найдено подходящих: {len(deals)}")
     bot = Bot(os.environ["TG_BOT_TOKEN"])
     admin = os.environ["TG_ADMIN_ID"]
@@ -95,7 +96,7 @@ def cmd_find():
         text, ents = caption(p, True)
         msg = bot.send_photo(admin, png, text, ents, preview_markup(deal.appid))
         st["pending"][str(msg["message_id"])] = p
-        print(f"Превью: {deal.name} −{deal.discount}%")
+        print(f"Превью: {deal.name} −{deal.discount}% [{deal.kind}]")
     save_state(st)
 
 
@@ -217,12 +218,13 @@ def cmd_demo():
     img = render(Image.open(t / "cover.jpg"), Image.open(t / "shot1.jpg"), Image.open(t / "shot2.jpg"),
                  90, "915", "91")
     img.save(t / "demo.png")
-    d = Deal(appid=1, name="Far Cry 6", new_price="91", old_price="915", discount=90,
+    d = Deal(appid=1, name="FlatOut 2", new_price="42", old_price="419", discount=90, kind="good",
              ends_at=int(time.mktime((2026, 10, 1, 20, 0, 0, 0, 0, -1))))
-    b = build(d, "Це кооперативний open-world шутер від Ubisoft про боротьбу проти диктатора "
-                 "Антона Кастільйо на вигаданому тропічному острові Яра.")
-    print(b.text)
-    print(b.bot_api(True))
+    for kind in ("good", "record", "first"):
+        d.kind = kind
+        b = build(d, "Це аркадні перегони від Bugbear Entertainment про шалені змагання з "
+                     "руйнуванням автівок на треках та поза ними.")
+        print(b.text, "\n", b.bot_api(True), "\n")
 
 
 if __name__ == "__main__":

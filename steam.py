@@ -43,6 +43,7 @@ class Deal:
     screenshots: list = field(default_factory=list)
     covers: list = field(default_factory=list)  # варианты обложки, см. cover_image()
     ends_at: int | None = None  # unix-время конца скидки
+    kind: str = "good"  # first / record / good — см. itad.py
 
     @property
     def url(self):
@@ -212,21 +213,40 @@ def _hero_with_logo(appid: int) -> Image.Image:
     return canvas.convert("RGB")
 
 
-def find_deals(min_discount, min_review, min_reviews, skip_ids, limit):
+KIND_PRIORITY = {"first": 2, "record": 1, "good": 0}
+
+
+def find_deals(min_discount, min_review, min_reviews, skip_ids, limit, min_special=None):
+    """Первые и рекордные скидки идут вперёд и проходят с порогом min_special,
+    обычные — только с порогом min_discount."""
+    from itad import classify
+    min_special = min_discount if min_special is None else min_special
+    low = min(min_discount, min_special)
     candidates = [d for d in search_specials()
-                  if d.discount >= min_discount and d.review_percent >= min_review
+                  if d.discount >= low and d.review_percent >= min_review
                   and d.reviews >= min_reviews and str(d.appid) not in skip_ids]
     candidates.sort(key=lambda d: d.score, reverse=True)
+    picked = []
+    for d in candidates[:40]:
+        d.kind = classify(d.appid, d.discount)
+        need = min_special if d.kind in ("first", "record") else min_discount
+        if d.discount >= need:
+            picked.append(d)
+        time.sleep(0.3)
+    picked.sort(key=lambda d: (KIND_PRIORITY[d.kind], d.score), reverse=True)
+    print("Кандидати: " + ", ".join(f"{d.name} −{d.discount}% [{d.kind}]" for d in picked[:15]))
     result = []
-    for d in candidates:
+    for d in picked:
         if len(result) >= limit:
             break
+        kind = d.kind
         try:
             full = enrich(d)
         except requests.RequestException as e:
             print(f"appdetails {d.appid}: {e}")
             full = None
         time.sleep(1.5)
-        if full and full.discount >= min_discount and len(full.screenshots) >= 2:
+        if full and len(full.screenshots) >= 2:
+            full.kind = kind
             result.append(full)
     return result
