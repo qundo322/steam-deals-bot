@@ -58,7 +58,8 @@ class Bot:
 
 def preview_markup(appid):
     return {"inline_keyboard": [
-        [{"text": "Опублікувати зараз", "callback_data": f"pub:{appid}", "style": "success"}],
+        [{"text": "Опублікувати зараз", "callback_data": f"pub:{appid}", "style": "success"},
+         {"text": "В чергу", "callback_data": f"queue:{appid}", "style": "primary"}],
         [{"text": "О наступній :00", "callback_data": f"at:{appid}"},
          {"text": "Через годину", "callback_data": f"in1h:{appid}"}],
         [{"text": "Інші скріншоти", "callback_data": f"shot:{appid}"},

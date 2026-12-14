@@ -46,6 +46,7 @@ jobs:
           MIN_REVIEWS: ${{ vars.MIN_REVIEWS }}
           MAX_PREVIEWS: ${{ vars.MAX_PREVIEWS }}
           MAX_INSTANT: ${{ vars.MAX_INSTANT }}
+          POST_SLOTS: ${{ vars.POST_SLOTS }}
           EMOJI_TICKET_ID: ${{ vars.EMOJI_TICKET_ID }}
           EMOJI_POINT_ID: ${{ vars.EMOJI_POINT_ID }}
           USE_CUSTOM_EMOJI: ${{ vars.USE_CUSTOM_EMOJI }}

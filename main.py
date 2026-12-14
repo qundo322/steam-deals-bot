@@ -151,11 +151,12 @@ def cmd_tick():
     handle_updates(bot, st)
     save_state(st)
     if os.getenv("TG_ADMIN_ID", "").strip():
-        if not st.get("commands_set"):
+        if st.get("commands_set") != 2:
             try:
                 bot.call("setMyCommands", commands=[
-                    {"command": "deals", "description": "Надіслати актуальні знижки зараз"}])
-                st["commands_set"] = True
+                    {"command": "deals", "description": "Надіслати актуальні знижки зараз"},
+                    {"command": "queue", "description": "Показати чергу публікацій"}])
+                st["commands_set"] = 2
             except Exception as e:
                 print(f"setMyCommands: {e}")
         try:
@@ -239,6 +240,12 @@ def _on_message(bot, st, admin, m):
         cap, ents = caption(p, True)
         bot.edit_caption(chat, reply["message_id"], cap, ents, preview_markup(p["deal"]["appid"]))
         return
+    if text.startswith("/queue"):
+        planned = sorted((p["publish_at"], p["deal"]["name"]) for p in st["pending"].values()
+                         if p.get("publish_at"))
+        bot.send(chat, "Заплановані пости:\n" + "\n".join(f"{_when(t)} — {n}" for t, n in planned)
+                 if planned else "Черга публікацій порожня.")
+        return
     if text.startswith("/deals"):
         st["force_flush"] = True
         bot.send(chat, f"Шукаю актуальні знижки, надішлю за кілька хвилин. "
@@ -246,7 +253,8 @@ def _on_message(bot, st, admin, m):
         return
     if text.startswith("/start"):
         bot.send(chat, "Бот працює. Превʼю знижок приходитимуть сюди.\n"
-                       "/deals — надіслати актуальні знижки зараз")
+                       "/deals — надіслати актуальні знижки зараз\n"
+                       "/queue — показати чергу публікацій")
 
 
 def _on_button(bot, st, admin, q, preview_markup, publish, status_markup):
@@ -286,6 +294,10 @@ def _on_button(bot, st, admin, q, preview_markup, publish, status_markup):
         p["publish_at"] = int(when.timestamp())
         bot.edit_markup(chat, mid, _scheduled(appid, p["publish_at"]))
         bot.answer(q["id"], f"Заплановано на {when:%H:%M}")
+    elif action == "queue":
+        p["publish_at"] = next_slot(st)
+        bot.edit_markup(chat, mid, _scheduled(appid, p["publish_at"]))
+        bot.answer(q["id"], f"У черзі: {_when(p['publish_at'])}")
     elif action == "cancel":
         p.pop("publish_at", None)
         bot.edit_markup(chat, mid, preview_markup(appid))
@@ -298,9 +310,44 @@ def _on_button(bot, st, admin, q, preview_markup, publish, status_markup):
 KYIV = ZoneInfo("Europe/Kyiv")
 
 
+def _when(ts):
+    dt = datetime.fromtimestamp(ts, KYIV)
+    today = datetime.now(KYIV).date()
+    if dt.date() == today:
+        return f"{dt:%H:%M}"
+    if dt.date() == today + timedelta(days=1):
+        return f"завтра {dt:%H:%M}"
+    return f"{dt:%d.%m %H:%M}"
+
+
 def _scheduled(appid, ts):
     from tg import scheduled_markup
-    return scheduled_markup(appid, f"{datetime.fromtimestamp(ts, KYIV):%H:%M}")
+    return scheduled_markup(appid, _when(ts))
+
+
+def post_slots():
+    """Слоти черги публікацій за Києвом, змінна POST_SLOTS, напр. «10:00,12:00,14:00»."""
+    raw = os.getenv("POST_SLOTS", "").strip() or "10:00,12:00,14:00,16:00,18:00,20:00"
+    slots = []
+    for s in raw.split(","):
+        h, _, mnt = s.strip().partition(":")
+        if h.isdigit():
+            slots.append((int(h), int(mnt or 0)))
+    return sorted(slots)
+
+
+def next_slot(st) -> int:
+    """Найближчий вільний слот черги після останнього вже запланованого поста."""
+    taken = {p["publish_at"] for p in st["pending"].values() if p.get("publish_at")}
+    after = max([time.time() + 120, *taken])
+    day = datetime.now(KYIV).date()
+    for d in range(60):
+        for h, mnt in post_slots():
+            dt = datetime(day.year, day.month, day.day, h, mnt, tzinfo=KYIV) + timedelta(days=d)
+            ts = int(dt.timestamp())
+            if ts > after and ts not in taken:
+                return ts
+    return int(after) + 3600
 
 
 def do_publish(bot, st, mid, chat):
