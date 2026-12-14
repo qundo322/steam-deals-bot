@@ -115,7 +115,10 @@ def cmd_poll():
     bot = Bot(os.environ["TG_BOT_TOKEN"])
     admin = os.getenv("TG_ADMIN_ID", "").strip()
 
-    for upd in bot.updates(st.get("offset", 0)):
+    me = bot.call("getMe")
+    updates = bot.updates(st.get("offset", 0))
+    print(f"Бот: @{me.get('username')} (id {me.get('id')}), новых событий: {len(updates)}")
+    for upd in updates:
         st["offset"] = upd["update_id"] + 1
         try:
             if "message" in upd:
