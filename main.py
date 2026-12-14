@@ -112,7 +112,7 @@ def scan_and_send(bot, st, force_flush=False):
     now = time.time()
 
     deals = scan(env_int("MIN_DISCOUNT", 70), env_int("MIN_DISCOUNT_SPECIAL", 40),
-                 env_int("MIN_REVIEW_PERCENT", 80), env_int("MIN_REVIEWS", 20000),
+                 env_int("MIN_REVIEW_PERCENT", 80), env_int("MIN_REVIEWS", 5000),
                  _skip_ids(st), st["cache"])
 
     # Відмінні знижки (перша або рекордна) — одразу
@@ -127,7 +127,7 @@ def scan_and_send(bot, st, force_flush=False):
 
     # Прибираємо з черги ігри, що не проходять поточні фільтри популярності
     for k in [k for k, v in st["queue"].items()
-              if v["deal"].get("reviews", 0) < env_int("MIN_REVIEWS", 20000)
+              if v["deal"].get("reviews", 0) < env_int("MIN_REVIEWS", 5000)
               or v["deal"].get("review_percent", 0) < env_int("MIN_REVIEW_PERCENT", 80)]:
         del st["queue"][k]
 
