@@ -753,6 +753,128 @@
    "note": null,
    "shot_idx": 0,
    "cover_idx": 0
+  },
+  "21": {
+   "deal": {
+    "appid": 57300,
+    "name": "Amnesia: The Dark Descent",
+    "discount": 80,
+    "review_percent": 95,
+    "reviews": 13041,
+    "old_price": "415",
+    "new_price": "83",
+    "currency_sign": "₴",
+    "description": "Amnesia: The Dark Descent, a first person survival horror. A game about immersion, discovery and living through a nightmare. An experience that will chill you to the core.",
+    "description_lang_ok": false,
+    "developers": [
+     "Frictional Games"
+    ],
+    "genres": [
+     "Бойовики",
+     "Пригоди",
+     "Інді"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/57300/ss_2bf5b6775bbc3857f0b607cb298885c5f3651556.1920x1080.jpg?t=1751032707",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/57300/ss_db5cf1ca6aa0198d45b9ea892c202bd2bb451e74.1920x1080.jpg?t=1751032707",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/57300/ss_b27b47bb43ebd1ab3b26e3d74cf2db088e928a6d.1920x1080.jpg?t=1751032707",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/57300/ss_4efbef5937d9e1c74434f7a447dba6bc682e32cc.1920x1080.jpg?t=1751032707",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/57300/ss_f05aa49adbc3fbd7f96ab079b4649259a4fb443e.1920x1080.jpg?t=1751032707",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/57300/ss_fbf8289efe7ff6ce01d2e209f0300ecffb8fcfc4.1920x1080.jpg?t=1751032707"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/57300/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/57300/header.jpg?t=1751032707"
+    ],
+    "ends_at": 1797440400
+   },
+   "description": "Це культовий інді-горор від Frictional Games, де вам доведеться зануритися в атмосферу безпорадності та пережити справжній нічний кошмар у похмурому замку.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
+  },
+  "22": {
+   "deal": {
+    "appid": 1062160,
+    "name": "Poly Bridge 2",
+    "discount": 80,
+    "review_percent": 95,
+    "reviews": 4534,
+    "old_price": "229",
+    "new_price": "45",
+    "currency_sign": "₴",
+    "description": "The acclaimed bridge-building indie-hit is back! More levels, more features, more physics fun!",
+    "description_lang_ok": false,
+    "developers": [
+     "Dry Cactus"
+    ],
+    "genres": [
+     "Інді",
+     "Симулятори"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1062160/ss_012aca92b1cd1d026d24ce9087b0a67d5f9dabc3.1920x1080.jpg?t=1793309701",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1062160/ss_cf09eb4489bec3934cccb9f045a6aeb31bec2b54.1920x1080.jpg?t=1793309701",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1062160/ss_92ea2adac25af77f9fa3908bbf0f6650add0812b.1920x1080.jpg?t=1793309701",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1062160/ss_3a620e053ba991f2e6196b52a17ed79de8a85965.1920x1080.jpg?t=1793309701",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1062160/ss_884b585e8c65b35464275c42ea8470daa8540d33.1920x1080.jpg?t=1793309701"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1062160/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1062160/header.jpg?t=1793309701"
+    ],
+    "ends_at": 1797530400
+   },
+   "description": "Це популярний інді-симулятор від Dry Cactus про будівництво мостів із покращеною фізикою та безліччю нових рівнів.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
+  },
+  "23": {
+   "deal": {
+    "appid": 2990,
+    "name": "FlatOut 2",
+    "discount": 80,
+    "review_percent": 94,
+    "reviews": 4546,
+    "old_price": "211",
+    "new_price": "42",
+    "currency_sign": "₴",
+    "description": "Experience the drive of your life as you throw yourself around on and off the track causing fences to shatter, tyre walls explode, water tanks and barrels fly across the track into other cars.",
+    "description_lang_ok": false,
+    "developers": [
+     "Bugbear Entertainment",
+     "ZOOM Platform Media",
+     "Jordan Freeman Group"
+    ],
+    "genres": [
+     "Перегони"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2990/0000001055.1920x1080.jpg?t=1765237363",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2990/0000001056.1920x1080.jpg?t=1765237363",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2990/0000001057.1920x1080.jpg?t=1765237363",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2990/0000001058.1920x1080.jpg?t=1765237363",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2990/0000001059.1920x1080.jpg?t=1765237363",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2990/0000001060.1920x1080.jpg?t=1765237363",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2990/0000001061.1920x1080.jpg?t=1765237363",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2990/0000001062.1920x1080.jpg?t=1765237363",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2990/0000001063.1920x1080.jpg?t=1765237363",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2990/0000001064.1920x1080.jpg?t=1765237363"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2990/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2990/header.jpg?t=1765237363"
+    ],
+    "ends_at": 1797530400
+   },
+   "description": "Це аркадні перегони від Bugbear Entertainment про шалені змагання з руйнуванням автівок на треках та поза ними.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
   }
  }
 }
