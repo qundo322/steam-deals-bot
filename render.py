@@ -109,18 +109,18 @@ def _paste_shot(canvas, img, box):
 
 LOGO_CENTER = (58, 59)   # центр місця під логотип у вирізі обкладинки
 LOGO_SIZE = 60
-SHADE_CORE, SHADE_EDGE = 44, 78  # радіуси затемнення під логотипом
+SHADE_SIGMA, SHADE_MAX = 40, 0.85  # м'яке затемнення під логотипом
 
 
 def _shade(canvas):
-    """Темна м'яка пляма під логотипом: перекриває старий логотип шаблону й дає контраст."""
+    """Ніжна темна пляма під логотипом для контрасту з червоним фоном."""
     import numpy as np
     w, h = canvas.size
     yy, xx = np.mgrid[0:h, 0:w]
-    d = np.hypot(xx - LOGO_CENTER[0], yy - LOGO_CENTER[1])
-    a = np.clip((SHADE_EDGE - d) / (SHADE_EDGE - SHADE_CORE), 0, 1) ** 1.5
-    layer = Image.new("RGBA", (w, h), (8, 2, 3, 0))
-    layer.putalpha(Image.fromarray((a * 245).astype("uint8")))
+    d2 = (xx - LOGO_CENTER[0]) ** 2 + (yy - LOGO_CENTER[1]) ** 2
+    a = SHADE_MAX * np.exp(-d2 / (2 * SHADE_SIGMA ** 2))
+    layer = Image.new("RGBA", (w, h), (10, 0, 2, 0))
+    layer.putalpha(Image.fromarray((a * 255).astype("uint8")))
     canvas.alpha_composite(layer)
 
 
