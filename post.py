@@ -96,8 +96,15 @@ def _prompt(deal: Deal) -> str:
 
 
 def _clean(text: str) -> str | None:
+    """Пропускаем только одно нормальное речення українською."""
     text = text.strip().strip("«»\"").strip()
-    return text if 20 <= len(text) <= 400 else None
+    if not text or "\n" in text or "*" in text or not (30 <= len(text) <= 300):
+        return None
+    letters = re.findall(r"[A-Za-zА-Яа-яІіЇїЄєҐґ]", text)
+    cyr = re.findall(r"[А-Яа-яІіЇїЄєҐґ]", text)
+    if not letters or len(cyr) / len(letters) < 0.6 or re.search(r"[ыэъё]", text.lower()):
+        return None
+    return text if text[-1] in ".!…" else text + "."
 
 
 _GEMINI = "https://generativelanguage.googleapis.com/v1beta"
@@ -117,7 +124,7 @@ def _gemini_models(key: str) -> list[str]:
             names.append(n)
     def rank(n):
         nums = [float(x) for x in re.findall(r"\d+(?:\.\d+)?", n)[:1]] or [0]
-        return ("preview" not in n, nums[0], "lite" in n, -len(n))
+        return ("preview" not in n, "lite" in n, nums[0], -len(n))
     return sorted(names, key=rank, reverse=True)[:4]
 
 
@@ -138,10 +145,10 @@ def ai_description(deal: Deal) -> str | None:
             print(f"Gemini список моделей не вдалося: {e}")
             models = []
         for model in models:
-            for attempt in range(2):
+            for attempt in range(1):
                 try:
                     r = requests.post(f"{_GEMINI}/models/{model}:generateContent", params={"key": key},
-                                      timeout=40, json={
+                                      timeout=25, json={
                                           "contents": [{"parts": [{"text": prompt}]}],
                                           "generationConfig": {"temperature": 0.4, "maxOutputTokens": 800},
                                       })
