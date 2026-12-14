@@ -1,5 +1,5 @@
 {
- "offset": 150305189,
+ "offset": 150305190,
  "seen": {},
  "pending": {
   "6": {
@@ -1141,50 +1141,7 @@
   }
  },
  "commands_set": 2,
- "queue": {
-  "613100": {
-   "deal": {
-    "appid": 613100,
-    "name": "House Flipper",
-    "discount": 90,
-    "review_percent": 94,
-    "reviews": 45891,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good"
-   },
-   "t": 1797286949
-  },
-  "254700": {
-   "deal": {
-    "appid": 254700,
-    "name": "Resident Evil 4 (2005)",
-    "discount": 75,
-    "review_percent": 93,
-    "reviews": 27189,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good"
-   },
-   "t": 1797286949
-  }
- },
+ "queue": {},
  "cache": {
   "1337010": {
    "t": 1797285803,
@@ -1530,7 +1487,62 @@
    "t": 1797286949,
    "kind": "good",
    "discount": 40
+  },
+  "204450": {
+   "t": 1797287079,
+   "kind": "good",
+   "discount": 90
+  },
+  "1205450": {
+   "t": 1797287079,
+   "kind": "good",
+   "discount": 80
+  },
+  "424840": {
+   "t": 1797287079,
+   "kind": "good",
+   "discount": 75
+  },
+  "1574580": {
+   "t": 1797287079,
+   "kind": "good",
+   "discount": 75
+  },
+  "969990": {
+   "t": 1797287079,
+   "kind": "good",
+   "discount": 75
+  },
+  "1321440": {
+   "t": 1797287079,
+   "kind": "good",
+   "discount": 75
+  },
+  "1382070": {
+   "t": 1797287079,
+   "kind": "good",
+   "discount": 75
+  },
+  "1451940": {
+   "t": 1797287079,
+   "kind": "good",
+   "discount": 66
+  },
+  "1049410": {
+   "t": 1797287079,
+   "kind": "good",
+   "discount": 60
+  },
+  "1147550": {
+   "t": 1797287079,
+   "kind": "good",
+   "discount": 60
+  },
+  "1435790": {
+   "t": 1797287079,
+   "kind": "good",
+   "discount": 50
   }
  },
- "last_flush": 1797286728
+ "last_flush": 1797287079
 }
