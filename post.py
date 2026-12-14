@@ -84,11 +84,11 @@ def build(deal: Deal, description: str) -> Builder:
     b.add(head).add(deal.name, "text_link", url=deal.url)
     if description:
         b.add("\n\n").add("Що це:", "bold").add(" " + _what_is(description))
+    if deal.coop is not None:
+        b.add("\n\n").add("Кооператив:", "bold").add(" " + (", ".join(deal.coop) if deal.coop else "немає"))
     price = "безкоштовно" if deal.new_price == "0" else f"{deal.new_price}{deal.currency_sign}"
-    b.add("\n\n").add("Ціна:", "bold").add(f" {price}")
     end = ends_text(deal.ends_at)
-    if end:
-        b.add("\n\n").add("Діє до:", "bold").add(f" {end}")
+    b.add("\n\n").add("Ціна:", "bold").add(f" {price}" + (f" до {end}" if end else ""))
     return b
 
 

@@ -44,6 +44,7 @@ class Deal:
     covers: list = field(default_factory=list)  # варианты обложки, см. cover_image()
     ends_at: int | None = None  # unix-время конца скидки
     kind: str = "good"  # first / record / good — см. itad.py
+    coop: list | None = None  # види кооперативу; None — невідомо
 
     @property
     def url(self):
@@ -58,7 +59,8 @@ class Deal:
 
     @classmethod
     def from_dict(cls, d):
-        return cls(**d)
+        known = cls.__dataclass_fields__
+        return cls(**{k: v for k, v in d.items() if k in known})
 
 
 def _get(url, **kw):
@@ -142,6 +144,11 @@ def enrich(deal: Deal) -> Deal | None:
     deal.description_lang_ok = _cyrillic_uk(desc)
     deal.developers = d.get("developers", [])
     deal.genres = [g["description"] for g in d.get("genres", [])]
+    cats = {c.get("id") for c in d.get("categories", [])}
+    deal.coop = [name for cid, name in ((38, "онлайн"), (39, "на одному екрані"), (48, "по локальній мережі"))
+                 if cid in cats]
+    if not deal.coop and 9 in cats:
+        deal.coop = ["є"]
     deal.screenshots = [s["path_full"] for s in d.get("screenshots", [])]
     deal.covers = ["hero_logo", f"{CDN}/{deal.appid}/capsule_616x353.jpg", d.get("header_image", "")]
     html = store_page(deal.appid)
