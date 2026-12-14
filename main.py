@@ -201,7 +201,8 @@ def _on_button(bot, st, admin, q, preview_markup, publish, status_markup):
             from steam import Deal
             deal = Deal.from_dict(p["deal"])
             b = build(deal, p.get("description", ""))
-            buy = {"inline_keyboard": [[{"text": "Відкрити в Steam", "url": deal.url}]]}
+            style = {"record": "danger", "first": "success"}.get(deal.kind, "primary")
+            buy = {"inline_keyboard": [[{"text": "Відкрити в Steam", "url": deal.url, "style": style}]]}
             bot.send_photo(os.environ["TG_CHANNEL"].strip(), png, b.text, b.bot_api(False), buy)
         st["seen"][appid] = {"t": time.time(), "status": "published"}
         del st["pending"][mid]
