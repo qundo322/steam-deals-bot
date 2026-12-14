@@ -158,6 +158,136 @@
    "note": "Немає українського опису в Steam. Відповідай на це превʼю текстом — і я вставлю його як опис.",
    "shot_idx": 0,
    "cover_idx": 0
+  },
+  "9": {
+   "deal": {
+    "appid": 391540,
+    "name": "Undertale",
+    "discount": 80,
+    "review_percent": 96,
+    "reviews": 154826,
+    "old_price": "169",
+    "new_price": "33",
+    "currency_sign": "₴",
+    "description": "UNDERTALE! The RPG game where you don't have to destroy anyone.",
+    "description_lang_ok": false,
+    "developers": [
+     "tobyfox"
+    ],
+    "genres": [
+     "Інді",
+     "Рольові ігри"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/391540/ss_6ded97a2c98473ac1e8a2b3c1419d93fb31b1186.1920x1080.jpg?t=1757349115",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/391540/ss_b9018c41cea2bdfb150609bedfca99b16a5af02a.1920x1080.jpg?t=1757349115",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/391540/ss_b9ec4c53a8ed37f764649c970757c0a1f4948ec1.1920x1080.jpg?t=1757349115",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/391540/ss_edab41f7c9fa287b0d90ebfa3b9219fec6e1b3ed.1920x1080.jpg?t=1757349115",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/391540/ss_a11393d4b437ca75c10521f6baf53fbba9006f0f.1920x1080.jpg?t=1757349115",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/391540/ss_85d6f0db4b5d6207534120c4b51e37dfd2f8dd83.1920x1080.jpg?t=1757349115",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/391540/ss_9025a366676c26046b1d08e94ab1a73406aa11db.1920x1080.jpg?t=1757349115"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/391540/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/391540/header.jpg?t=1757349115"
+    ],
+    "ends_at": 1797530400
+   },
+   "description": "",
+   "note": "Немає українського опису в Steam. Відповідай на це превʼю текстом — і я вставлю його як опис.",
+   "shot_idx": 0,
+   "cover_idx": 0
+  },
+  "10": {
+   "deal": {
+    "appid": 247080,
+    "name": "Crypt of the NecroDancer",
+    "discount": 90,
+    "review_percent": 95,
+    "reviews": 12618,
+    "old_price": "325",
+    "new_price": "32",
+    "currency_sign": "₴",
+    "description": "Crypt of the NecroDancer is an award winning hardcore roguelike rhythm game. Move to the music and deliver beatdowns to the beat! Groove to the epic Danny Baranowsky soundtrack, or select songs from your own MP3 collection!",
+    "description_lang_ok": false,
+    "developers": [
+     "Brace Yourself Games"
+    ],
+    "genres": [
+     "Бойовики",
+     "Інді",
+     "Рольові ігри"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/247080/ss_849069b2208a21d5adfc00d67e5b8b428e2d0677.1920x1080.jpg?t=1796342161",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/247080/ss_bb057affa1f4ccac14d1a58e5707cd0fd66e82e7.1920x1080.jpg?t=1796342161",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/247080/ss_1185c7db3fb1bc004b09550db103678ed727e03e.1920x1080.jpg?t=1796342161",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/247080/ss_4a0424f7045cc8a0c82d796130ad74bae7b9277a.1920x1080.jpg?t=1796342161",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/247080/ss_4cb7271c0eba37c15afd2c64cc1b58c0c386f4e2.1920x1080.jpg?t=1796342161",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/247080/ss_eb4eadcb19bd37d202e80ba64e1e47f2029f890f.1920x1080.jpg?t=1796342161"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/247080/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/247080/d82a7663aad7a678370462212071264cbee7fb47/header.jpg?t=1796342161"
+    ],
+    "ends_at": 1797530400
+   },
+   "description": "",
+   "note": "Немає українського опису в Steam. Відповідай на це превʼю текстом — і я вставлю його як опис.",
+   "shot_idx": 0,
+   "cover_idx": 0
+  },
+  "11": {
+   "deal": {
+    "appid": 1318690,
+    "name": "shapez",
+    "discount": 90,
+    "review_percent": 96,
+    "reviews": 8486,
+    "old_price": "225",
+    "new_price": "22",
+    "currency_sign": "₴",
+    "description": "shapez — це мінімалістична гра про будівництво фабрики, де вам доведеться автоматизувати фігури шляхом виділення та об’єднання виробничих ліній. Ви матимете справу з щодалі складнішими формами та розвиватимете свою фабрику. Дайте волю фантазії!",
+    "description_lang_ok": true,
+    "developers": [
+     "Tobias Springer"
+    ],
+    "genres": [
+     "Казуальні ігри",
+     "Інді",
+     "Симулятори",
+     "Стратегії"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1318690/ss_ee76fa2e3259ab077b8a711b394cf6668d4ec93a.1920x1080.jpg?t=1788789036",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1318690/ss_13235b05cdd091dc835c68419fa440e6bbfd5114.1920x1080.jpg?t=1788789036",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1318690/ss_61485350ef27278b9986c183c6c31f1054a7a328.1920x1080.jpg?t=1788789036",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1318690/ss_c29698e5ed36295747bc6a6aec94a8ddcc0896ee.1920x1080.jpg?t=1788789036",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1318690/ss_72e11e9a4f32d1f9d464322698a29f8d8e3cd610.1920x1080.jpg?t=1788789036",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1318690/ss_745de21042356e854b505f5c6d117a9975c5850f.1920x1080.jpg?t=1788789036",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1318690/ss_36db98483820927d22c12361afe32262030bf839.1920x1080.jpg?t=1788789036",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1318690/ss_c5dfe9bfe62ed66ea74df0cd73d0709edd5f9a0d.1920x1080.jpg?t=1788789036",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1318690/ss_ae0b0a2881a3e383490b713f5930584000920193.1920x1080.jpg?t=1788789036",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1318690/ss_b6790c51cc24865faed6e02c86c479f4c8ae6088.1920x1080.jpg?t=1788789036",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1318690/ss_aebe262b458927b6c43f76608b1ad53cd7096e17.1920x1080.jpg?t=1788789036",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1318690/ss_93efbcea3e54c837f290b2293c10715d7839d69a.1920x1080.jpg?t=1788789036",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1318690/ss_e0f7da9f2b4e77278c74e724032c922b77fa44f7.1920x1080.jpg?t=1788789036",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1318690/ss_c64adcc25c3935b343b2a6c63e1bad55c7e7a0f5.1920x1080.jpg?t=1788789036",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1318690/ss_bff03f5015869dd98d298bbe67b7de02a2cf91a5.1920x1080.jpg?t=1788789036"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1318690/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1318690/header.jpg?t=1788789036"
+    ],
+    "ends_at": 1797530400
+   },
+   "description": "shapez — це мінімалістична гра про будівництво фабрики, де вам доведеться автоматизувати фігури шляхом виділення та об’єднання виробничих ліній.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
   }
  }
 }
