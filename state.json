@@ -1141,7 +1141,239 @@
   }
  },
  "commands_set": 2,
- "queue": {},
+ "queue": {
+  "613100": {
+   "deal": {
+    "appid": 613100,
+    "name": "House Flipper",
+    "discount": 90,
+    "review_percent": 94,
+    "reviews": 45891,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good"
+   },
+   "t": 1797287278
+  },
+  "204450": {
+   "deal": {
+    "appid": 204450,
+    "name": "Call of Juarez: Gunslinger",
+    "discount": 90,
+    "review_percent": 94,
+    "reviews": 10346,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good"
+   },
+   "t": 1797287278
+  },
+  "254700": {
+   "deal": {
+    "appid": 254700,
+    "name": "Resident Evil 4 (2005)",
+    "discount": 75,
+    "review_percent": 93,
+    "reviews": 27189,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good"
+   },
+   "t": 1797287278
+  },
+  "1205450": {
+   "deal": {
+    "appid": 1205450,
+    "name": "Turnip Boy Commits Tax Evasion",
+    "discount": 80,
+    "review_percent": 95,
+    "reviews": 7153,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good"
+   },
+   "t": 1797287278
+  },
+  "424840": {
+   "deal": {
+    "appid": 424840,
+    "name": "Little Nightmares",
+    "discount": 75,
+    "review_percent": 94,
+    "reviews": 19164,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good"
+   },
+   "t": 1797287278
+  },
+  "1574580": {
+   "deal": {
+    "appid": 1574580,
+    "name": "Strange Horticulture",
+    "discount": 75,
+    "review_percent": 95,
+    "reviews": 10179,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good"
+   },
+   "t": 1797287278
+  },
+  "969990": {
+   "deal": {
+    "appid": 969990,
+    "name": "SpongeBob SquarePants: Battle for Bikini Bottom - Rehydrated",
+    "discount": 75,
+    "review_percent": 95,
+    "reviews": 9493,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good"
+   },
+   "t": 1797287278
+  },
+  "1321440": {
+   "deal": {
+    "appid": 1321440,
+    "name": "Cassette Beasts",
+    "discount": 75,
+    "review_percent": 95,
+    "reviews": 6376,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good"
+   },
+   "t": 1797287278
+  },
+  "1382070": {
+   "deal": {
+    "appid": 1382070,
+    "name": "Viewfinder",
+    "discount": 75,
+    "review_percent": 92,
+    "reviews": 6538,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good"
+   },
+   "t": 1797287278
+  },
+  "1574820": {
+   "deal": {
+    "appid": 1574820,
+    "name": "Until Then",
+    "discount": 70,
+    "review_percent": 97,
+    "reviews": 9921,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good"
+   },
+   "t": 1797287278
+  },
+  "333600": {
+   "deal": {
+    "appid": 333600,
+    "name": "NEKOPARA Vol. 1",
+    "discount": 70,
+    "review_percent": 93,
+    "reviews": 7753,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good"
+   },
+   "t": 1797287278
+  }
+ },
  "cache": {
   "1337010": {
    "t": 1797285803,
