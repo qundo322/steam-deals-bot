@@ -1,6 +1,15 @@
 {
- "offset": 150305194,
- "seen": {},
+ "offset": 150305196,
+ "seen": {
+  "296490": {
+   "t": 1797287552.1824496,
+   "status": "skipped"
+  },
+  "613100": {
+   "t": 1797287555.2793982,
+   "status": "published"
+  }
+ },
  "pending": {
   "6": {
    "deal": {
@@ -1090,113 +1099,6 @@
    "note": null,
    "shot_idx": 0,
    "cover_idx": 1
-  },
-  "29": {
-   "deal": {
-    "appid": 296490,
-    "name": "GemCraft - Chasing Shadows",
-    "discount": 80,
-    "review_percent": 95,
-    "reviews": 2649,
-    "old_price": "225",
-    "new_price": "45",
-    "currency_sign": "₴",
-    "description": "An epic, challenging tower defense game with an emphasis on strategy and replayability. Summon gems of immense magical potency and harness their unique abilities against a seemingly endless horde of monsters. The archdemon seeks to swallow the world, and you must journey to stand against her.",
-    "description_lang_ok": false,
-    "developers": [
-     "Game in a Bottle"
-    ],
-    "genres": [
-     "Бойовики",
-     "Інді",
-     "Стратегії"
-    ],
-    "screenshots": [
-     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/296490/ss_0fe6b7d1b1aa7df3483636799d8fc5f9a0095f79.1920x1080.jpg?t=1726580940",
-     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/296490/ss_2759621268a07851a8229c4b82e7cf61e526008f.1920x1080.jpg?t=1726580940",
-     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/296490/ss_3f0bb02e70d90587d7ca2673e1e3d0e0aade68d8.1920x1080.jpg?t=1726580940",
-     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/296490/ss_48b81fa3b68e8526e497f8a2e3028797dfbc875e.1920x1080.jpg?t=1726580940",
-     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/296490/ss_4c7c249d5439553bc4e450bc7c9a906d6a757f18.1920x1080.jpg?t=1726580940",
-     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/296490/ss_1d74c4560775a39bc1737469b1aa1d157aabf833.1920x1080.jpg?t=1726580940",
-     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/296490/ss_be1341f1ae86c4e365e33e2e8f7f9dcacb4dbfd3.1920x1080.jpg?t=1726580940",
-     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/296490/ss_e6b28b9f10073ae22df524ee92fd51818fcbef1e.1920x1080.jpg?t=1726580940",
-     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/296490/ss_dd20617c1c748ef73f9e62bb7ff8e784824023ee.1920x1080.jpg?t=1726580940",
-     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/296490/ss_326233d87dba6850527f932e58ca143857a9fefe.1920x1080.jpg?t=1726580940",
-     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/296490/ss_434cb3c8e8714f290356980a2574372f1ee6718e.1920x1080.jpg?t=1726580940",
-     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/296490/ss_84df7896319d5289a096a7704ec339f491b9c9f7.1920x1080.jpg?t=1726580940",
-     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/296490/ss_9f686c11a0f69fb9e47ef9c4f038175f8b4f2d33.1920x1080.jpg?t=1726580940"
-    ],
-    "covers": [
-     "hero_logo",
-     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/296490/capsule_616x353.jpg",
-     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/296490/header.jpg?t=1726580940"
-    ],
-    "ends_at": 1797530400,
-    "kind": "good"
-   },
-   "description": "Це стратегічна незалежна гра GemCraft - Chasing Shadows від студії Game in a Bottle про створення магічних самоцвітів для захисту від нескінченних орд монстрів.",
-   "note": null,
-   "shot_idx": 0,
-   "cover_idx": 2
-  },
-  "40": {
-   "deal": {
-    "appid": 613100,
-    "name": "House Flipper",
-    "discount": 90,
-    "review_percent": 94,
-    "reviews": 45891,
-    "old_price": "515",
-    "new_price": "51",
-    "currency_sign": "₴",
-    "description": "House Flipper — це унікальний шанс стати уособленням команди ремонтників. Купуйте, ремонтуйте і перебудовуйте домівки. Вдихайте в них нове життя і продавайте з прибутком!",
-    "description_lang_ok": true,
-    "developers": [
-     "Empyrean"
-    ],
-    "genres": [
-     "Бойовики",
-     "Пригоди",
-     "Казуальні ігри",
-     "Інді",
-     "MMO",
-     "Симулятори",
-     "Стратегії"
-    ],
-    "screenshots": [
-     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/ss_66b4628cedb499f8c72661125cc9c800eef17ae1.1920x1080.jpg?t=1796328472",
-     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/ss_3f556347267bfb571fbdba2eca76a83888570682.1920x1080.jpg?t=1796328472",
-     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/ss_47c2f0a7765e97ff531acac0be7481eaf0084d8f.1920x1080.jpg?t=1796328472",
-     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/ss_d60e717912e65c85243393552c96b96efe949d96.1920x1080.jpg?t=1796328472",
-     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/ss_b64845472594e09fe51dec5471d8da6599ec57a4.1920x1080.jpg?t=1796328472",
-     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/ss_7edd1f1c639fd9d0997078d06d3ae54d255c6880.1920x1080.jpg?t=1796328472",
-     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/ss_76bacf38b6c6391b26d47ae9088aa1fd5a8d0165.1920x1080.jpg?t=1796328472",
-     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/ss_48948693e47ab6a31dd663ca1a5d54b5ae8343b4.1920x1080.jpg?t=1796328472",
-     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/ss_caab9e297747fadd8dfd72e7db4a635df0866ec9.1920x1080.jpg?t=1796328472",
-     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/ss_81c7b6394023ca0e8f2db2b001e726c7926a0342.1920x1080.jpg?t=1796328472",
-     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/ss_a2063a86277145a9ec7429b68e824983b7fa095c.1920x1080.jpg?t=1796328472",
-     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/ss_7fa5d0e9ef2805ac926bf2d3bc0f3482249be904.1920x1080.jpg?t=1796328472",
-     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/ss_a020beb1369b9aca13a03a6bf578a04e3046b2b2.1920x1080.jpg?t=1796328472",
-     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/ss_7f0da624d33d7fc40d44c54ebd843f7279099b6d.1920x1080.jpg?t=1796328472",
-     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/ss_1cc28d87420010ab9d579e4480a62cc9f492a383.1920x1080.jpg?t=1796328472",
-     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/ss_b9aaab784fa745c8aa4adfb6cb5a821b4cd87d36.1920x1080.jpg?t=1796328472",
-     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/ss_13b9ba0235eeabe78fc7daf9c4c2326d6050f1f3.1920x1080.jpg?t=1796328472",
-     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/ss_cc86830b7acf055a3aaaf745585dd65a185d8d69.1920x1080.jpg?t=1796328472",
-     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/ss_b8d0758dd7609909228bce6a368cadc6db81e39a.1920x1080.jpg?t=1796328472",
-     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/ss_9dd6120721d0f75eee8c6fa4ff72b83e8882901e.1920x1080.jpg?t=1796328472"
-    ],
-    "covers": [
-     "hero_logo",
-     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/capsule_616x353.jpg",
-     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/6cee40fe293f0bab47534e78bcda64487902efc1/header.jpg?t=1796328472"
-    ],
-    "ends_at": 1797530400,
-    "kind": "good"
-   },
-   "description": "Це унікальний симулятор від студії Empyrean, де ви зможете купувати занедбані домівки, самостійно ремонтувати їх, переплановувати простір та продавати з вигодою.",
-   "note": null,
-   "shot_idx": 0,
-   "cover_idx": 0
   },
   "41": {
    "deal": {
