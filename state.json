@@ -1478,53 +1478,95 @@
    "note": null,
    "shot_idx": 0,
    "cover_idx": 0
-  }
- },
- "commands_set": 2,
- "queue": {
-  "1574820": {
+  },
+  "59": {
    "deal": {
     "appid": 1574820,
     "name": "Until Then",
     "discount": 70,
     "review_percent": 97,
     "reviews": 9921,
-    "old_price": "",
-    "new_price": "",
+    "old_price": "415",
+    "new_price": "124",
     "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good"
+    "description": "Доленосна зустріч запускає ланцюгову реакцію, що перевертає життя Марка з ніг на голову. Люди зникають, а спогади стають ненадійними. Розкрийте приховану правду разом з Марком та його друзями в цій сюжетній пригоді та поспішайте розгадати таємницю, доки не стало запізно.",
+    "description_lang_ok": true,
+    "developers": [
+     "Polychroma Games"
+    ],
+    "genres": [
+     "Пригоди",
+     "Казуальні ігри",
+     "Інді"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1574820/ss_8403d06de2c801d99bc743c105cd6ef049743d60.1920x1080.jpg?t=1792006715",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1574820/ss_ff91546cd6ee7c38fbf4afff9d86547cafe38716.1920x1080.jpg?t=1792006715",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1574820/ss_08313dfafae7c5654cb7b02797b12cfaf2a92bf3.1920x1080.jpg?t=1792006715",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1574820/ss_e0624b2df615d8ef8b9c76425b78a7114860f773.1920x1080.jpg?t=1792006715",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1574820/ss_786995d3479f73960c1e7771e0a8595d3e0c5943.1920x1080.jpg?t=1792006715",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1574820/ss_ba61d70c7eaa31eb02d16a64b845d2438eb45239.1920x1080.jpg?t=1792006715",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1574820/ss_5bf453adf1e11f83b46cea1c7b3623a229f88aa8.1920x1080.jpg?t=1792006715",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1574820/ss_9a69f08835d4a0bcfa11c310c9dedc6e2c14077d.1920x1080.jpg?t=1792006715",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1574820/ss_7a6b9d48d8d4d993560c9bc44bb3c02ceca52c3f.1920x1080.jpg?t=1792006715"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1574820/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1574820/header.jpg?t=1792006715"
+    ],
+    "ends_at": 1797444000,
+    "kind": "good",
+    "coop": []
    },
-   "t": 1797287278
+   "description": "Це сюжетна пригодницька незалежна гра Until Then від Polychroma Games про доленосну зустріч Марка та його друзів, що перевертає життя з ніг на голову та змушує розгадати таємницю зникнення людей.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
   },
-  "333600": {
+  "60": {
    "deal": {
     "appid": 333600,
     "name": "NEKOPARA Vol. 1",
     "discount": 70,
     "review_percent": 93,
     "reviews": 7753,
-    "old_price": "",
-    "new_price": "",
+    "old_price": "225",
+    "new_price": "67",
     "currency_sign": "₴",
-    "description": "",
+    "description": "What's NEKOPARA? Why, it's a cat paradise! Kashou Minaduki, the son of a long line of Japanese confection makers moved out to open his own shop \"La Soleil\" as a patisserie.",
     "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good"
+    "developers": [
+     "NEKO WORKs"
+    ],
+    "genres": [
+     "Казуальні ігри",
+     "Інді"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/333600/ss_a41e06f39ef50377dd1a04398578f5018de5d064.1920x1080.jpg?t=1656892670",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/333600/ss_3433d14f96ebcd1b3cd7d3c1d79170eecdeb0577.1920x1080.jpg?t=1656892670",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/333600/ss_8d26d27426fdfe46b252cb21bcdcbde64c44fb3d.1920x1080.jpg?t=1656892670",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/333600/ss_4bfd66ccc83135641d5aba3a72227bd4d533333e.1920x1080.jpg?t=1656892670",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/333600/ss_d89a81cf861b81c1d9b51206cccd0f7efbbf58b5.1920x1080.jpg?t=1656892670"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/333600/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/333600/header.jpg?t=1656892670"
+    ],
+    "ends_at": 1797530400,
+    "kind": "good",
+    "coop": []
    },
-   "t": 1797287278
+   "description": "Це романтична незалежна казуальна гра про кондитера Касьо Мінадукі від NEKO WORKs, який відкриває власну крамницю та зустрічає милих дівчат-котиків.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
   }
  },
+ "commands_set": 2,
+ "queue": {},
  "cache": {
   "1337010": {
    "t": 1797285803,
@@ -1927,5 +1969,5 @@
    "discount": 50
   }
  },
- "last_flush": 1797314783
+ "last_flush": 1797322029
 }
