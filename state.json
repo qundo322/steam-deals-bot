@@ -1514,76 +1514,144 @@
    "note": null,
    "shot_idx": 0,
    "cover_idx": 0
-  }
- },
- "commands_set": 2,
- "queue": {
-  "282070": {
+  },
+  "63": {
    "deal": {
     "appid": 282070,
     "name": "This War of Mine",
     "discount": 90,
     "review_percent": 92,
     "reviews": 23193,
-    "old_price": "",
-    "new_price": "",
+    "old_price": "415",
+    "new_price": "41",
     "currency_sign": "₴",
-    "description": "",
+    "description": "In This War Of Mine you do not play as an elite soldier, rather a group of civilians trying to survive in a besieged city; struggling with lack of food, medicine and constant danger from snipers and hostile scavengers. The game provides an experience of war seen from an entirely new angle.",
     "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
+    "developers": [
+     "11 bit studios"
+    ],
+    "genres": [
+     "Пригоди",
+     "Інді",
+     "Симулятори"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282070/ss_9a8e8724d4bc5a1ffc25b5aa52ed0400a856db6b.1920x1080.jpg?t=1796731052",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282070/ss_2aebf3f26978369655c9d4316e627b084fa0a69e.1920x1080.jpg?t=1796731052",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282070/ss_b65e44e1c5aa6ac2ea2d2b8f0eb94ff55c3cbd75.1920x1080.jpg?t=1796731052",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282070/ss_60caf1baf885322cd45c0f6a84a19b112316b04f.1920x1080.jpg?t=1796731052",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282070/ss_35f5bbc7b4bcdf0f48c93d055705594ea4749336.1920x1080.jpg?t=1796731052",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282070/ss_69d59279fc6ac19a5c30a8209d753b1e8728fa40.1920x1080.jpg?t=1796731052",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282070/ss_d17fe787849891db9b1c7f5c0d1eb079affc6f0f.1920x1080.jpg?t=1796731052",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282070/ss_64243910e65df2963f953baa9d6056283205ea6f.1920x1080.jpg?t=1796731052",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282070/ss_03f1ffbb3b36999da7ab1305c4a2b6f54b057478.1920x1080.jpg?t=1796731052",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282070/ss_095feca4f334b0740d52bb3a58fca6d7c624265e.1920x1080.jpg?t=1796731052",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282070/ss_28b7b1cd18ad4d4be25fef898a359445c0fcc9b2.1920x1080.jpg?t=1796731052",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282070/ss_93b1ffea395ccc8d6f16dbd5d003efbb66f2f04e.1920x1080.jpg?t=1796731052"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282070/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282070/26fb8c9bb7b9e3a17469d8026ee3fa510ee7f8f5/header.jpg?t=1796731052"
+    ],
+    "ends_at": 1797530400,
     "kind": "good",
-    "coop": null
+    "coop": []
    },
-   "t": 1797357873
+   "description": "Це сувора симуляція виживання від 11 bit studios у жанрі пригодницької незалежної гри, де група цивільних намагається вижити в обложеному місті в умовах нестачі їжі та постійної небезпеки від снайперів.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
   },
-  "7670": {
+  "64": {
    "deal": {
     "appid": 7670,
     "name": "BioShock™ (2007)",
     "discount": 80,
     "review_percent": 93,
     "reviews": 12879,
-    "old_price": "",
-    "new_price": "",
+    "old_price": "289",
+    "new_price": "58",
     "currency_sign": "₴",
-    "description": "",
+    "description": "BioShock is a shooter unlike any you've ever played, loaded with weapons and tactics never seen. You'll have a complete arsenal at your disposal from simple revolvers to grenade launchers and chemical throwers, but you'll also be forced to genetically modify your DNA to create an even more deadly weapon: you.",
     "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
+    "developers": [
+     "2K Boston",
+     "2K Australia"
+    ],
+    "genres": [
+     "Бойовики",
+     "Рольові ігри"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7670/0000002508.1920x1080.jpg?t=1796926728",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7670/0000002509.1920x1080.jpg?t=1796926728",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7670/0000002510.1920x1080.jpg?t=1796926728",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7670/0000002511.1920x1080.jpg?t=1796926728",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7670/0000002512.1920x1080.jpg?t=1796926728",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7670/0000002513.1920x1080.jpg?t=1796926728",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7670/0000002514.1920x1080.jpg?t=1796926728",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7670/0000002515.1920x1080.jpg?t=1796926728",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7670/0000002517.1920x1080.jpg?t=1796926728"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7670/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7670/header.jpg?t=1796926728"
+    ],
+    "ends_at": 1797616800,
     "kind": "good",
-    "coop": null
+    "coop": []
    },
-   "t": 1797357873
+   "description": "Це шутер від першої особи з рольовими елементами від студії 2K Boston, у якому гравці досліджують підводне місто та використовують генетичні модифікації разом із традиційним арсеналом зброї.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
   },
-  "1944430": {
+  "65": {
    "deal": {
     "appid": 1944430,
     "name": "Amnesia: The Bunker",
     "discount": 80,
     "review_percent": 94,
     "reviews": 6654,
-    "old_price": "",
-    "new_price": "",
+    "old_price": "515",
+    "new_price": "103",
     "currency_sign": "₴",
-    "description": "",
+    "description": "Amnesia: The Bunker is a first-person horror game set in a WW1 bunker. A relentless, AI-driven monster stalks you. Survival depends on finding tools, crafting items, and keeping the lights on.",
     "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
+    "developers": [
+     "Frictional Games"
+    ],
+    "genres": [
+     "Бойовики",
+     "Пригоди",
+     "Інді"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1944430/ss_aefa02b00622834d9dc4dc63e63c34f60fcb8521.1920x1080.jpg?t=1786607210",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1944430/ss_9b76a5884a33d51e67a4b46ff1037dab6e49b354.1920x1080.jpg?t=1786607210",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1944430/ss_ca819d1e17bdff120bfe48994e5b2f42e95530ee.1920x1080.jpg?t=1786607210",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1944430/ss_8c58ab8d9364ba43b2ca9991d430dd927479a795.1920x1080.jpg?t=1786607210",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1944430/ss_53781c56e0213c9651fb4d8bc6c2e52bfc16134b.1920x1080.jpg?t=1786607210"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1944430/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1944430/header.jpg?t=1786607210"
+    ],
+    "ends_at": 1797440400,
     "kind": "good",
-    "coop": null
+    "coop": []
    },
-   "t": 1797357873
-  },
+   "description": "Це пригодницький бойовик і незалежна гра від Frictional Games під назвою Amnesia: The Bunker, де доводиться виживати в бункері часів першої світової війни, рятуючись від жахливого монстра за допомогою світла та саморобних предметів.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
+  }
+ },
+ "commands_set": 2,
+ "queue": {
   "692850": {
    "deal": {
     "appid": 692850,
@@ -2133,5 +2201,5 @@
    "discount": 40
   }
  },
- "last_flush": 1797350983
+ "last_flush": 1797358192
 }
