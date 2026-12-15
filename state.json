@@ -1332,73 +1332,156 @@
    "note": null,
    "shot_idx": 0,
    "cover_idx": 0
-  }
- },
- "commands_set": 2,
- "queue": {
-  "969990": {
+  },
+  "56": {
    "deal": {
     "appid": 969990,
     "name": "SpongeBob SquarePants: Battle for Bikini Bottom - Rehydrated",
     "discount": 75,
     "review_percent": 95,
     "reviews": 9493,
-    "old_price": "",
-    "new_price": "",
+    "old_price": "446",
+    "new_price": "111",
     "currency_sign": "₴",
-    "description": "",
+    "description": "Are you ready, kids? The cult classic is back, faithfully remade in spongetastic splendor! Play as SpongeBob, Patrick and Sandy and show the evil Plankton that crime pays even less than Mr. Krabs.",
     "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good"
+    "developers": [
+     "Purple Lamp"
+    ],
+    "genres": [
+     "Бойовики",
+     "Пригоди",
+     "Казуальні ігри"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969990/ss_7c2e060df8300baacac0d0c1e8b530953e476b3d.1920x1080.jpg?t=1754079607",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969990/ss_ca18f3fd972845e5a2649392536b89ad18b9ff8f.1920x1080.jpg?t=1754079607",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969990/ss_9d0b0290c5dd4fc9f1920767ec1e7bcf445abc57.1920x1080.jpg?t=1754079607",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969990/ss_af4373108d60293bdbf88a83880312bdf7fc2ff2.1920x1080.jpg?t=1754079607",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969990/ss_59327e8619ecbf985a2f7f21fde688398e9291a2.1920x1080.jpg?t=1754079607",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969990/ss_4e18a7d8ae51c44cf21d11979dbe6de6de876b69.1920x1080.jpg?t=1754079607",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969990/ss_ed38c5546bdd81028f26ecea662eef919e05c7ae.1920x1080.jpg?t=1754079607",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969990/ss_341e6927648ffcb0b103565a42ab90c2d182e2e5.1920x1080.jpg?t=1754079607",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969990/ss_53f7746120d2b1bc5779c5759c076672400a657d.1920x1080.jpg?t=1754079607",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969990/ss_4b557ce3f3f65de069428e9f4a3d660892455ce3.1920x1080.jpg?t=1754079607",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969990/ss_45d83359cafa20c685e5e249c965958180dd3440.1920x1080.jpg?t=1754079607",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969990/ss_093cb1594cff3c33e023fb424ab9290889b90645.1920x1080.jpg?t=1754079607",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969990/ss_66f086bcd2014fea6f11456422d95e1170ee0c39.1920x1080.jpg?t=1754079607",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969990/ss_ad3e72d02fc4270906e605ad4df02189843a68d2.1920x1080.jpg?t=1754079607"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969990/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969990/header.jpg?t=1754079607"
+    ],
+    "ends_at": 1797530400,
+    "kind": "good",
+    "coop": [
+     "онлайн",
+     "на одному екрані"
+    ]
    },
-   "t": 1797287278
+   "description": "Це пригодницький бойовик з улюбленими героями від студії Purple Lamp за мотивами культового мультсеріалу про пригоди у підводному місті Бікіні Боттом.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
   },
-  "1321440": {
+  "57": {
    "deal": {
     "appid": 1321440,
     "name": "Cassette Beasts",
     "discount": 75,
     "review_percent": 95,
     "reviews": 6376,
-    "old_price": "",
-    "new_price": "",
+    "old_price": "415",
+    "new_price": "103",
     "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good"
+    "description": "Збирайте крутезних монстрів і використовуйте в покрокових боях у цій RPG у відкритому світі — тепер і в онлайн-мультиплеєрі. Комбінуйте їх завдяки системі поєднання Cassette Beasts і створюйте унікальних та потужних істот!",
+    "description_lang_ok": true,
+    "developers": [
+     "Bytten Studio"
+    ],
+    "genres": [
+     "Інді",
+     "Рольові ігри"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1321440/ss_8c6d904950b675f8cb2e0255a1f5b06d7898bc5b.1920x1080.jpg?t=1789482081",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1321440/ss_580f8e3d83ab9357cface16e0272eb541f51984e.1920x1080.jpg?t=1789482081",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1321440/ss_aaa30fb9959b16d8026ac1e83a3bb0e8c591ed8b.1920x1080.jpg?t=1789482081",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1321440/ss_4b4231e199091054d443b319f97811646fbab9d4.1920x1080.jpg?t=1789482081",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1321440/ss_e06730aacd65dbeb420adbc7dcdb71226ea979aa.1920x1080.jpg?t=1789482081",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1321440/ss_ab46d3e31213f572e72b7284ef7fad1fc1bcf8d1.1920x1080.jpg?t=1789482081",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1321440/ss_bc1c98e4072a2eb8460f5c79dd7e98fcd97d2452.1920x1080.jpg?t=1789482081",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1321440/ss_4827bdcc9c85974fed63970ef4677e3ab14ef217.1920x1080.jpg?t=1789482081"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1321440/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1321440/header.jpg?t=1789482081"
+    ],
+    "ends_at": 1797530400,
+    "kind": "good",
+    "coop": [
+     "на одному екрані"
+    ]
    },
-   "t": 1797287278
+   "description": "Це незалежна рольова гра з відкритим світом від Bytten Studio, де ви збираєте та поєднуєте дивовижних монстрів для участі у захопливих покрокових боях разом із друзями.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
   },
-  "1382070": {
+  "58": {
    "deal": {
     "appid": 1382070,
     "name": "Viewfinder",
     "discount": 75,
     "review_percent": 92,
     "reviews": 6538,
-    "old_price": "",
-    "new_price": "",
+    "old_price": "515",
+    "new_price": "128",
     "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good"
+    "description": "Звичайний фотоапарат допоможе вам змінити реальність засумніватися у власному сприйнятті і навіть змінити світ. Viewfinder — нова одиночна гра-головоломка, яка захопить вас на багато годин. Розкрийте давно забуті таємниці!",
+    "description_lang_ok": true,
+    "developers": [
+     "Sad Owl Studios"
+    ],
+    "genres": [
+     "Пригоди",
+     "Інді"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382070/ss_504c7776817cb8a36104b31d803d18acf52b669f.1920x1080.jpg?t=1764842475",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382070/ss_6ab66f69441e3168c97bbe8020603faa75fffa48.1920x1080.jpg?t=1764842475",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382070/ss_1392613d4ff0f7c3f989cc899cb40ce93b3ff8fb.1920x1080.jpg?t=1764842475",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382070/ss_080379206cfd1972567fce770bb79ee4b6b35d6c.1920x1080.jpg?t=1764842475",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382070/ss_d1a7f46de9bee3cf60f938f82ca80046802f17ca.1920x1080.jpg?t=1764842475",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382070/ss_9c9a0cdfda4c09caa0e01db6d78dbafcae657291.1920x1080.jpg?t=1764842475",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382070/ss_101672d3c7696af1735e314eef94d6a24d803d82.1920x1080.jpg?t=1764842475",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382070/ss_8b6ebaa1da4aef08d74c48614332e30c7d3746ca.1920x1080.jpg?t=1764842475",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382070/ss_c222af7cb874aafa898742fa54cb8da388c50960.1920x1080.jpg?t=1764842475",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382070/ss_d22c4b6658142f800ca80c34582c988ca9b34858.1920x1080.jpg?t=1764842475",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382070/ss_0572f35886747ab7112e2d8212555750cb0bcb70.1920x1080.jpg?t=1764842475",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382070/ss_0d442ca1fedde703523ab314a174b2df5b25ef36.1920x1080.jpg?t=1764842475",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382070/ss_11804e68a0eae8e94d25503f228ce981f2c2125b.1920x1080.jpg?t=1764842475"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382070/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382070/a69eb56f73446624325dec8a4fe74dc4ae09fb96/header.jpg?t=1764842475"
+    ],
+    "ends_at": 1797530400,
+    "kind": "good",
+    "coop": []
    },
-   "t": 1797287278
-  },
+   "description": "Це нова пригодницька головоломка-головоломка від студії Sad Owl Studios під назвою Viewfinder, де звичайний фотоапарат дозволяє змінювати реальність, розкривати старі таємниці та досліджувати унікальний світ.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
+  }
+ },
+ "commands_set": 2,
+ "queue": {
   "1574820": {
    "deal": {
     "appid": 1574820,
@@ -1844,5 +1927,5 @@
    "discount": 50
   }
  },
- "last_flush": 1797307543
+ "last_flush": 1797314783
 }
