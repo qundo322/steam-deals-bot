@@ -1,5 +1,5 @@
 {
- "offset": 150305214,
+ "offset": 150305215,
  "seen": {
   "296490": {
    "t": 1797287552.1824496,
@@ -11,6 +11,10 @@
   },
   "969990": {
    "t": 1797328830.7433984,
+   "status": "published"
+  },
+  "7670": {
+   "t": 1797372884.8378847,
    "status": "published"
   }
  },
@@ -1559,51 +1563,6 @@
     "coop": []
    },
    "description": "Це сувора симуляція виживання від 11 bit studios у жанрі пригодницької незалежної гри, де група цивільних намагається вижити в обложеному місті в умовах нестачі їжі та постійної небезпеки від снайперів.",
-   "note": null,
-   "shot_idx": 0,
-   "cover_idx": 0
-  },
-  "64": {
-   "deal": {
-    "appid": 7670,
-    "name": "BioShock™ (2007)",
-    "discount": 80,
-    "review_percent": 93,
-    "reviews": 12879,
-    "old_price": "289",
-    "new_price": "58",
-    "currency_sign": "₴",
-    "description": "BioShock is a shooter unlike any you've ever played, loaded with weapons and tactics never seen. You'll have a complete arsenal at your disposal from simple revolvers to grenade launchers and chemical throwers, but you'll also be forced to genetically modify your DNA to create an even more deadly weapon: you.",
-    "description_lang_ok": false,
-    "developers": [
-     "2K Boston",
-     "2K Australia"
-    ],
-    "genres": [
-     "Бойовики",
-     "Рольові ігри"
-    ],
-    "screenshots": [
-     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7670/0000002508.1920x1080.jpg?t=1796926728",
-     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7670/0000002509.1920x1080.jpg?t=1796926728",
-     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7670/0000002510.1920x1080.jpg?t=1796926728",
-     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7670/0000002511.1920x1080.jpg?t=1796926728",
-     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7670/0000002512.1920x1080.jpg?t=1796926728",
-     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7670/0000002513.1920x1080.jpg?t=1796926728",
-     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7670/0000002514.1920x1080.jpg?t=1796926728",
-     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7670/0000002515.1920x1080.jpg?t=1796926728",
-     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7670/0000002517.1920x1080.jpg?t=1796926728"
-    ],
-    "covers": [
-     "hero_logo",
-     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7670/capsule_616x353.jpg",
-     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7670/header.jpg?t=1796926728"
-    ],
-    "ends_at": 1797616800,
-    "kind": "good",
-    "coop": []
-   },
-   "description": "Це шутер від першої особи з рольовими елементами від студії 2K Boston, у якому гравці досліджують підводне місто та використовують генетичні модифікації разом із традиційним арсеналом зброї.",
    "note": null,
    "shot_idx": 0,
    "cover_idx": 0
