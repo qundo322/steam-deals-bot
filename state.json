@@ -1648,77 +1648,159 @@
    "note": null,
    "shot_idx": 0,
    "cover_idx": 0
-  }
- },
- "commands_set": 2,
- "queue": {
-  "692850": {
+  },
+  "66": {
    "deal": {
     "appid": 692850,
     "name": "Bloodstained: Ritual of the Night",
     "discount": 75,
     "review_percent": 92,
     "reviews": 11268,
-    "old_price": "",
-    "new_price": "",
+    "old_price": "879",
+    "new_price": "219",
     "currency_sign": "₴",
-    "description": "",
+    "description": "Bloodstained: Ritual of the Night is an exploration-focused, side-scroller action RPG by Koji Igarashi. Play as Miriam, an orphan scarred by an alchemist's curse that slowly crystallizes her body. Battle through a demon-infested castle and defeat its master to save yourself, and all of humanity!",
     "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
+    "developers": [
+     "ArtPlay"
+    ],
+    "genres": [
+     "Бойовики",
+     "Пригоди",
+     "Рольові ігри"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/692850/ss_63ccdb5c871228081496da3e50d1282c5417fece.1920x1080.jpg?t=1793353694",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/692850/ss_64a85b980aff1af3b691d8841273a3618c9efeab.1920x1080.jpg?t=1793353694",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/692850/ss_625c73bdeea4cfd9e131a5b4ab12c6e159deb47b.1920x1080.jpg?t=1793353694",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/692850/ss_4a39fd45bb2ca57cd6916b8d583766a118f81f38.1920x1080.jpg?t=1793353694",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/692850/ss_dad3b2c7354347827f2e35b844713cf2697937a5.1920x1080.jpg?t=1793353694",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/692850/ss_03b1cb75c142b6e60601c0d5fdb44b12755976c5.1920x1080.jpg?t=1793353694",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/692850/ss_fab67b4d7eb811fd4e35a6909711004785aab57b.1920x1080.jpg?t=1793353694",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/692850/ss_5bc398ba88d79913497facc6b895d4286c43aa29.1920x1080.jpg?t=1793353694",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/692850/ss_1abc39000a51740bb113a336047e6cfbfc3786c0.1920x1080.jpg?t=1793353694",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/692850/ss_b6395f6f0a5fd2aba444bfea1a3b63d3e1ba4621.1920x1080.jpg?t=1793353694"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/692850/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/692850/header.jpg?t=1793353694"
+    ],
+    "ends_at": 1797530400,
     "kind": "good",
-    "coop": null
+    "coop": [
+     "онлайн",
+     "на одному екрані"
+    ]
    },
-   "t": 1797357873
+   "description": "Це пригодницька рольова гра з дослідженням від студії ArtPlay, де сирота Міріам пробивається крізь замок демонів, щоб зняти алхімічне прокляття з власного тіла та врятувати людство.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
   },
-  "2201320": {
+  "67": {
    "deal": {
     "appid": 2201320,
     "name": "Date Everything!",
     "discount": 75,
     "review_percent": 93,
     "reviews": 6241,
-    "old_price": "",
-    "new_price": "",
+    "old_price": "1149",
+    "new_price": "287",
     "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
+    "description": "Date Everything! — це симулятор побачень, який відбувається у вашій оселі та містить 100 повністю озвучених персонажів, з якими можна зустрічатися! Почніть романтичні стосунки з вашим ліжком, димовою сигналізацією та... непереборним відчуттям екзистенційного страху. Готові зустрічатися з усім?",
+    "description_lang_ok": true,
+    "developers": [
+     "Sassy Chap Games"
+    ],
+    "genres": [
+     "Симулятори"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2201320/64c3e5afccddf668077d36f716dd632be5e5d1de/ss_64c3e5afccddf668077d36f716dd632be5e5d1de.1920x1080.jpg?t=1786456292",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2201320/ss_03248e784d058aa1e60f36513def41641a420d0d.1920x1080.jpg?t=1786456292",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2201320/bd45e652c0791c024b800ae4528729482b2d13f1/ss_bd45e652c0791c024b800ae4528729482b2d13f1.1920x1080.jpg?t=1786456292",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2201320/de7dcf943b576f3708c96f5f37791c3970bf13ea/ss_de7dcf943b576f3708c96f5f37791c3970bf13ea.1920x1080.jpg?t=1786456292",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2201320/548f9a89a59014c4ab994bcf51a56967d42e1a7a/ss_548f9a89a59014c4ab994bcf51a56967d42e1a7a.1920x1080.jpg?t=1786456292",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2201320/5a7cfc7bf77b910627004f88a417f14894206d75/ss_5a7cfc7bf77b910627004f88a417f14894206d75.1920x1080.jpg?t=1786456292",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2201320/912d6f850f6ffbca900fb7716154037393836cc9/ss_912d6f850f6ffbca900fb7716154037393836cc9.1920x1080.jpg?t=1786456292",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2201320/ss_07f17200e4d2008256195462c32c4bd9aedf5da0.1920x1080.jpg?t=1786456292"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2201320/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2201320/ab3232570bb8f41f23d39545e6c34f54b0bd4fdf/header.jpg?t=1786456292"
+    ],
+    "ends_at": 1797530400,
     "kind": "good",
-    "coop": null
+    "coop": []
    },
-   "t": 1797357873
+   "description": "Це симулятор побачень Date Everything від студії Sassy Chap Games, де можна закрутити роман із власним ліжком, димовою сигналізацією та навіть екзистенційним страхом.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
   },
-  "673130": {
+  "68": {
    "deal": {
     "appid": 673130,
     "name": "AMID EVIL",
     "discount": 70,
     "review_percent": 93,
     "reviews": 5515,
-    "old_price": "",
-    "new_price": "",
+    "old_price": "349",
+    "new_price": "104",
     "currency_sign": "₴",
-    "description": "",
+    "description": "A retro FPS for the ages! Once branded a HERETIC. Now YOU have been chosen as our champion! Reclaim our sacred weapons. Take back our ancient lands. If you can stand... AMID EVIL.",
     "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
+    "developers": [
+     "Indefatigable"
+    ],
+    "genres": [
+     "Бойовики",
+     "Пригоди",
+     "Інді"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/673130/ss_4b6eeee51930dc4f89d7b5b43743fbce8f68935b.1920x1080.jpg?t=1792047573",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/673130/ss_daaffcdd8dfcb58c3feeb9cb1b19a2b7a4f546e0.1920x1080.jpg?t=1792047573",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/673130/ss_a426616cbd1180fdba9ce66e8f06271970a32c62.1920x1080.jpg?t=1792047573",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/673130/ss_490d672a7d7b41d84ee21b11817ef9e7f87690f4.1920x1080.jpg?t=1792047573",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/673130/ss_79a287421775b12ce36bcd56b8c73c3691df61ba.1920x1080.jpg?t=1792047573",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/673130/ss_10329f62b6dab03883a48f150e6b0a3ff4b356f2.1920x1080.jpg?t=1792047573",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/673130/ss_4d55d2448a214f1a0266110c4036b9ef57b1ccf2.1920x1080.jpg?t=1792047573",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/673130/ss_04e412d8de7155e74f140360ba000954f11f8b49.1920x1080.jpg?t=1792047573",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/673130/ss_a5e07aee1b80651ef721cc4f3b475f61b119da07.1920x1080.jpg?t=1792047573",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/673130/ss_b62680d559e2def40103c973f1fbf050ccd1c535.1920x1080.jpg?t=1792047573",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/673130/ss_f87a8ef7106b5a20dbc4843ab04ae89e3544968b.1920x1080.jpg?t=1792047573",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/673130/ss_0e858e28c2eb617bc841e37f03033ada9a86fd96.1920x1080.jpg?t=1792047573",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/673130/ss_98ba96a09098e1d7a61f2ef0932bafb2734a6d64.1920x1080.jpg?t=1792047573",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/673130/ss_ae4285f4af30e42f486d67d365f3b4102ea3f95b.1920x1080.jpg?t=1792047573",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/673130/ss_d7dbd987102f51060cc5ec650b777ecf83746857.1920x1080.jpg?t=1792047573",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/673130/ss_d2df85ad0ddd8310b617555ffd17e9b17e697717.1920x1080.jpg?t=1792047573",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/673130/ss_c721c39c76a5dabd53b282b447acc667e0c00379.1920x1080.jpg?t=1792047573",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/673130/ss_865108d8e19ff59152c30919936fde0cc3787722.1920x1080.jpg?t=1792047573",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/673130/ss_3774b24c8e1afd022d4964bde020087aeec5fb18.1920x1080.jpg?t=1792047573",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/673130/ss_7a003101fcfccbb4e4e16ebd2a1a66a5d4d21ded.1920x1080.jpg?t=1792047573",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/673130/ss_e5e954592f4edc7860b1cec9cc92bf4b2a407384.1920x1080.jpg?t=1792047573",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/673130/ss_10ebe07f261f392ed4cb816cb8c79131c46fd2c2.1920x1080.jpg?t=1792047573"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/673130/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/673130/ac7a568968bcfcdf78c215b920b77e67deadd54c/header.jpg?t=1792047573"
+    ],
+    "ends_at": 1797530400,
     "kind": "good",
-    "coop": null
+    "coop": []
    },
-   "t": 1797357873
+   "description": "",
+   "note": "Немає українського опису в Steam. Відповідай на це превʼю текстом — і я вставлю його як опис.",
+   "shot_idx": 0,
+   "cover_idx": 0
   }
  },
+ "commands_set": 2,
+ "queue": {},
  "cache": {
   "1337010": {
    "t": 1797285803,
@@ -2201,5 +2283,5 @@
    "discount": 40
   }
  },
- "last_flush": 1797358192
+ "last_flush": 1797365408
 }
