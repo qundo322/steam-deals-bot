@@ -1809,30 +1809,7 @@
   }
  },
  "commands_set": 2,
- "queue": {
-  "1304930": {
-   "deal": {
-    "appid": 1304930,
-    "name": "The Outlast Trials",
-    "discount": 70,
-    "review_percent": 94,
-    "reviews": 47900,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good",
-    "coop": null
-   },
-   "t": 1797452701
-  }
- },
+ "queue": {},
  "cache": {
   "1337010": {
    "t": 1797285803,
@@ -1990,7 +1967,7 @@
    "discount": 66
   },
   "1167630": {
-   "t": 1797372993,
+   "t": 1797459625,
    "kind": "good",
    "discount": 50
   },
@@ -2005,12 +1982,12 @@
    "discount": 60
   },
   "2835570": {
-   "t": 1797372993,
+   "t": 1797459625,
    "kind": "good",
    "discount": 51
   },
   "588650": {
-   "t": 1797372993,
+   "t": 1797459625,
    "kind": "good",
    "discount": 50
   },
@@ -2020,7 +1997,7 @@
    "discount": 60
   },
   "1284190": {
-   "t": 1797372993,
+   "t": 1797459625,
    "kind": "good",
    "discount": 50
   },
@@ -2040,7 +2017,7 @@
    "discount": 50
   },
   "1989270": {
-   "t": 1797372993,
+   "t": 1797459625,
    "kind": "good",
    "discount": 50
   },
@@ -2075,7 +2052,7 @@
    "discount": 60
   },
   "3764200": {
-   "t": 1797372993,
+   "t": 1797459625,
    "kind": "good",
    "discount": 43
   },
@@ -2105,22 +2082,22 @@
    "discount": 60
   },
   "242680": {
-   "t": 1797372993,
+   "t": 1797459625,
    "kind": "good",
    "discount": 50
   },
   "2162800": {
-   "t": 1797372993,
+   "t": 1797459625,
    "kind": "good",
    "discount": 50
   },
   "1677310": {
-   "t": 1797372993,
+   "t": 1797459625,
    "kind": "good",
    "discount": 50
   },
   "1996010": {
-   "t": 1797372993,
+   "t": 1797459625,
    "kind": "good",
    "discount": 50
   },
@@ -2330,5 +2307,5 @@
    "discount": 70
   }
  },
- "last_flush": 1797452374
+ "last_flush": 1797459625
 }
