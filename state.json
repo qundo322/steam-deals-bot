@@ -1781,6 +1781,28 @@
     "coop": null
    },
    "t": 1797445481
+  },
+  "585420": {
+   "deal": {
+    "appid": 585420,
+    "name": "Trailmakers",
+    "discount": 70,
+    "review_percent": 92,
+    "reviews": 24629,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good",
+    "coop": null
+   },
+   "t": 1797448917
   }
  },
  "cache": {
@@ -2273,6 +2295,11 @@
    "t": 1797444217,
    "kind": "good",
    "discount": 67
+  },
+  "585420": {
+   "t": 1797448917,
+   "kind": "good",
+   "discount": 70
   }
  },
  "last_flush": 1797445166
