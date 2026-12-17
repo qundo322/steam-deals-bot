@@ -2259,6 +2259,155 @@
    "note": null,
    "shot_idx": 0,
    "cover_idx": 0
+  },
+  "79": {
+   "deal": {
+    "appid": 1222140,
+    "name": "Detroit: Become Human",
+    "discount": 90,
+    "review_percent": 95,
+    "reviews": 61661,
+    "old_price": "1299",
+    "new_price": "129",
+    "currency_sign": "₴",
+    "description": "Detroit: Become Human puts the destiny of both mankind and androids in your hands, taking you to a near future where machines have become more intelligent than humans. Every choice you make affects the outcome of the game, with one of the most intricately branching narratives ever created.",
+    "description_lang_ok": false,
+    "developers": [
+     "Quantic Dream"
+    ],
+    "genres": [
+     "Бойовики",
+     "Пригоди"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/ss_9c900def2b1d9a003b7d3e202ea2a7556a36e081.1920x1080.jpg?t=1667468479",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/ss_3011c05e404043e3bfed1f6de7fe12ffd58ddc9b.1920x1080.jpg?t=1667468479",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/ss_9e6c271b6d11b1d0f35da336fb57b35fed0079d1.1920x1080.jpg?t=1667468479",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/ss_b1e2a185bea13cccfc662e1286912bcd6f4ee798.1920x1080.jpg?t=1667468479",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/ss_fbc13a0d5b5b784c053042eb4ea09a30de069b3a.1920x1080.jpg?t=1667468479",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/ss_b6dc18d77c4be0d851d1c26f1c352988ef5b07a2.1920x1080.jpg?t=1667468479",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/ss_71d12349ce93190af99dbf48faeae50416d9cbc7.1920x1080.jpg?t=1667468479",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/ss_4ba58d269bce7db923575cc033c888cb83cc1cba.1920x1080.jpg?t=1667468479",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/ss_d843de340cec5939af9cff19c467371f26a9b4b1.1920x1080.jpg?t=1667468479",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/ss_f5625ad291da001ad04f19b6ef0d6c0a404d0c91.1920x1080.jpg?t=1667468479",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/ss_cca3d17b5479784379aaec006dcb36a5406aed34.1920x1080.jpg?t=1667468479",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/ss_7b1c36dbc3deb1515a65aaaca42795813de08a83.1920x1080.jpg?t=1667468479"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/header.jpg?t=1667468479"
+    ],
+    "ends_at": 1799085600,
+    "kind": "good",
+    "coop": []
+   },
+   "description": "Це пригодницький бойовик від Quantic Dream під назвою Detroit: Become Human про майбутнє, де розумні андроїди борються за власну долю, а кожен ваш вибір докорінно змінює розповідь.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
+  },
+  "80": {
+   "deal": {
+    "appid": 203160,
+    "name": "Tomb Raider Game of the Year",
+    "discount": 90,
+    "review_percent": 94,
+    "reviews": 54445,
+    "old_price": "370",
+    "new_price": "37",
+    "currency_sign": "₴",
+    "description": "Tomb Raider explores the intense origin story of Lara Croft and her ascent from a young woman to a hardened survivor.",
+    "description_lang_ok": false,
+    "developers": [
+     "Crystal Dynamics",
+     "Eidos-Montréal",
+     "Feral Interactive (Mac)",
+     "Nixxes"
+    ],
+    "genres": [
+     "Бойовики",
+     "Пригоди"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/203160/ss_65861a8ea2efcb01fca8aa4b1233663bb053ab54.1920x1080.jpg?t=1792674634",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/203160/ss_cd920308517efb19c11b44e251af89e40fb412d5.1920x1080.jpg?t=1792674634",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/203160/ss_8f34a87469f3a0c73049cbd0469bdff6e3d22713.1920x1080.jpg?t=1792674634",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/203160/ss_822faf14b04eac6140067109e75a5a859f4f42db.1920x1080.jpg?t=1792674634",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/203160/ss_7d3c4be984498b4374210a3291e5cf266fa6dd32.1920x1080.jpg?t=1792674634",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/203160/ss_c93f9a97f2fd890f21c829cf8781850484eec7f3.1920x1080.jpg?t=1792674634",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/203160/ss_846fd1166a03b1d3147618aaba1ff7ef4477085d.1920x1080.jpg?t=1792674634",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/203160/ss_b49a25cb879b6dbaa6f851eae3b5bf6d3fc04478.1920x1080.jpg?t=1792674634",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/203160/ss_d846ccc3ea1e73a8828568a84b853632d0ad603b.1920x1080.jpg?t=1792674634",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/203160/ss_73efb9bc2ccd0b783fb6408339495780cac87446.1920x1080.jpg?t=1792674634"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/203160/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/203160/13a6dfaa4655377988aa627f03b2322f8bf18ec9/header_alt_assets_0.jpg?t=1792674634"
+    ],
+    "ends_at": 1799085600,
+    "kind": "good",
+    "coop": []
+   },
+   "description": "Це пригодницький бойовик від Crystal Dynamics про напружену історію походження Лари Крофт та її перетворення на загартовану виживачку.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
+  },
+  "81": {
+   "deal": {
+    "appid": 223470,
+    "name": "POSTAL 2",
+    "discount": 90,
+    "review_percent": 97,
+    "reviews": 44262,
+    "old_price": "225",
+    "new_price": "22",
+    "currency_sign": "₴",
+    "description": "Переживіть тиждень із життя Оскаженілого Чувака: бідолаги, який просто намагається виконати побутові справи. Купити молока, повернути книгу до бібліотеки, отримати автограф від Ґарі Колмана, що може піти не так?",
+    "description_lang_ok": true,
+    "developers": [
+     "Running With Scissors"
+    ],
+    "genres": [
+     "Бойовики",
+     "Пригоди",
+     "Інді"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/223470/ss_13e460aa2915fb31bdbd723365e7965c9accf117.1920x1080.jpg?t=1794195312",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/223470/ss_9d4e64b002c7142fa9ddb6ea868c9d54e7a1798b.1920x1080.jpg?t=1794195312",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/223470/ss_92337c91044cd4ad767c856469db49d31841bf6b.1920x1080.jpg?t=1794195312",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/223470/ss_389ccbcd731e6adf1a596a19aafc03102806ebc1.1920x1080.jpg?t=1794195312",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/223470/ss_0cd804ecb534e4346001f083f0920af543299e89.1920x1080.jpg?t=1794195312",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/223470/ss_df69841962a068dbeb740aff9108cb5dde6b3d6c.1920x1080.jpg?t=1794195312",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/223470/ss_4b7640c0d921556fb756095652c06b7fe4c392af.1920x1080.jpg?t=1794195312",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/223470/ss_9b2701c550ce34697b1870f9855af493cb25622a.1920x1080.jpg?t=1794195312",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/223470/ss_5864b644327fef8ce721d16d9265cad4dd825add.1920x1080.jpg?t=1794195312",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/223470/ss_09f3197d600150b37f314c96dccd20d5f1b31e8a.1920x1080.jpg?t=1794195312",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/223470/ss_a7f2151b4b7b0dfbd71f249d3d87c0d1eb986ca7.1920x1080.jpg?t=1794195312",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/223470/ss_1b39fa4155143bf01662a1e08fbe07e1f009a4fc.1920x1080.jpg?t=1794195312",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/223470/ss_b4d8fcdab89dd33564cfb8e594b266127a1c28e8.1920x1080.jpg?t=1794195312",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/223470/ss_a6e84d81eec795605a3a08bdb747663c44cba615.1920x1080.jpg?t=1794195312",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/223470/ss_919cc4fdf25a69d2887b2a10d3a6c929d2cca278.1920x1080.jpg?t=1794195312",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/223470/ss_5bb9843df667184ca7d1af81404883b985b80c0e.1920x1080.jpg?t=1794195312",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/223470/ss_b79d151be7c32b457fedf46e9105aebb19dc98fe.1920x1080.jpg?t=1794195312",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/223470/ss_07c8c11783b5121cc38c459a5a1463561e5847f7.1920x1080.jpg?t=1794195312"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/223470/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/223470/header.jpg?t=1794195312"
+    ],
+    "ends_at": 1799085600,
+    "kind": "good",
+    "coop": []
+   },
+   "description": "Це пригодницький бойовик від незалежної студії Running With Scissors під назвою POSTAL 2 про тиждень із життя Оскаженілого Чувака, який намагається виконати буденні справи, але стикається з абсурдними перешкодами.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
   }
  },
  "commands_set": 2,
@@ -2284,50 +2433,6 @@
     "coop": null
    },
    "t": 1797526631
-  },
-  "1222140": {
-   "deal": {
-    "appid": 1222140,
-    "name": "Detroit: Become Human",
-    "discount": 90,
-    "review_percent": 95,
-    "reviews": 61661,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good",
-    "coop": null
-   },
-   "t": 1797531064
-  },
-  "223470": {
-   "deal": {
-    "appid": 223470,
-    "name": "POSTAL 2",
-    "discount": 90,
-    "review_percent": 97,
-    "reviews": 44262,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good",
-    "coop": null
-   },
-   "t": 1797531064
   },
   "238320": {
    "deal": {
@@ -3230,28 +3335,6 @@
     "coop": null
    },
    "t": 1797531386
-  },
-  "203160": {
-   "deal": {
-    "appid": 203160,
-    "name": "Tomb Raider Game of the Year",
-    "discount": 90,
-    "review_percent": 94,
-    "reviews": 54445,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good",
-    "coop": null
-   },
-   "t": 1797531708
   },
   "242760": {
    "deal": {
@@ -4848,5 +4931,5 @@
    "discount": 50
   }
  },
- "last_flush": 1797533630
+ "last_flush": 1797540897
 }
