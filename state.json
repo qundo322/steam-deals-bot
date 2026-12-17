@@ -1875,6 +1875,28 @@
     "coop": null
    },
    "t": 1797462145
+  },
+  "55150": {
+   "deal": {
+    "appid": 55150,
+    "name": "Warhammer 40,000: Space Marine - Anniversary Edition",
+    "discount": 75,
+    "review_percent": 91,
+    "reviews": 12155,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good",
+    "coop": null
+   },
+   "t": 1797465917
   }
  },
  "cache": {
@@ -2392,6 +2414,11 @@
    "t": 1797462145,
    "kind": "good",
    "discount": 45
+  },
+  "55150": {
+   "t": 1797465917,
+   "kind": "good",
+   "discount": 75
   }
  },
  "last_flush": 1797459625
