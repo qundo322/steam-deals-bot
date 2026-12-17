@@ -1977,6 +1977,28 @@
     "coop": null
    },
    "t": 1797467168
+  },
+  "1063660": {
+   "deal": {
+    "appid": 1063660,
+    "name": "Bendy and the Dark Revival",
+    "discount": 70,
+    "review_percent": 91,
+    "reviews": 8022,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good",
+    "coop": null
+   },
+   "t": 1797468103
   }
  },
  "cache": {
@@ -2499,6 +2521,11 @@
    "t": 1797465917,
    "kind": "good",
    "discount": 75
+  },
+  "1063660": {
+   "t": 1797468103,
+   "kind": "good",
+   "discount": 70
   }
  },
  "last_flush": 1797466834
