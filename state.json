@@ -1806,99 +1806,156 @@
    "note": null,
    "shot_idx": 0,
    "cover_idx": 0
-  }
- },
- "commands_set": 2,
- "queue": {
-  "1304930": {
-   "deal": {
-    "appid": 1304930,
-    "name": "The Outlast Trials",
-    "discount": 70,
-    "review_percent": 94,
-    "reviews": 47903,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good",
-    "coop": null
-   },
-   "t": 1797459944
   },
-  "894020": {
+  "70": {
    "deal": {
     "appid": 894020,
     "name": "Death's Door",
     "discount": 80,
     "review_percent": 93,
     "reviews": 11407,
-    "old_price": "",
-    "new_price": "",
+    "old_price": "415",
+    "new_price": "83",
     "currency_sign": "₴",
-    "description": "",
+    "description": "Reaping souls of the dead and punching a clock might get monotonous but it's honest work for a Crow. The job gets lively when your assigned soul is stolen and you must track down a desperate thief to a realm untouched by death - where creatures grow far past their expiry.",
     "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
+    "developers": [
+     "Acid Nerve"
+    ],
+    "genres": [
+     "Бойовики",
+     "Пригоди",
+     "Інді",
+     "Рольові ігри"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/894020/ss_dd9b5a2e40d3d512d1c978a5dfda5999c458a517.1920x1080.jpg?t=1788311627",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/894020/ss_46cbadf5477da2909c9ef5c4539a977314da03e0.1920x1080.jpg?t=1788311627",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/894020/ss_bf0108947fe505dc28e4cf0cad288c57b4efeca0.1920x1080.jpg?t=1788311627",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/894020/ss_83e57d823ecb8559cd3c70cef500b33d4b841787.1920x1080.jpg?t=1788311627",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/894020/ss_5052e94b4c36c5cdd39de4aa11bbc60af55cb3d7.1920x1080.jpg?t=1788311627",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/894020/ss_e3daf6b07bb732c199d6be1088bda90f6527dd84.1920x1080.jpg?t=1788311627",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/894020/ss_06150beb6e67c430158f55a5be16cf7a3822e1fa.1920x1080.jpg?t=1788311627",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/894020/ss_d5285e65ea8fc2e133587ee1b35986b01f7bb36d.1920x1080.jpg?t=1788311627",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/894020/ss_adca43bf058172c358202d6cba1d8671fcd155cf.1920x1080.jpg?t=1788311627",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/894020/ss_2ddb9061148e3328a4a56f1a7b929fa85c1bc918.1920x1080.jpg?t=1788311627",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/894020/ss_931b380e6a36debc084ff61e890ba126ff5157cb.1920x1080.jpg?t=1788311627",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/894020/ss_65e1e8a0dbc3a8c6f8c46efb82db532b5baf1047.1920x1080.jpg?t=1788311627"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/894020/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/894020/header.jpg?t=1788311627"
+    ],
+    "ends_at": 1797530400,
     "kind": "good",
-    "coop": null
+    "coop": []
    },
-   "t": 1797462145
+   "description": "Це пригодницький бойовик і незалежна рольова гра від Acid Nerve під назвою Death's Door про ворона, який збирає душі померлих та вирушає на пошуки зухвалого злодія у світ, де смерть не має влади.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
   },
-  "304240": {
+  "71": {
    "deal": {
     "appid": 304240,
     "name": "Resident Evil",
     "discount": 75,
     "review_percent": 91,
     "reviews": 13909,
-    "old_price": "",
-    "new_price": "",
+    "old_price": "649",
+    "new_price": "162",
     "currency_sign": "₴",
-    "description": "",
+    "description": "The game that defined the survival-horror genre is back! Check out the remastered HD version of Resident Evil.",
     "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
+    "developers": [
+     "CAPCOM Co., Ltd."
+    ],
+    "genres": [
+     "Бойовики",
+     "Пригоди"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304240/ss_d75906451d3a57bb8fc65fdea7ce09fbf1d3b726.1920x1080.jpg?t=1790560874",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304240/ss_d27983bb8176325d81cf0ca83dfb30ec247e6f23.1920x1080.jpg?t=1790560874",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304240/ss_ea73c8a2900d3954fac684104167a6a1eb778026.1920x1080.jpg?t=1790560874",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304240/ss_2ad5847f8eb39c09187dfafc240bfd821d50a8ba.1920x1080.jpg?t=1790560874",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304240/ss_8ff9a328bbfa668034356554ceb3d29a7dc7262f.1920x1080.jpg?t=1790560874",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304240/ss_063bf03851cd3e8bc9746fb4735e1aed2c3843c2.1920x1080.jpg?t=1790560874",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304240/ss_a7885d2ba6ca01343d4b58bfe10b74efabaa7eb7.1920x1080.jpg?t=1790560874",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304240/ss_f962f2ae74d759e6b99c6e7627e36a630a086abd.1920x1080.jpg?t=1790560874"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304240/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304240/header.jpg?t=1790560874"
+    ],
+    "ends_at": 1797530400,
     "kind": "good",
-    "coop": null
+    "coop": []
    },
-   "t": 1797462145
+   "description": "Це оновлена версія легендарного бойовика з елементами пригод від CAPCOM Co., Ltd., що започаткувала жанр ігор про виживання в умовах жаху.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
   },
-  "55150": {
+  "72": {
    "deal": {
     "appid": 55150,
     "name": "Warhammer 40,000: Space Marine - Anniversary Edition",
     "discount": 75,
     "review_percent": 91,
     "reviews": 12155,
-    "old_price": "",
-    "new_price": "",
+    "old_price": "739",
+    "new_price": "184",
     "currency_sign": "₴",
-    "description": "",
+    "description": "In Warhammer 40,000 Space Marine you are Captain Titus, a Space Marine of the Ultramarines chapter and a seasoned veteran of countless battles.",
     "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
+    "developers": [
+     "Relic Entertainment"
+    ],
+    "genres": [
+     "Бойовики"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/55150/ss_202b5dc08cb1df78b019faa2ee714907013e9b92.1920x1080.jpg?t=1773791506",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/55150/ss_9d33a17ab1d49067fceee6ee9bdee75744e0b702.1920x1080.jpg?t=1773791506",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/55150/ss_8cedea1086c3921f3d593b1e6f46ed3d1b46fce6.1920x1080.jpg?t=1773791506",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/55150/ss_3dbd7c8cc135037a996e3f78b7cb9ec2aa072d5c.1920x1080.jpg?t=1773791506",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/55150/ss_1e13ce2cad669b4c701336d03a82927347cec31a.1920x1080.jpg?t=1773791506",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/55150/ss_d7bcb3fdd4b290662d266b581070596eb844d4f8.1920x1080.jpg?t=1773791506",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/55150/ss_f9ec8e5188f5fd0ba268c9a6be88cc18c1f03f7c.1920x1080.jpg?t=1773791506",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/55150/ss_2e93323e164375f6db8d5aa381b947ac041d9b9a.1920x1080.jpg?t=1773791506",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/55150/ss_e8cf1a4a7a88115c3effa49a0149b4a5da3da304.1920x1080.jpg?t=1773791506",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/55150/ss_8ab6d5ff4856f8458feb9280367a83ef3e8ccceb.1920x1080.jpg?t=1773791506",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/55150/ss_a5268392f2dc30005160d0cf023cddd14af69152.1920x1080.jpg?t=1773791506",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/55150/ss_c067f720a09980e39de3a743abac535fd10c7308.1920x1080.jpg?t=1773791506",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/55150/ss_f5c987974c5210c4d02093324c8e24864204fb0e.1920x1080.jpg?t=1773791506",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/55150/ss_8d41a53e89e3a62beb5a0bd3d2319a57eaef1ce9.1920x1080.jpg?t=1773791506",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/55150/ss_681dafc4c84f016f8b0e2a6bd316d7223aa1cc50.1920x1080.jpg?t=1773791506",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/55150/ss_bb9e16f60abcf34f6ba00a589e807aea1f612fd3.1920x1080.jpg?t=1773791506",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/55150/ss_bb49d898e3208785de11ae6c9122b885a465824c.1920x1080.jpg?t=1773791506",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/55150/ss_fd3b540df60fb74b3449326b4a21e4980d1e8c6b.1920x1080.jpg?t=1773791506",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/55150/ss_3725a98a59eb4530e0d3da11d7e5e08a4aa65d20.1920x1080.jpg?t=1773791506",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/55150/ss_ad7ce2af58371291625a36e3bad4cd00ff3862f9.1920x1080.jpg?t=1773791506"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/55150/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/55150/header.jpg?t=1773791506"
+    ],
+    "ends_at": 1797530400,
     "kind": "good",
-    "coop": null
+    "coop": []
    },
-   "t": 1797465917
+   "description": "Це захопливий бойовик від Relic Entertainment під назвою Warhammer 40,000: Space Marine - Anniversary Edition, де ви берете на себе роль досвідченого ветерана капітана Тітуса з ордена ультрамаринів.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
   }
  },
+ "commands_set": 2,
+ "queue": {},
  "cache": {
   "1337010": {
    "t": 1797285803,
@@ -2421,5 +2478,5 @@
    "discount": 75
   }
  },
- "last_flush": 1797459625
+ "last_flush": 1797466834
 }
