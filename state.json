@@ -2134,6 +2134,534 @@
     "coop": null
    },
    "t": 1797526631
+  },
+  "433340": {
+   "deal": {
+    "appid": 433340,
+    "name": "Slime Rancher",
+    "discount": 90,
+    "review_percent": 98,
+    "reviews": 66272,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good",
+    "coop": null
+   },
+   "t": 1797531064
+  },
+  "1222140": {
+   "deal": {
+    "appid": 1222140,
+    "name": "Detroit: Become Human",
+    "discount": 90,
+    "review_percent": 95,
+    "reviews": 61661,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good",
+    "coop": null
+   },
+   "t": 1797531064
+  },
+  "223470": {
+   "deal": {
+    "appid": 223470,
+    "name": "POSTAL 2",
+    "discount": 90,
+    "review_percent": 97,
+    "reviews": 44262,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good",
+    "coop": null
+   },
+   "t": 1797531064
+  },
+  "238320": {
+   "deal": {
+    "appid": 238320,
+    "name": "Outlast",
+    "discount": 90,
+    "review_percent": 96,
+    "reviews": 30276,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good",
+    "coop": null
+   },
+   "t": 1797531064
+  },
+  "1388770": {
+   "deal": {
+    "appid": 1388770,
+    "name": "Cruelty Squad",
+    "discount": 90,
+    "review_percent": 96,
+    "reviews": 20466,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good",
+    "coop": null
+   },
+   "t": 1797531064
+  },
+  "620": {
+   "deal": {
+    "appid": 620,
+    "name": "Portal 2",
+    "discount": 80,
+    "review_percent": 98,
+    "reviews": 175585,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good",
+    "coop": null
+   },
+   "t": 1797531064
+  },
+  "413410": {
+   "deal": {
+    "appid": 413410,
+    "name": "Danganronpa: Trigger Happy Havoc",
+    "discount": 90,
+    "review_percent": 95,
+    "reviews": 18354,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good",
+    "coop": null
+   },
+   "t": 1797531064
+  },
+  "1449690": {
+   "deal": {
+    "appid": 1449690,
+    "name": "The Walking Dead: The Telltale Definitive Series",
+    "discount": 90,
+    "review_percent": 97,
+    "reviews": 14742,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good",
+    "coop": null
+   },
+   "t": 1797531064
+  },
+  "35140": {
+   "deal": {
+    "appid": 35140,
+    "name": "Batman: Arkham Asylum Game of the Year Edition",
+    "discount": 85,
+    "review_percent": 96,
+    "reviews": 32011,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good",
+    "coop": null
+   },
+   "t": 1797531064
+  },
+  "400": {
+   "deal": {
+    "appid": 400,
+    "name": "Portal",
+    "discount": 80,
+    "review_percent": 98,
+    "reviews": 85623,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good",
+    "coop": null
+   },
+   "t": 1797531064
+  },
+  "418240": {
+   "deal": {
+    "appid": 418240,
+    "name": "Shadow Tactics: Blades of the Shogun",
+    "discount": 90,
+    "review_percent": 94,
+    "reviews": 9130,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good",
+    "coop": null
+   },
+   "t": 1797531064
+  },
+  "70": {
+   "deal": {
+    "appid": 70,
+    "name": "Half-Life",
+    "discount": 80,
+    "review_percent": 96,
+    "reviews": 60041,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good",
+    "coop": null
+   },
+   "t": 1797531064
+  },
+  "240": {
+   "deal": {
+    "appid": 240,
+    "name": "Counter-Strike: Source",
+    "discount": 80,
+    "review_percent": 96,
+    "reviews": 45609,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good",
+    "coop": null
+   },
+   "t": 1797531064
+  },
+  "219150": {
+   "deal": {
+    "appid": 219150,
+    "name": "Hotline Miami",
+    "discount": 80,
+    "review_percent": 96,
+    "reviews": 43229,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good",
+    "coop": null
+   },
+   "t": 1797531064
+  },
+  "10": {
+   "deal": {
+    "appid": 10,
+    "name": "Counter-Strike",
+    "discount": 80,
+    "review_percent": 96,
+    "reviews": 35582,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good",
+    "coop": null
+   },
+   "t": 1797531064
+  },
+  "270880": {
+   "deal": {
+    "appid": 270880,
+    "name": "American Truck Simulator",
+    "discount": 75,
+    "review_percent": 97,
+    "reviews": 96736,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good",
+    "coop": null
+   },
+   "t": 1797531064
+  },
+  "683320": {
+   "deal": {
+    "appid": 683320,
+    "name": "GRIS",
+    "discount": 80,
+    "review_percent": 95,
+    "reviews": 27666,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good",
+    "coop": null
+   },
+   "t": 1797531064
+  },
+  "274190": {
+   "deal": {
+    "appid": 274190,
+    "name": "Broforce",
+    "discount": 80,
+    "review_percent": 96,
+    "reviews": 20605,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good",
+    "coop": null
+   },
+   "t": 1797531064
+  },
+  "546560": {
+   "deal": {
+    "appid": 546560,
+    "name": "Half-Life: Alyx",
+    "discount": 75,
+    "review_percent": 98,
+    "reviews": 62160,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good",
+    "coop": null
+   },
+   "t": 1797531064
+  },
+  "500": {
+   "deal": {
+    "appid": 500,
+    "name": "Left 4 Dead",
+    "discount": 80,
+    "review_percent": 95,
+    "reviews": 20524,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good",
+    "coop": null
+   },
+   "t": 1797531064
+  },
+  "261030": {
+   "deal": {
+    "appid": 261030,
+    "name": "The Walking Dead: Season Two",
+    "discount": 80,
+    "review_percent": 95,
+    "reviews": 13067,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good",
+    "coop": null
+   },
+   "t": 1797531064
+  },
+  "219740": {
+   "deal": {
+    "appid": 219740,
+    "name": "Don't Starve",
+    "discount": 75,
+    "review_percent": 96,
+    "reviews": 33162,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good",
+    "coop": null
+   },
+   "t": 1797531064
+  },
+  "1057090": {
+   "deal": {
+    "appid": 1057090,
+    "name": "Ori and the Will of the Wisps",
+    "discount": 75,
+    "review_percent": 96,
+    "reviews": 32624,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good",
+    "coop": null
+   },
+   "t": 1797531064
+  },
+  "512900": {
+   "deal": {
+    "appid": 512900,
+    "name": "Streets of Rogue",
+    "discount": 80,
+    "review_percent": 96,
+    "reviews": 8443,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good",
+    "coop": null
+   },
+   "t": 1797531064
   }
  },
  "cache": {
@@ -2669,6 +3197,131 @@
   },
   "803330": {
    "t": 1797487270,
+   "kind": "good",
+   "discount": 80
+  },
+  "433340": {
+   "t": 1797531064,
+   "kind": "good",
+   "discount": 90
+  },
+  "1222140": {
+   "t": 1797531064,
+   "kind": "good",
+   "discount": 90
+  },
+  "223470": {
+   "t": 1797531064,
+   "kind": "good",
+   "discount": 90
+  },
+  "238320": {
+   "t": 1797531064,
+   "kind": "good",
+   "discount": 90
+  },
+  "1388770": {
+   "t": 1797531064,
+   "kind": "good",
+   "discount": 90
+  },
+  "620": {
+   "t": 1797531064,
+   "kind": "good",
+   "discount": 80
+  },
+  "413410": {
+   "t": 1797531064,
+   "kind": "good",
+   "discount": 90
+  },
+  "1449690": {
+   "t": 1797531064,
+   "kind": "good",
+   "discount": 90
+  },
+  "35140": {
+   "t": 1797531064,
+   "kind": "good",
+   "discount": 85
+  },
+  "400": {
+   "t": 1797531064,
+   "kind": "good",
+   "discount": 80
+  },
+  "418240": {
+   "t": 1797531064,
+   "kind": "good",
+   "discount": 90
+  },
+  "70": {
+   "t": 1797531064,
+   "kind": "good",
+   "discount": 80
+  },
+  "240": {
+   "t": 1797531064,
+   "kind": "good",
+   "discount": 80
+  },
+  "219150": {
+   "t": 1797531064,
+   "kind": "good",
+   "discount": 80
+  },
+  "10": {
+   "t": 1797531064,
+   "kind": "good",
+   "discount": 80
+  },
+  "270880": {
+   "t": 1797531064,
+   "kind": "good",
+   "discount": 75
+  },
+  "683320": {
+   "t": 1797531064,
+   "kind": "good",
+   "discount": 80
+  },
+  "274190": {
+   "t": 1797531064,
+   "kind": "good",
+   "discount": 80
+  },
+  "546560": {
+   "t": 1797531064,
+   "kind": "good",
+   "discount": 75
+  },
+  "500": {
+   "t": 1797531064,
+   "kind": "good",
+   "discount": 80
+  },
+  "261030": {
+   "t": 1797531064,
+   "kind": "good",
+   "discount": 80
+  },
+  "219740": {
+   "t": 1797531064,
+   "kind": "good",
+   "discount": 75
+  },
+  "1057090": {
+   "t": 1797531064,
+   "kind": "good",
+   "discount": 75
+  },
+  "250900": {
+   "t": 1797531064,
+   "kind": "good",
+   "discount": 67
+  },
+  "512900": {
+   "t": 1797531064,
    "kind": "good",
    "discount": 80
   }
