@@ -2408,6 +2408,139 @@
    "note": null,
    "shot_idx": 0,
    "cover_idx": 0
+  },
+  "82": {
+   "deal": {
+    "appid": 238320,
+    "name": "Outlast",
+    "discount": 90,
+    "review_percent": 96,
+    "reviews": 30276,
+    "old_price": "325",
+    "new_price": "32",
+    "currency_sign": "₴",
+    "description": "Hell is an experiment you can't survive in Outlast, a first-person survival horror game developed by veterans of some of the biggest game franchises in history. As investigative journalist Miles Upshur, explore Mount Massive Asylum and try to survive long enough to discover its terrible secret... if you dare.",
+    "description_lang_ok": false,
+    "developers": [
+     "Red Barrels"
+    ],
+    "genres": [
+     "Бойовики",
+     "Пригоди",
+     "Інді"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/238320/ss_de19e8b1f41d9594bf64d02424a0ec5046c733f5.1920x1080.jpg?t=1666817106",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/238320/ss_1b4cc24b78f404c69fa18d42e5d5b00873c8852f.1920x1080.jpg?t=1666817106",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/238320/ss_c629aed2b6d7751222acb9bef1022338f9bc6b03.1920x1080.jpg?t=1666817106",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/238320/ss_bb9dffa1b9be7b4b4e27ac810f49ea62bf98f907.1920x1080.jpg?t=1666817106",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/238320/ss_21900922e7f1352eb85be881a6346b759d9a7fb7.1920x1080.jpg?t=1666817106",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/238320/ss_97dfd31784f9c51d2c603ac3f36ae52fac401de3.1920x1080.jpg?t=1666817106",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/238320/ss_1b8e6a3a5e06f29ef028946d1d2c6d74574cbb1f.1920x1080.jpg?t=1666817106",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/238320/ss_4f899a81061c6acedd6a2682ebd380eff8a24788.1920x1080.jpg?t=1666817106",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/238320/ss_346356d74b2e0ddec58ab3b93b147ffb30ae6e55.1920x1080.jpg?t=1666817106",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/238320/ss_6025812449edb92f03ca1b2119894bf5347ad758.1920x1080.jpg?t=1666817106",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/238320/ss_4cff25395e4ba5fb59076ecea395eead5c558421.1920x1080.jpg?t=1666817106"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/238320/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/238320/header.jpg?t=1666817106"
+    ],
+    "ends_at": 1799085600,
+    "kind": "good",
+    "coop": []
+   },
+   "description": "Це моторошна пригодницька гра у жанрі виживання від першої особи від студії Red Barrels, де журналіст Майлз Апшур досліджує психіатричну лікарню Маунт-Мессів, щоб розкрити її жахливу таємницю.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
+  },
+  "83": {
+   "deal": {
+    "appid": 207610,
+    "name": "The Walking Dead",
+    "discount": 90,
+    "review_percent": 97,
+    "reviews": 25310,
+    "old_price": "325",
+    "new_price": "32",
+    "currency_sign": "₴",
+    "description": "A five-part adventure horror series set in the same universe as Robert Kirkman’s award-winning comic book series.",
+    "description_lang_ok": false,
+    "developers": [
+     "Telltale Games"
+    ],
+    "genres": [
+     "Пригоди"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/207610/ss_7a2c18f45ed5c6464ae803ae49c32bf3717ae375.1920x1080.jpg?t=1729702559",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/207610/ss_b8880868558943bf6b8e1aa94fe9ab51ea04472a.1920x1080.jpg?t=1729702559",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/207610/ss_b698433b560c915812b37b2c8c5ef16b71a777e7.1920x1080.jpg?t=1729702559",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/207610/ss_8652e0679f3de9d0382a0164888c60a5edb0b076.1920x1080.jpg?t=1729702559",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/207610/ss_aa4b8942069c3dc4c1352524c703fefa18145b27.1920x1080.jpg?t=1729702559",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/207610/ss_044086628ad6b406be3f75d9bbb9656512d5ff18.1920x1080.jpg?t=1729702559"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/207610/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/207610/header.jpg?t=1729702559"
+    ],
+    "ends_at": 1799085600,
+    "kind": "good",
+    "coop": []
+   },
+   "description": "Це пригодницька гра жахів від Telltale Games за мотивами всесвіту коміксів Роберта Кіркмана про виживання у світі, охопленому зомбі-апокаліпсисом.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
+  },
+  "84": {
+   "deal": {
+    "appid": 304430,
+    "name": "INSIDE",
+    "discount": 90,
+    "review_percent": 96,
+    "reviews": 24765,
+    "old_price": "510",
+    "new_price": "51",
+    "currency_sign": "₴",
+    "description": "Hunted and alone, a boy finds himself drawn into the center of a dark project. INSIDE is a dark, narrative-driven platformer combining intense action with challenging puzzles. It has been critically acclaimed for its moody art style, ambient soundtrack and unsettling atmosphere.",
+    "description_lang_ok": false,
+    "developers": [
+     "Playdead"
+    ],
+    "genres": [
+     "Бойовики",
+     "Пригоди",
+     "Інді"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304430/ss_d23769199f1e3d498f8293892f0456696458c717.1920x1080.jpg?t=1793958852",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304430/ss_b15d0a5c037198b5b9db6a82fedf5018f1b43de5.1920x1080.jpg?t=1793958852",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304430/ss_ebeba62a8d2141b4fd36760500529fb2d9a29190.1920x1080.jpg?t=1793958852",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304430/ss_8b67b9a40e620c7316df60cb5a783820f77b935c.1920x1080.jpg?t=1793958852",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304430/ss_82584c66b8ff7d935481e753596ab36d9b5e9fb7.1920x1080.jpg?t=1793958852",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304430/ss_5fa85af6a5041f4671ce148cf3d768d5bfbd51b7.1920x1080.jpg?t=1793958852",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304430/ss_272578bb9b90c54609d7071765caa6de3eecdd39.1920x1080.jpg?t=1793958852",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304430/ss_a99d452b35944307eee85ff3fb9fe5ec8b32a23e.1920x1080.jpg?t=1793958852",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304430/ss_c8cd5a5efd4050faeb87e7e7ade65adb31752237.1920x1080.jpg?t=1793958852",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304430/ss_e8b0baf0fb398a23fe58d754a73280c7f0991be8.1920x1080.jpg?t=1793958852"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304430/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304430/header.jpg?t=1793958852"
+    ],
+    "ends_at": 1799085600,
+    "kind": "good",
+    "coop": []
+   },
+   "description": "Це похмура пригодницька незалежна гра від студії Playdead про хлопчика, який опиняється в центрі зловісного проєкту, поєднуючи напружені бойові дії та складні головоломки у гнітючій атмосфері.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
   }
  },
  "commands_set": 2,
@@ -2433,28 +2566,6 @@
     "coop": null
    },
    "t": 1797526631
-  },
-  "238320": {
-   "deal": {
-    "appid": 238320,
-    "name": "Outlast",
-    "discount": 90,
-    "review_percent": 96,
-    "reviews": 30276,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good",
-    "coop": null
-   },
-   "t": 1797531064
   },
   "1388770": {
    "deal": {
@@ -2895,50 +3006,6 @@
     "coop": null
    },
    "t": 1797531064
-  },
-  "207610": {
-   "deal": {
-    "appid": 207610,
-    "name": "The Walking Dead",
-    "discount": 90,
-    "review_percent": 97,
-    "reviews": 25310,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good",
-    "coop": null
-   },
-   "t": 1797531386
-  },
-  "304430": {
-   "deal": {
-    "appid": 304430,
-    "name": "INSIDE",
-    "discount": 90,
-    "review_percent": 96,
-    "reviews": 24765,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good",
-    "coop": null
-   },
-   "t": 1797531386
   },
   "550": {
    "deal": {
@@ -4641,5 +4708,5 @@
    "discount": 50
   }
  },
- "last_flush": 1797540897
+ "last_flush": 1797548319
 }
