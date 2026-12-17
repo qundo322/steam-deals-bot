@@ -2068,6 +2068,28 @@
     "coop": null
    },
    "t": 1797482142
+  },
+  "803330": {
+   "deal": {
+    "appid": 803330,
+    "name": "Destroy All Humans!",
+    "discount": 80,
+    "review_percent": 93,
+    "reviews": 6637,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good",
+    "coop": null
+   },
+   "t": 1797487270
   }
  },
  "cache": {
@@ -2600,6 +2622,11 @@
    "t": 1797470280,
    "kind": "good",
    "discount": 90
+  },
+  "803330": {
+   "t": 1797487270,
+   "kind": "good",
+   "discount": 80
   }
  },
  "last_flush": 1797481827
