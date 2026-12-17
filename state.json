@@ -1955,7 +1955,30 @@
   }
  },
  "commands_set": 2,
- "queue": {},
+ "queue": {
+  "1304930": {
+   "deal": {
+    "appid": 1304930,
+    "name": "The Outlast Trials",
+    "discount": 70,
+    "review_percent": 94,
+    "reviews": 47906,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good",
+    "coop": null
+   },
+   "t": 1797467168
+  }
+ },
  "cache": {
   "1337010": {
    "t": 1797285803,
