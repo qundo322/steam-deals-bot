@@ -1952,77 +1952,101 @@
    "note": null,
    "shot_idx": 0,
    "cover_idx": 0
-  }
- },
- "commands_set": 2,
- "queue": {
-  "1304930": {
-   "deal": {
-    "appid": 1304930,
-    "name": "The Outlast Trials",
-    "discount": 70,
-    "review_percent": 94,
-    "reviews": 47906,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good",
-    "coop": null
-   },
-   "t": 1797467168
   },
-  "1063660": {
-   "deal": {
-    "appid": 1063660,
-    "name": "Bendy and the Dark Revival",
-    "discount": 70,
-    "review_percent": 91,
-    "reviews": 8022,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good",
-    "coop": null
-   },
-   "t": 1797468103
-  },
-  "996580": {
+  "73": {
    "deal": {
     "appid": 996580,
     "name": "Spyro™ Reignited Trilogy",
     "discount": 90,
     "review_percent": 91,
     "reviews": 9394,
-    "old_price": "",
-    "new_price": "",
+    "old_price": "1699",
+    "new_price": "169",
     "currency_sign": "₴",
-    "description": "",
+    "description": "Same sick burns, same smoldering attitude, now all scaled up in stunning HD, Spyro is back in the Spyro™ Reignited Trilogy! Rekindle the fire with remastered versions of the original three games, Spyro™ the Dragon, Spyro™ 2: Ripto's Rage! and Spyro™: Year of the Dragon.",
     "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
+    "developers": [
+     "Toys for Bob",
+     "Iron Galaxy Studios"
+    ],
+    "genres": [
+     "Бойовики",
+     "Пригоди"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/ss_bcf2c7104b393806c478e7a324630487970ee829.1920x1080.jpg?t=1797034079",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/ss_971529dd86fc64c4505e54fabb1847ec47118a5d.1920x1080.jpg?t=1797034079",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/ss_d3398e9f6afc99bcc471bc85c419fe5cfbd8918f.1920x1080.jpg?t=1797034079",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/ss_08eafc1dfc14b2869cd448e1442d9616e5252e3b.1920x1080.jpg?t=1797034079",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/ss_f375e36dd44de5af930d9c398275370811cdb7b4.1920x1080.jpg?t=1797034079",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/ss_5307e50e4025c44ce562c05752da89206bf9c8cf.1920x1080.jpg?t=1797034079"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/header.jpg?t=1797034079"
+    ],
+    "ends_at": 1797530400,
     "kind": "good",
-    "coop": null
+    "coop": []
    },
-   "t": 1797470280
+   "description": "Це оновлена збірка пригодницьких бойовиків від Toys for Bob та Iron Galaxy Studios про легендарного дракона Spyro Reignited Trilogy, що включає три класичні частини з покращеною графікою.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
+  },
+  "74": {
+   "deal": {
+    "appid": 1063660,
+    "name": "Bendy and the Dark Revival",
+    "discount": 70,
+    "review_percent": 91,
+    "reviews": 8022,
+    "old_price": "389",
+    "new_price": "116",
+    "currency_sign": "₴",
+    "description": "Bendy and the Dark Revival® is a first-person survival horror game set in the creepiest cartoon studio to ever exist. Discover the truth. Escape the studio. Above all, fear the Ink Demon…and survive.",
+    "description_lang_ok": false,
+    "developers": [
+     "Joey Drew Studios"
+    ],
+    "genres": [
+     "Бойовики",
+     "Пригоди"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1063660/ss_b6710c3172a662ca82d479ba2f492599c9e30d31.1920x1080.jpg?t=1796751574",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1063660/ss_b101f99a5414de86daa7c869ef5cb4df9d3eac32.1920x1080.jpg?t=1796751574",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1063660/ss_cb2060d8212571f8a139d1fb8e9735f44ba1d818.1920x1080.jpg?t=1796751574",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1063660/ss_c7517d3af898604b2a13742b7b532c6d97430614.1920x1080.jpg?t=1796751574",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1063660/ss_f1586c7893d742c18147e62ea2ae111d893e5c3d.1920x1080.jpg?t=1796751574",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1063660/ss_e78b599cb924628275f137b6329fc1d7e238a754.1920x1080.jpg?t=1796751574",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1063660/ss_189a6adb4ffa6bb671a0d2369e58edf580cb0447.1920x1080.jpg?t=1796751574",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1063660/ss_f70622b691d69ea4fc1d8017c080e44216e56d2b.1920x1080.jpg?t=1796751574",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1063660/ss_3d334dbee9f65da5253e3e8c05628da959b09f97.1920x1080.jpg?t=1796751574",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1063660/ss_93842f9e39b43e4f7141c696b5fdb53d07177302.1920x1080.jpg?t=1796751574",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1063660/ss_9818be30e078b258eb79ac99e6ac7632987a2773.1920x1080.jpg?t=1796751574",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1063660/ss_60b80fc30302f972b0ebf5790e09f777a43d630b.1920x1080.jpg?t=1796751574",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1063660/ss_2d578db2385fa891f9809556181acb4d77876fc6.1920x1080.jpg?t=1796751574",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1063660/ss_3e7c64625bf3fbc4ab1b4a5b8ef2270e2cb01de6.1920x1080.jpg?t=1796751574"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1063660/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1063660/header.jpg?t=1796751574"
+    ],
+    "ends_at": 1797526800,
+    "kind": "good",
+    "coop": []
+   },
+   "description": "Це приголомшлива пригодницька гра у жанрі жахів від першої особи від Joey Drew Studios під назвою Bendy and the Dark Revival, де потрібно розкрити моторошні таємниці мультиплікаційної студії та втекти від Чорничного Демона.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
   }
  },
+ "commands_set": 2,
+ "queue": {},
  "cache": {
   "1337010": {
    "t": 1797285803,
@@ -2555,5 +2579,5 @@
    "discount": 90
   }
  },
- "last_flush": 1797466834
+ "last_flush": 1797474331
 }
