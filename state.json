@@ -2109,6 +2109,156 @@
    "note": null,
    "shot_idx": 0,
    "cover_idx": 0
+  },
+  "76": {
+   "deal": {
+    "appid": 1118200,
+    "name": "People Playground",
+    "discount": 91,
+    "review_percent": 97,
+    "reviews": 179831,
+    "old_price": "169",
+    "new_price": "16",
+    "currency_sign": "₴",
+    "description": "Shoot, stab, burn, poison, tear, vaporise, or crush ragdolls in a large open space.",
+    "description_lang_ok": false,
+    "developers": [
+     "mestiez"
+    ],
+    "genres": [
+     "Бойовики",
+     "Казуальні ігри",
+     "Інді",
+     "Симулятори"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1118200/ss_402e684595c74400d4596978089e1e89e7ecbae9.1920x1080.jpg?t=1797211693",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1118200/ss_f66b180126ecae5ed5e9dec5105015aac0ca2ec8.1920x1080.jpg?t=1797211693",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1118200/ss_1b0a4c1230ce6f218cee43a7e31401f1b414040b.1920x1080.jpg?t=1797211693",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1118200/ss_990b81e507c68baa617c61363c77a6bc45ef4134.1920x1080.jpg?t=1797211693",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1118200/ss_d9ef0a2eff3d2c9963a0346b0981066b9f8d7075.1920x1080.jpg?t=1797211693",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1118200/ss_4c86853e1889a327f7027ecf9f97add2ae0b1e89.1920x1080.jpg?t=1797211693",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1118200/ss_a334b04ba6f3662af20122ca84a979b699bf7cf1.1920x1080.jpg?t=1797211693",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1118200/ss_4f88bbde84018182a0dd974ada72378248055993.1920x1080.jpg?t=1797211693",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1118200/ss_645d8d2739b9c31cefb8d2d01ab72fe1f2e7152a.1920x1080.jpg?t=1797211693"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1118200/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1118200/header.jpg?t=1797211693"
+    ],
+    "ends_at": 1799085600,
+    "kind": "good",
+    "coop": []
+   },
+   "description": "Це незалежний симулятор від студії mestiez про вільні експерименти з ляльками у великому просторі, де їх можна стріляти, палити або знищувати іншими способами.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
+  },
+  "77": {
+   "deal": {
+    "appid": 8930,
+    "name": "Sid Meier's Civilization® V",
+    "discount": 90,
+    "review_percent": 95,
+    "reviews": 79075,
+    "old_price": "389",
+    "new_price": "38",
+    "currency_sign": "₴",
+    "description": "Create, discover, and download new player-created maps, scenarios, interfaces, and more!",
+    "description_lang_ok": false,
+    "developers": [
+     "Firaxis Games",
+     "Aspyr (Mac)",
+     "Aspyr (Linux)"
+    ],
+    "genres": [
+     "Стратегії"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8930/ss_7082faf1b0941ddbc4ba9dab5807a9b5e77d72f9.1920x1080.jpg?t=1797468685",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8930/ss_e6f9ef54f06ffebc9445d8b29d8d2054fa3185d4.1920x1080.jpg?t=1797468685",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8930/ss_aa383406a5f2979598b543d8f272d3ac145e357a.1920x1080.jpg?t=1797468685",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8930/ss_84ee7ab3b0148a260359f8d5a78a2ab9033aa695.1920x1080.jpg?t=1797468685",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8930/ss_5dfcd65b611b35a9dc126335dca2d48ef8180106.1920x1080.jpg?t=1797468685"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8930/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8930/053e9f4a1c17baadb6750e362735e0790c6a6bdd/header.jpg?t=1797468685"
+    ],
+    "ends_at": 1799085600,
+    "kind": "good",
+    "coop": [
+     "онлайн"
+    ]
+   },
+   "description": "Це покрокова стратегія від Firaxis Games, у якій ви можете створювати власні карти, сценарії та інтерфейси для розбудови величної цивілізації.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
+  },
+  "78": {
+   "deal": {
+    "appid": 433340,
+    "name": "Slime Rancher",
+    "discount": 90,
+    "review_percent": 98,
+    "reviews": 66272,
+    "old_price": "399",
+    "new_price": "39",
+    "currency_sign": "₴",
+    "description": "Slime Rancher is the tale of Beatrix LeBeau, a plucky, young rancher who sets out for a life a thousand light years away from Earth on the ‘Far, Far Range’ where she tries her hand at making a living wrangling slimes.",
+    "description_lang_ok": false,
+    "developers": [
+     "Monomi Park"
+    ],
+    "genres": [
+     "Бойовики",
+     "Пригоди",
+     "Інді",
+     "Симулятори"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_5339a74c4563d40a1d8a5638db2a9ed59c5b883b.1920x1080.jpg?t=1758651509",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_d0e6a30325a9f7ff4fb3d6ba344c4131bb5f98cb.1920x1080.jpg?t=1758651509",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_58bea16c1d3147c47b0b36cef82008b949c18d97.1920x1080.jpg?t=1758651509",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_e03a3526536a7da15dc1b89dc4e6285a87e8e2db.1920x1080.jpg?t=1758651509",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_d923566424cee1c6d82ccde7336b02057d3409fc.1920x1080.jpg?t=1758651509",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_633faaacb74e2da5baa356e0f18f9f73e777c4d2.1920x1080.jpg?t=1758651509",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_e43a384a5d5ab9bcb943423c1e264a54ce840c43.1920x1080.jpg?t=1758651509",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_d8956627f92cd7b2b17ea024ac0fcbbaad6bdeb7.1920x1080.jpg?t=1758651509",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_e1d6bd4263c77432a77a4e2daed6d46f7dd269ee.1920x1080.jpg?t=1758651509",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_45ecc7441cfd2a3dcbbfb68fd25b57bc959717a9.1920x1080.jpg?t=1758651509",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_fb114ce38c9fc1987346424b22b33d1234ce17f8.1920x1080.jpg?t=1758651509",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_72a4d284ccc4535d23ba4e12752b8e5a3939b88e.1920x1080.jpg?t=1758651509",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_7dde72f87afe373d4624f49bf81575f8aa2a80fd.1920x1080.jpg?t=1758651509",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_ab935fffc267827ee20f94f6ad8a84c6aa14153f.1920x1080.jpg?t=1758651509",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_c2df3c386013c5be61bc1b74530c3dd1aa8c5129.1920x1080.jpg?t=1758651509",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_fa1ba0a7aa4daf72ccf1f72ce0507a6adcc9fd65.1920x1080.jpg?t=1758651509",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_98a7035f1bb8571d5d4b5151272f997a8abce6f0.1920x1080.jpg?t=1758651509",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_a4f2e616d0120cb1990de5a94717d1a1be8aa644.1920x1080.jpg?t=1758651509",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_2e80c1d9b6f0f6bfdbbff18b84baca2d1794cd7c.1920x1080.jpg?t=1758651509",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_5186041596587d082d5e0f914e5320e838cfb327.1920x1080.jpg?t=1758651509",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_de0faa5c7a1bfcd04556b9a783e7886076a52b96.1920x1080.jpg?t=1758651509",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_3d2a1383960fc91b91aa723d471e4512a1b78df3.1920x1080.jpg?t=1758651509",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_f2eed8a1dd9b3c7fc0ac5d9bad4854cf35b446c1.1920x1080.jpg?t=1758651509",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/ss_ff0317116fc7f39aa3279637523d68920eb243d8.1920x1080.jpg?t=1758651509"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/header.jpg?t=1758651509"
+    ],
+    "ends_at": 1799085600,
+    "kind": "good",
+    "coop": []
+   },
+   "description": "Це пригодницький симулятор від студії Monomi Park про юну фермерку Беатрікс ЛеБо, яка вирушає на далеку планету заради життя на новій фермі та приборкання строкатих слизнів.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
   }
  },
  "commands_set": 2,
@@ -2134,28 +2284,6 @@
     "coop": null
    },
    "t": 1797526631
-  },
-  "433340": {
-   "deal": {
-    "appid": 433340,
-    "name": "Slime Rancher",
-    "discount": 90,
-    "review_percent": 98,
-    "reviews": 66272,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good",
-    "coop": null
-   },
-   "t": 1797531064
   },
   "1222140": {
    "deal": {
@@ -2663,28 +2791,6 @@
    },
    "t": 1797531064
   },
-  "1118200": {
-   "deal": {
-    "appid": 1118200,
-    "name": "People Playground",
-    "discount": 91,
-    "review_percent": 97,
-    "reviews": 179831,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good",
-    "coop": null
-   },
-   "t": 1797531386
-  },
   "207610": {
    "deal": {
     "appid": 207610,
@@ -3124,28 +3230,6 @@
     "coop": null
    },
    "t": 1797531386
-  },
-  "8930": {
-   "deal": {
-    "appid": 8930,
-    "name": "Sid Meier's Civilization® V",
-    "discount": 90,
-    "review_percent": 95,
-    "reviews": 79075,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good",
-    "coop": null
-   },
-   "t": 1797531708
   },
   "203160": {
    "deal": {
@@ -4759,5 +4843,5 @@
    "discount": 40
   }
  },
- "last_flush": 1797526310
+ "last_flush": 1797533630
 }
