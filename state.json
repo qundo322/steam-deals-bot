@@ -1999,6 +1999,28 @@
     "coop": null
    },
    "t": 1797468103
+  },
+  "996580": {
+   "deal": {
+    "appid": 996580,
+    "name": "Spyro™ Reignited Trilogy",
+    "discount": 90,
+    "review_percent": 91,
+    "reviews": 9394,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good",
+    "coop": null
+   },
+   "t": 1797470280
   }
  },
  "cache": {
@@ -2526,6 +2548,11 @@
    "t": 1797468103,
    "kind": "good",
    "discount": 70
+  },
+  "996580": {
+   "t": 1797470280,
+   "kind": "good",
+   "discount": 90
   }
  },
  "last_flush": 1797466834
