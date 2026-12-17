@@ -2043,55 +2043,76 @@
    "note": null,
    "shot_idx": 0,
    "cover_idx": 0
-  }
- },
- "commands_set": 2,
- "queue": {
-  "1304930": {
-   "deal": {
-    "appid": 1304930,
-    "name": "The Outlast Trials",
-    "discount": 70,
-    "review_percent": 94,
-    "reviews": 47915,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good",
-    "coop": null
-   },
-   "t": 1797482142
   },
-  "803330": {
+  "75": {
    "deal": {
     "appid": 803330,
     "name": "Destroy All Humans!",
     "discount": 80,
     "review_percent": 93,
     "reviews": 6637,
-    "old_price": "",
-    "new_price": "",
+    "old_price": "446",
+    "new_price": "89",
     "currency_sign": "₴",
-    "description": "",
+    "description": "The cult-classic returns! Terrorize the people of 1950's Earth in the role of the evil alien Crypto-137. Harvest their DNA and bring down the US government in the faithful remake of the legendary alien invasion action adventure. Annihilate puny humans using an assortment of alien weaponry and psychic abilities.",
     "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
+    "developers": [
+     "Black Forest Games",
+     "Pandemic Studios"
+    ],
+    "genres": [
+     "Бойовики",
+     "Пригоди"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/803330/ss_7da9673923fbe10147ab48c9e2d39e4ce2868c7d.1920x1080.jpg?t=1696424223",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/803330/ss_394f931e0d2487158840e77b6093c2510b30453d.1920x1080.jpg?t=1696424223",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/803330/ss_292d9dff014f3ace5e32619ffcd2c6c3b1d67061.1920x1080.jpg?t=1696424223",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/803330/ss_33f79b636bbc33fc2465c83a4c391ac0ee23bd81.1920x1080.jpg?t=1696424223",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/803330/ss_4c03373a188ecf68c69a7f92dd47fdaffb05c620.1920x1080.jpg?t=1696424223",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/803330/ss_114c6b73e912cb8332197a86fdee2393789a9696.1920x1080.jpg?t=1696424223",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/803330/ss_9b4ec63392c9df7394e00202a3aab48ec0ea0d09.1920x1080.jpg?t=1696424223",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/803330/ss_86fdd386fbb6266e4bdc7f539a151f51a6d60235.1920x1080.jpg?t=1696424223",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/803330/ss_d49d50756a9234751770c1024cd9a36f4ff1e812.1920x1080.jpg?t=1696424223",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/803330/ss_a70acd711cd452965e4b208e88eff8d8c4497540.1920x1080.jpg?t=1696424223",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/803330/ss_84847eb4abaa03ac1410e3d32a7af56d0a453b8a.1920x1080.jpg?t=1696424223",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/803330/ss_a714c0c487da2f7c1fb536cac9e1e713244d6ddd.1920x1080.jpg?t=1696424223",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/803330/ss_49ec775d794447648ceff25b4caefe1222c86847.1920x1080.jpg?t=1696424223",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/803330/ss_ecc35296aa01260460a2f2eccc2a8c186ebd9b9f.1920x1080.jpg?t=1696424223",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/803330/ss_12943e63a06d22262ab129b7ab4dd455676d5d75.1920x1080.jpg?t=1696424223",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/803330/ss_0f863a35ee6a71d29597ac3d9f8c2b62149691a9.1920x1080.jpg?t=1696424223",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/803330/ss_2694d2bf653f11f2859dc7c789925df7a59f4495.1920x1080.jpg?t=1696424223",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/803330/ss_f6d3b963effc8e0778d770dd5f62dbe964c46f78.1920x1080.jpg?t=1696424223",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/803330/ss_7d2bbc888612b79ab9a3374b6a02dc6f6d71ab60.1920x1080.jpg?t=1696424223",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/803330/ss_11fa776dd2954650b5644f5ee31931d000aa62da.1920x1080.jpg?t=1696424223",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/803330/ss_e0093fa085fa9291562976107d9ec31755ba5b06.1920x1080.jpg?t=1696424223",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/803330/ss_9e8903587937b2d883fcaa9a95a95cb36d79c103.1920x1080.jpg?t=1696424223",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/803330/ss_20df107809e6439fa19e676ec6a4a6f4ea5b4bad.1920x1080.jpg?t=1696424223",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/803330/ss_b3097dd9268902c297d761638a96c7058e20089e.1920x1080.jpg?t=1696424223",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/803330/ss_634807fc0ebf710f2586f5fe6947d41aee27887f.1920x1080.jpg?t=1696424223",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/803330/ss_4764cf7610c869a1a1ca880a93b4a6497556e226.1920x1080.jpg?t=1696424223",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/803330/ss_0a55939059f75fd7989cece010e0428b4fcdaa67.1920x1080.jpg?t=1696424223",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/803330/ss_f7a39bb331a11b6df22311690484245c3162a238.1920x1080.jpg?t=1696424223",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/803330/ss_3b44831352660795561ff62a70b8d89bd0caf39f.1920x1080.jpg?t=1696424223",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/803330/ss_b4f23a564af2f0487f790347430f0f4c0b4cf72a.1920x1080.jpg?t=1696424223"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/803330/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/803330/header.jpg?t=1696424223"
+    ],
+    "ends_at": 1797530400,
     "kind": "good",
-    "coop": null
+    "coop": []
    },
-   "t": 1797487270
+   "description": "Це пригодницький бойовик від Black Forest Games та Pandemic Studios про вторгнення іншопланетянина на Землю п’ятдесятих років з метою знищення людства та вилучення генетичного матеріалу.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
   }
  },
+ "commands_set": 2,
+ "queue": {},
  "cache": {
   "1337010": {
    "t": 1797285803,
@@ -2629,5 +2650,5 @@
    "discount": 80
   }
  },
- "last_flush": 1797481827
+ "last_flush": 1797489136
 }
