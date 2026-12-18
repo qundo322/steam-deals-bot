@@ -3912,248 +3912,6 @@
  },
  "commands_set": 2,
  "queue": {
-  "206440": {
-   "deal": {
-    "appid": 206440,
-    "name": "To the Moon",
-    "discount": 80,
-    "review_percent": 95,
-    "reviews": 19632,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good",
-    "coop": null
-   },
-   "t": 1797531708
-  },
-  "9420": {
-   "deal": {
-    "appid": 9420,
-    "name": "Supreme Commander: Forged Alliance",
-    "discount": 80,
-    "review_percent": 96,
-    "reviews": 6058,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good",
-    "coop": null
-   },
-   "t": 1797531708
-  },
-  "457140": {
-   "deal": {
-    "appid": 457140,
-    "name": "Oxygen Not Included",
-    "discount": 70,
-    "review_percent": 95,
-    "reviews": 50261,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good",
-    "coop": null
-   },
-   "t": 1797531708
-  },
-  "204360": {
-   "deal": {
-    "appid": 204360,
-    "name": "Castle Crashers®",
-    "discount": 70,
-    "review_percent": 97,
-    "reviews": 46794,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good",
-    "coop": null
-   },
-   "t": 1797531708
-  },
-  "264200": {
-   "deal": {
-    "appid": 264200,
-    "name": "One Finger Death Punch",
-    "discount": 76,
-    "review_percent": 98,
-    "reviews": 9126,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good",
-    "coop": null
-   },
-   "t": 1797531708
-  },
-  "360740": {
-   "deal": {
-    "appid": 360740,
-    "name": "Downwell",
-    "discount": 76,
-    "review_percent": 96,
-    "reviews": 5271,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good",
-    "coop": null
-   },
-   "t": 1797531708
-  },
-  "422970": {
-   "deal": {
-    "appid": 422970,
-    "name": "Devil Daggers",
-    "discount": 75,
-    "review_percent": 96,
-    "reviews": 5747,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good",
-    "coop": null
-   },
-   "t": 1797531708
-  },
-  "221260": {
-   "deal": {
-    "appid": 221260,
-    "name": "Little Inferno",
-    "discount": 75,
-    "review_percent": 95,
-    "reviews": 5662,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good",
-    "coop": null
-   },
-   "t": 1797531708
-  },
-  "362680": {
-   "deal": {
-    "appid": 362680,
-    "name": "Fran Bow",
-    "discount": 70,
-    "review_percent": 96,
-    "reviews": 8635,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good",
-    "coop": null
-   },
-   "t": 1797531708
-  },
-  "1059990": {
-   "deal": {
-    "appid": 1059990,
-    "name": "Trombone Champ",
-    "discount": 70,
-    "review_percent": 98,
-    "reviews": 7206,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good",
-    "coop": null
-   },
-   "t": 1797531708
-  },
-  "1567800": {
-   "deal": {
-    "appid": 1567800,
-    "name": "星空列车与白的旅行",
-    "discount": 70,
-    "review_percent": 98,
-    "reviews": 6068,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good",
-    "coop": null
-   },
-   "t": 1797531708
-  },
   "601150": {
    "deal": {
     "appid": 601150,
@@ -4263,6 +4021,248 @@
     "coop": null
    },
    "t": 1797532678
+  },
+  "288160": {
+   "deal": {
+    "appid": 288160,
+    "name": "The Room",
+    "discount": 81,
+    "review_percent": 97,
+    "reviews": 14618,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good",
+    "coop": null
+   },
+   "t": 1797618243
+  },
+  "3480": {
+   "deal": {
+    "appid": 3480,
+    "name": "Peggle Deluxe",
+    "discount": 81,
+    "review_percent": 97,
+    "reviews": 11312,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good",
+    "coop": null
+   },
+   "t": 1797618243
+  },
+  "425580": {
+   "deal": {
+    "appid": 425580,
+    "name": "The Room Two",
+    "discount": 81,
+    "review_percent": 97,
+    "reviews": 10480,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good",
+    "coop": null
+   },
+   "t": 1797618243
+  },
+  "213670": {
+   "deal": {
+    "appid": 213670,
+    "name": "South Park™: The Stick of Truth™",
+    "discount": 75,
+    "review_percent": 97,
+    "reviews": 31400,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good",
+    "coop": null
+   },
+   "t": 1797618243
+  },
+  "206190": {
+   "deal": {
+    "appid": 206190,
+    "name": "Gunpoint",
+    "discount": 80,
+    "review_percent": 97,
+    "reviews": 8249,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good",
+    "coop": null
+   },
+   "t": 1797618243
+  },
+  "40970": {
+   "deal": {
+    "appid": 40970,
+    "name": "Stronghold Crusader HD (2012)",
+    "discount": 80,
+    "review_percent": 97,
+    "reviews": 6309,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good",
+    "coop": null
+   },
+   "t": 1797618243
+  },
+  "337340": {
+   "deal": {
+    "appid": 337340,
+    "name": "Finding Paradise",
+    "discount": 80,
+    "review_percent": 98,
+    "reviews": 5100,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good",
+    "coop": null
+   },
+   "t": 1797618243
+  },
+  "221640": {
+   "deal": {
+    "appid": 221640,
+    "name": "Super Hexagon",
+    "discount": 76,
+    "review_percent": 97,
+    "reviews": 12223,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good",
+    "coop": null
+   },
+   "t": 1797618243
+  },
+  "238460": {
+   "deal": {
+    "appid": 238460,
+    "name": "BattleBlock Theater®",
+    "discount": 70,
+    "review_percent": 97,
+    "reviews": 23775,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good",
+    "coop": null
+   },
+   "t": 1797618243
+  },
+  "557600": {
+   "deal": {
+    "appid": 557600,
+    "name": "Gorogoa",
+    "discount": 75,
+    "review_percent": 95,
+    "reviews": 5686,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good",
+    "coop": null
+   },
+   "t": 1797618243
+  },
+  "412830": {
+   "deal": {
+    "appid": 412830,
+    "name": "STEINS;GATE",
+    "discount": 75,
+    "review_percent": 95,
+    "reviews": 5639,
+    "old_price": "",
+    "new_price": "",
+    "currency_sign": "₴",
+    "description": "",
+    "description_lang_ok": false,
+    "developers": [],
+    "genres": [],
+    "screenshots": [],
+    "covers": [],
+    "ends_at": null,
+    "kind": "good",
+    "coop": null
+   },
+   "t": 1797618243
   }
  },
  "cache": {
@@ -4772,7 +4772,7 @@
    "discount": 70
   },
   "264200": {
-   "t": 1797531708,
+   "t": 1797618243,
    "kind": "good",
    "discount": 76
   },
@@ -4797,22 +4797,22 @@
    "discount": 75
   },
   "362680": {
-   "t": 1797531708,
+   "t": 1797618243,
    "kind": "good",
    "discount": 70
   },
   "1059990": {
-   "t": 1797531708,
+   "t": 1797618243,
    "kind": "good",
    "discount": 70
   },
   "597220": {
-   "t": 1797531708,
+   "t": 1797618243,
    "kind": "good",
    "discount": 69
   },
   "1567800": {
-   "t": 1797531708,
+   "t": 1797618243,
    "kind": "good",
    "discount": 70
   },
