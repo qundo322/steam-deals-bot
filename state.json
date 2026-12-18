@@ -3912,28 +3912,6 @@
  },
  "commands_set": 2,
  "queue": {
-  "1061910": {
-   "deal": {
-    "appid": 1061910,
-    "name": "Metal: Hellsinger",
-    "discount": 70,
-    "review_percent": 96,
-    "reviews": 7844,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good",
-    "coop": null
-   },
-   "t": 1797532678
-  },
   "288160": {
    "deal": {
     "appid": 288160,
@@ -5006,7 +4984,7 @@
    "discount": 70
   },
   "1089980": {
-   "t": 1797532678,
+   "t": 1797619200,
    "kind": "good",
    "discount": 60
   },
