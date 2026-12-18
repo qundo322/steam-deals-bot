@@ -3591,6 +3591,167 @@
    "note": null,
    "shot_idx": 0,
    "cover_idx": 0
+  },
+  "106": {
+   "deal": {
+    "appid": 270880,
+    "name": "American Truck Simulator",
+    "discount": 75,
+    "review_percent": 97,
+    "reviews": 96736,
+    "old_price": "400",
+    "new_price": "100",
+    "currency_sign": "₴",
+    "description": "Відчуйте силу легендарних американських вантажівок та доставляйте різноманітні вантажі по сонячній Каліфорнії, піщаній Неваді та величному Великому Каньйону штату Аризона. American Truck Simulator захопить вас у подорож по дивовижним пейзажам і знаменитим пам’яткам, розкиданим по всіх штатах.",
+    "description_lang_ok": true,
+    "developers": [
+     "SCS Software"
+    ],
+    "genres": [
+     "Інді",
+     "Симулятори"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/270880/ss_758470ddbd783e7ff0caac1a59b7fde4a74bbb67.1920x1080.jpg?t=1797427581",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/270880/ss_ba330377eb0a5bffcdbe10f89d3670b83ad55b3f.1920x1080.jpg?t=1797427581",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/270880/ss_f0c114cadf2c3c02f54608c6751d5936a534061c.1920x1080.jpg?t=1797427581",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/270880/ss_7825c812221cb25b97cbe232272efb380e93df94.1920x1080.jpg?t=1797427581",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/270880/ss_253075cab0028149aa3e449a341ba9054174b018.1920x1080.jpg?t=1797427581",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/270880/e72c55ae52f0939c3dd5c76504197760296f7f42/ss_e72c55ae52f0939c3dd5c76504197760296f7f42.1920x1080.jpg?t=1797427581",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/270880/ss_d66d392b649a0fd9fb6039c0f749c0b1e6edac00.1920x1080.jpg?t=1797427581",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/270880/ss_f32731750f6549c24b495b02b7b34ac63721fddb.1920x1080.jpg?t=1797427581",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/270880/e2275e6b34cb914e89ef9f2bd0a7a7cd6c2e69ac/ss_e2275e6b34cb914e89ef9f2bd0a7a7cd6c2e69ac.1920x1080.jpg?t=1797427581",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/270880/ss_bb7b840945c152241562651c704ead6ae9c7b361.1920x1080.jpg?t=1797427581",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/270880/ss_7656a8c8691c82268d0f3ce1f7fe51fba88d0c46.1920x1080.jpg?t=1797427581",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/270880/ss_0fc6e16979ffe9c6989e9b0a74d047e802ec9a15.1920x1080.jpg?t=1797427581",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/270880/ss_9dd200e5874a9dbd919c328be0a24b45c815d60d.1920x1080.jpg?t=1797427581",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/270880/ss_498e51f292f5c892152c0b4931dd59abf2950bf3.1920x1080.jpg?t=1797427581",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/270880/ss_7ecafc83cb3652d5540505b809d3849455d413ea.1920x1080.jpg?t=1797427581",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/270880/ss_395f80de03423c4f61bea4fb31b51a520c550f15.1920x1080.jpg?t=1797427581",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/270880/ss_479aec2275bedfd2409ba8528456ff7de8c8f3b0.1920x1080.jpg?t=1797427581",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/270880/ss_925865a7b34ba4d8be19572465700bf6226681b1.1920x1080.jpg?t=1797427581",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/270880/ac3381d714b8d46e8de7818c56c5c0870b1824d6/ss_ac3381d714b8d46e8de7818c56c5c0870b1824d6.1920x1080.jpg?t=1797427581",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/270880/ss_8c981f8a48fed889acc60c533619239fa2aea35e.1920x1080.jpg?t=1797427581",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/270880/ss_f68b6b89df8cf43caa04606c9165fcbc77a40473.1920x1080.jpg?t=1797427581",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/270880/ss_e961697d282b0fab4b23a6b11e0b04ce7c6b9590.1920x1080.jpg?t=1797427581",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/270880/ss_852ac83e6a80457892e04b4d3e02baff48c57dfc.1920x1080.jpg?t=1797427581",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/270880/ss_99f46224d938ffad95b2b69db405f9dce9235ca2.1920x1080.jpg?t=1797427581",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/270880/ss_01e9151f75ad67843fff871a0deb6964d5cc7c52.1920x1080.jpg?t=1797427581",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/270880/ss_2d8c1b7d4dd637258c0d2abcfdec008008b2d7b5.1920x1080.jpg?t=1797427581",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/270880/1318db1fa16dca293a2e99a89940cbc3e75205bb/ss_1318db1fa16dca293a2e99a89940cbc3e75205bb.1920x1080.jpg?t=1797427581",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/270880/a661e8884be48b7e46492a44eac298599d7c10c7/ss_a661e8884be48b7e46492a44eac298599d7c10c7.1920x1080.jpg?t=1797427581",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/270880/565e0bad8873c3bd0ad08c4ba7e805cb18970e8c/ss_565e0bad8873c3bd0ad08c4ba7e805cb18970e8c.1920x1080.jpg?t=1797427581",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/270880/586211a3a709fc6528ead9e78c50f9c2b8ae68f3/ss_586211a3a709fc6528ead9e78c50f9c2b8ae68f3.1920x1080.jpg?t=1797427581",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/270880/0b1d203357fe546bc752588aa6ce6a1d449aad67/ss_0b1d203357fe546bc752588aa6ce6a1d449aad67.1920x1080.jpg?t=1797427581",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/270880/fbfe87961ef7bbc68313694f77442e2ef5096dc0/ss_fbfe87961ef7bbc68313694f77442e2ef5096dc0.1920x1080.jpg?t=1797427581"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/270880/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/270880/a80e5a18363259677ca96c2a39503ea595d2a45f/header.jpg?t=1797427581"
+    ],
+    "ends_at": 1799085600,
+    "kind": "good",
+    "coop": [
+     "онлайн"
+    ]
+   },
+   "description": "Це незалежний симулятор від SCS Software, у якому ви керуєте легендарними американськими вантажівками та перевозите різноманітні вантажі мальовничими дорогами Сполучених Штатів Америки.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
+  },
+  "107": {
+   "deal": {
+    "appid": 220200,
+    "name": "Kerbal Space Program",
+    "discount": 75,
+    "review_percent": 96,
+    "reviews": 85736,
+    "old_price": "899",
+    "new_price": "224",
+    "currency_sign": "₴",
+    "description": "In Kerbal Space Program, take charge of the space program for the alien race known as the Kerbals. You have access to an array of parts to assemble fully-functional spacecraft that flies (or doesn’t) based on realistic aerodynamic and orbital physics.",
+    "description_lang_ok": false,
+    "developers": [
+     "Squad"
+    ],
+    "genres": [
+     "Інді",
+     "Симулятори"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220200/ss_44f586b0c58ed455c309efd87ce15f46e072242b.1920x1080.jpg?t=1738037585",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220200/ss_d393792997ca01960a6843a5f6eb381895866662.1920x1080.jpg?t=1738037585",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220200/ss_25cce0f89404bb3ddc4028644a040784082b0763.1920x1080.jpg?t=1738037585",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220200/ss_dcfe84a90aba509e459d1e7d119aa7d365faf34a.1920x1080.jpg?t=1738037585",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220200/ss_395fa5eeac33f83a3f80cfabfe221899d41e21d0.1920x1080.jpg?t=1738037585",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220200/ss_04fade61dd5ebce0f8cec9efe67e6e9d23d3b9a7.1920x1080.jpg?t=1738037585",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220200/ss_56a37855f26e4737222e912a2e309cb26386ae68.1920x1080.jpg?t=1738037585",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220200/ss_65398e623d014d17fbf963b94ae69c4034d95c40.1920x1080.jpg?t=1738037585",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220200/ss_9fc2032db736a2a9919aba739566a8353c2cd3cb.1920x1080.jpg?t=1738037585",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220200/ss_c5b19aad79ad37ba36708f22742c1bf81f9220ca.1920x1080.jpg?t=1738037585",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220200/ss_f258c8ebef5e2bf47a2feca529a2cd3f864cfbb0.1920x1080.jpg?t=1738037585",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220200/ss_f93547d532f3b0b19dbc23a1500fd313f3619e03.1920x1080.jpg?t=1738037585"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220200/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220200/header.jpg?t=1738037585"
+    ],
+    "ends_at": 1799085600,
+    "kind": "good",
+    "coop": []
+   },
+   "description": "Це незалежний космічний симулятор від Squad, у якому ви очолюєте космічну програму кумедних істот кербалів та збираєте робочі ракети на основі реалістичної фізики.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
+  },
+  "108": {
+   "deal": {
+    "appid": 683320,
+    "name": "GRIS",
+    "discount": 80,
+    "review_percent": 95,
+    "reviews": 27666,
+    "old_price": "325",
+    "new_price": "65",
+    "currency_sign": "₴",
+    "description": "Гріс — сповнена надії дівчина, яка потрапила у пастку власного розуму через біль і травматичні події реального життя. Досвід подорожі крізь журбу втілюється в її сукні, яка надає дівчині нові навички, потрібні у пошуках виходу з темряви.",
+    "description_lang_ok": true,
+    "developers": [
+     "Nomada Studio"
+    ],
+    "genres": [
+     "Пригоди",
+     "Інді"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/683320/ss_4fa618f5a2141d48a05716d43598a260235b0aaa.1920x1080.jpg?t=1759429603",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/683320/ss_a155ad5423e11e3e764a1a270dcf4f30323f0a35.1920x1080.jpg?t=1759429603",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/683320/ss_62883bfa8a341db3f9c5c03768f5c14f938fe8fc.1920x1080.jpg?t=1759429603",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/683320/ss_9c717701f0a67af52d227f69001e1415c932ae60.1920x1080.jpg?t=1759429603",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/683320/ss_5d1782d0ec36f4ca8b5ffc96a3cc5e255f5ac502.1920x1080.jpg?t=1759429603",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/683320/ss_973175ba1865c5716c5f37588d00ac135b7d34ba.1920x1080.jpg?t=1759429603",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/683320/ss_a3312546adb747d7ee63c51532ee6ff960e79b31.1920x1080.jpg?t=1759429603",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/683320/ss_631d99cc6462cce94081032b7e600a6b87c3f7d3.1920x1080.jpg?t=1759429603",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/683320/ss_201923b14d5d3a62cad06c6837fdf287526224f2.1920x1080.jpg?t=1759429603",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/683320/ss_a21955b9313041a1c1cef4d369cca26a8d3d1750.1920x1080.jpg?t=1759429603"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/683320/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/683320/header.jpg?t=1759429603"
+    ],
+    "ends_at": 1799085600,
+    "kind": "good",
+    "coop": []
+   },
+   "description": "Це атмосферна пригодницька гра від Nomada Studio про дівчину на ім'я Гріс, яка долає душевний біль та складні життєві випробування через сюрреалістичну подорож власним внутрішнім світом.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
   }
  },
  "commands_set": 2,
@@ -3616,50 +3777,6 @@
     "coop": null
    },
    "t": 1797526631
-  },
-  "270880": {
-   "deal": {
-    "appid": 270880,
-    "name": "American Truck Simulator",
-    "discount": 75,
-    "review_percent": 97,
-    "reviews": 96736,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good",
-    "coop": null
-   },
-   "t": 1797531064
-  },
-  "683320": {
-   "deal": {
-    "appid": 683320,
-    "name": "GRIS",
-    "discount": 80,
-    "review_percent": 95,
-    "reviews": 27666,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good",
-    "coop": null
-   },
-   "t": 1797531064
   },
   "274190": {
    "deal": {
@@ -4078,28 +4195,6 @@
     "coop": null
    },
    "t": 1797531386
-  },
-  "220200": {
-   "deal": {
-    "appid": 220200,
-    "name": "Kerbal Space Program",
-    "discount": 75,
-    "review_percent": 96,
-    "reviews": 85736,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good",
-    "coop": null
-   },
-   "t": 1797531708
   },
   "206440": {
    "deal": {
@@ -5296,5 +5391,5 @@
    "discount": 50
   }
  },
- "last_flush": 1797600041
+ "last_flush": 1797607527
 }
