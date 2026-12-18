@@ -3908,76 +3908,140 @@
    "note": null,
    "shot_idx": 0,
    "cover_idx": 0
-  }
- },
- "commands_set": 2,
- "queue": {
-  "288160": {
+  },
+  "112": {
    "deal": {
     "appid": 288160,
     "name": "The Room",
     "discount": 81,
     "review_percent": 97,
     "reviews": 14618,
-    "old_price": "",
-    "new_price": "",
+    "old_price": "124",
+    "new_price": "24",
     "currency_sign": "₴",
-    "description": "",
+    "description": "A mysterious invitation leads to the attic of an abandoned house. In the room is a cast-iron safe laced with strange carvings and on top, a note from your distant companion. It promises something ancient and astonishing concealed in the iron chamber - you need only find a way in.",
     "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
+    "developers": [
+     "Fireproof Games"
+    ],
+    "genres": [
+     "Пригоди",
+     "Інді"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/288160/ss_a3436301ee13b4e309201d8101e314b453eff2e3.1920x1080.jpg?t=1646758287",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/288160/ss_3d7f2102dad1c45593170232d6bb2470bb265680.1920x1080.jpg?t=1646758287",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/288160/ss_1dd7b6e4831c66da843abcf489d639adccc4c349.1920x1080.jpg?t=1646758287",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/288160/ss_6a558d5b9cc41f74c8985e0dbd5935f3ef0a36ca.1920x1080.jpg?t=1646758287",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/288160/ss_e78911662d8e1b19d30abbbb7f234b061152a099.1920x1080.jpg?t=1646758287",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/288160/ss_b5c1272c5eee48dd2e909d3d3a25181dce97f605.1920x1080.jpg?t=1646758287",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/288160/ss_012a3098983ca3aae1fadbd04446400d318575af.1920x1080.jpg?t=1646758287",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/288160/ss_03c70bba77bdf3773c8a69cae384f2b260be1059.1920x1080.jpg?t=1646758287"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/288160/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/288160/header.jpg?t=1646758287"
+    ],
+    "ends_at": 1799085600,
     "kind": "good",
-    "coop": null
+    "coop": []
    },
-   "t": 1797618243
+   "description": "Це захоплива пригодницька незалежна гра The Room від студії Fireproof Games про таємничий покинутий будинок, де на вас чекає загадкова залізна скринька з давньою таємницею всередині.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
   },
-  "3480": {
+  "113": {
    "deal": {
     "appid": 3480,
     "name": "Peggle Deluxe",
     "discount": 81,
     "review_percent": 97,
     "reviews": 11312,
-    "old_price": "",
-    "new_price": "",
+    "old_price": "149",
+    "new_price": "29",
     "currency_sign": "₴",
-    "description": "",
+    "description": "Take your best shot with energizing arcade fun! Aim, shoot, clear the orange pegs, then sit back and cheer as 10 whimsical teachers guide you to Peggle greatness.",
     "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
+    "developers": [
+     "PopCap Games, Inc."
+    ],
+    "genres": [
+     "Казуальні ігри"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3480/0000001531.1920x1080.jpg?t=1777394376",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3480/0000001532.1920x1080.jpg?t=1777394376",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3480/0000001533.1920x1080.jpg?t=1777394376",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3480/0000001534.1920x1080.jpg?t=1777394376",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3480/0000001535.1920x1080.jpg?t=1777394376",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3480/0000001536.1920x1080.jpg?t=1777394376",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3480/0000001537.1920x1080.jpg?t=1777394376",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3480/0000001538.1920x1080.jpg?t=1777394376",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3480/0000001539.1920x1080.jpg?t=1777394376"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3480/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3480/header.jpg?t=1777394376"
+    ],
+    "ends_at": 1799085600,
     "kind": "good",
-    "coop": null
+    "coop": []
    },
-   "t": 1797618243
+   "description": "Це чудова казуальна гра Peggle Deluxe від PopCap Games, у якій треба влучно цілитися та очищати помаранчеві кілочки під керівництвом кумедних учителів.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
   },
-  "425580": {
+  "114": {
    "deal": {
     "appid": 425580,
     "name": "The Room Two",
     "discount": 81,
     "review_percent": 97,
     "reviews": 10480,
-    "old_price": "",
-    "new_price": "",
+    "old_price": "124",
+    "new_price": "24",
     "currency_sign": "₴",
-    "description": "",
+    "description": "Unique events transport you to the halls of a long-forgotten crypt. The only means of escape lies locked within a stone pedestal, along with a note from your mysterious ally. His words promise assistance, but only serve to entice you into a compelling world of mystery and exploration.",
     "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
+    "developers": [
+     "Fireproof Games"
+    ],
+    "genres": [
+     "Пригоди",
+     "Інді"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/425580/ss_53aa18a3538190443e7179bc8d5e3b2d4fee8f6e.1920x1080.jpg?t=1646758355",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/425580/ss_7d5c16697c6bb9c4cdfd229bd08f02ec81ed04f5.1920x1080.jpg?t=1646758355",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/425580/ss_14f7feb58703d9c8f6699321a46af2d44503b9b9.1920x1080.jpg?t=1646758355",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/425580/ss_a5aa726ab5d6ca04ceb8d4c1dc9ada05fddbcca0.1920x1080.jpg?t=1646758355",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/425580/ss_836a5ee966971ea841c98af42bf95c31df930d4f.1920x1080.jpg?t=1646758355",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/425580/ss_85ff9cf565760939603324be93be402c170b5846.1920x1080.jpg?t=1646758355",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/425580/ss_ce70f06e9d1726c4281e691b2f90d64ab986e34e.1920x1080.jpg?t=1646758355",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/425580/ss_c6c63494eb24b0b7a3ec94d0f0656d904f32c880.1920x1080.jpg?t=1646758355",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/425580/ss_8a6b54286580b664305e52225b24255768532443.1920x1080.jpg?t=1646758355"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/425580/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/425580/header.jpg?t=1646758355"
+    ],
+    "ends_at": 1799085600,
     "kind": "good",
-    "coop": null
+    "coop": []
    },
-   "t": 1797618243
-  },
+   "description": "Це пригодницька незалежна гра The Room Two від Fireproof Games, у якій загадкові події переносять вас до залів давно забутого склепу, де єдиний порятунок захований у кам'яному п'єдесталі.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
+  }
+ },
+ "commands_set": 2,
+ "queue": {
   "213670": {
    "deal": {
     "appid": 213670,
@@ -5099,5 +5163,5 @@
    "discount": 40
   }
  },
- "last_flush": 1797614752
+ "last_flush": 1797622022
 }
