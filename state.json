@@ -3302,6 +3302,138 @@
    "note": null,
    "shot_idx": 0,
    "cover_idx": 0
+  },
+  "100": {
+   "deal": {
+    "appid": 1426210,
+    "name": "It Takes Two",
+    "discount": 80,
+    "review_percent": 95,
+    "reviews": 49085,
+    "old_price": "999",
+    "new_price": "199",
+    "currency_sign": "₴",
+    "description": "Embark on the craziest journey of your life in It Takes Two. Invite a friend to join for free with Friend’s Pass and work together across a huge variety of gleefully disruptive gameplay challenges. Winner of GAME OF THE YEAR at the Game Awards 2021.",
+    "description_lang_ok": false,
+    "developers": [
+     "Hazelight Studios"
+    ],
+    "genres": [
+     "Бойовики",
+     "Пригоди"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/ss_3e59753eefaba9a7704a18e902b48e8d38e95e0b.1920x1080.jpg?t=1796999535",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/ss_6e987a0678b013bfd0073a9ac4703e1f04ca4dea.1920x1080.jpg?t=1796999535",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/ss_fdac523e3ea4d2f32a44449bb8c224857563bd7d.1920x1080.jpg?t=1796999535",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/ss_4a62bc8fa398fc5b2094a6225dc5ecff9485f824.1920x1080.jpg?t=1796999535",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/ss_a15164ddd357ab3c0b2aff575a6b215b2d91b406.1920x1080.jpg?t=1796999535",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/ss_d7a931229cbf1cc25975bb5860cbde5b9bbc826a.1920x1080.jpg?t=1796999535",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/ss_6f7b65b8613afbcb2616bff8ed0283d0629b6572.1920x1080.jpg?t=1796999535",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/ss_6ce2d50261a94284c72164e2d6d3721fe2f00013.1920x1080.jpg?t=1796999535"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header.jpg?t=1796999535"
+    ],
+    "ends_at": 1799085600,
+    "kind": "good",
+    "coop": [
+     "онлайн",
+     "на одному екрані"
+    ]
+   },
+   "description": "Це пригодницький бойовик від Hazelight Studios під назвою It Takes Two про неймовірну подорож двох героїв через безліч веселих та руйнівних кооперативних випробувань.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
+  },
+  "101": {
+   "deal": {
+    "appid": 1145360,
+    "name": "Hades",
+    "discount": 75,
+    "review_percent": 98,
+    "reviews": 143848,
+    "old_price": "515",
+    "new_price": "128",
+    "currency_sign": "₴",
+    "description": "Defy the god of the dead as you hack and slash out of the Underworld in this rogue-like dungeon crawler from the creators of Bastion, Transistor, and Pyre.",
+    "description_lang_ok": false,
+    "developers": [
+     "Supergiant Games"
+    ],
+    "genres": [
+     "Бойовики",
+     "Інді",
+     "Рольові ігри"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/ss_c0fed447426b69981cf1721756acf75369801b31.1920x1080.jpg?t=1758127023",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/ss_8a9f0953e8a014bd3df2789c2835cb787cd3764d.1920x1080.jpg?t=1758127023",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/ss_68300459a8c3daacb2ec687adcdbf4442fcc4f47.1920x1080.jpg?t=1758127023",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/ss_bcb499a0dd001f4101823f99ec5094d2872ba6ee.1920x1080.jpg?t=1758127023",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/ss_8e07e477fa7ff2f88c8984bc89b9652a655da0e9.1920x1080.jpg?t=1758127023",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/ss_34e6660705cfe47d2b2f95189c37f7cb77f75ca6.1920x1080.jpg?t=1758127023",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/ss_217b70678a2eea71a974fba1a4cd8baa660581bb.1920x1080.jpg?t=1758127023",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/ss_5e52844b891b54608eb51a850d6b53313eeed0f7.1920x1080.jpg?t=1758127023",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/ss_abb2427810a4e91cc600f37c3630b912d4e0191b.1920x1080.jpg?t=1758127023",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/ss_2a9e3f9ad4d29d900b890d56361be5b1634225a0.1920x1080.jpg?t=1758127023",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/ss_e0622b5a57521b76182d7e7e1ae47ee440edcf90.1920x1080.jpg?t=1758127023"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/header.jpg?t=1758127023"
+    ],
+    "ends_at": 1799085600,
+    "kind": "good",
+    "coop": []
+   },
+   "description": "Це незалежна рольова гра у жанрі бойовика від студії Supergiant Games під назвою Hades, у якій належить кинути виклик богу мертвих та пробитися крізь підземне царство.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
+  },
+  "102": {
+   "deal": {
+    "appid": 240,
+    "name": "Counter-Strike: Source",
+    "discount": 80,
+    "review_percent": 96,
+    "reviews": 45609,
+    "old_price": "240",
+    "new_price": "48",
+    "currency_sign": "₴",
+    "description": "Counter-Strike: Source blends Counter-Strike's award-winning teamplay action with the advanced technology of Source™ technology.",
+    "description_lang_ok": false,
+    "developers": [
+     "Valve"
+    ],
+    "genres": [
+     "Бойовики"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/240/0000000027.1920x1080.jpg?t=1745368575",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/240/0000000028.1920x1080.jpg?t=1745368575",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/240/0000000029.1920x1080.jpg?t=1745368575",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/240/0000000030.1920x1080.jpg?t=1745368575",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/240/0000000031.1920x1080.jpg?t=1745368575"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/240/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/240/header.jpg?t=1745368575"
+    ],
+    "ends_at": 1799085600,
+    "kind": "good",
+    "coop": []
+   },
+   "description": "Це культовий командний бойовик від Valve на передовій технології Source, що пропонує класичні тактичні протистояння улюблених боївок із покращеною графікою та фізикою.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
   }
  },
  "commands_set": 2,
@@ -3327,28 +3459,6 @@
     "coop": null
    },
    "t": 1797526631
-  },
-  "240": {
-   "deal": {
-    "appid": 240,
-    "name": "Counter-Strike: Source",
-    "discount": 80,
-    "review_percent": 96,
-    "reviews": 45609,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good",
-    "coop": null
-   },
-   "t": 1797531064
   },
   "219150": {
    "deal": {
@@ -3591,28 +3701,6 @@
     "coop": null
    },
    "t": 1797531064
-  },
-  "1145360": {
-   "deal": {
-    "appid": 1145360,
-    "name": "Hades",
-    "discount": 75,
-    "review_percent": 98,
-    "reviews": 143848,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good",
-    "coop": null
-   },
-   "t": 1797531386
   },
   "504230": {
    "deal": {
@@ -3877,28 +3965,6 @@
     "coop": null
    },
    "t": 1797531386
-  },
-  "1426210": {
-   "deal": {
-    "appid": 1426210,
-    "name": "It Takes Two",
-    "discount": 80,
-    "review_percent": 95,
-    "reviews": 49085,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good",
-    "coop": null
-   },
-   "t": 1797531708
   },
   "311690": {
    "deal": {
@@ -5139,5 +5205,5 @@
    "discount": 50
   }
  },
- "last_flush": 1797585485
+ "last_flush": 1797592749
 }
