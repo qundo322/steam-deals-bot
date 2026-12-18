@@ -3434,6 +3434,163 @@
    "note": null,
    "shot_idx": 0,
    "cover_idx": 0
+  },
+  "103": {
+   "deal": {
+    "appid": 219150,
+    "name": "Hotline Miami",
+    "discount": 80,
+    "review_percent": 96,
+    "reviews": 43229,
+    "old_price": "225",
+    "new_price": "45",
+    "currency_sign": "₴",
+    "description": "Hotline Miami is a high-octane action game overflowing with raw brutality, hard-boiled gunplay and skull crushing close combat.",
+    "description_lang_ok": false,
+    "developers": [
+     "Dennaton Games"
+    ],
+    "genres": [
+     "Бойовики",
+     "Інді"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219150/ss_263387d83df0626c58a484baa8f78f9394074b76.1920x1080.jpg?t=1785434922",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219150/ss_bdf28f59652e53e725d96d94cdc8db97fc277cf2.1920x1080.jpg?t=1785434922",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219150/ss_a868b45895c06a2e45a6f6a8646c4574b0157525.1920x1080.jpg?t=1785434922",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219150/ss_a2aa276b25345368d00338cfe54ebbcfa0c60168.1920x1080.jpg?t=1785434922",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219150/ss_75386edf15a48d844dc28ffdc61eb5c458d68533.1920x1080.jpg?t=1785434922"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219150/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219150/header.jpg?t=1785434922"
+    ],
+    "ends_at": 1799085600,
+    "kind": "good",
+    "coop": []
+   },
+   "description": "Це незалежний бойовик з високим темпом від Dennaton Games під назвою Hotline Miami, що переповнений жорстокістю та стріляниною.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
+  },
+  "104": {
+   "deal": {
+    "appid": 311690,
+    "name": "Enter the Gungeon",
+    "discount": 80,
+    "review_percent": 95,
+    "reviews": 39413,
+    "old_price": "325",
+    "new_price": "65",
+    "currency_sign": "₴",
+    "description": "Enter the Gungeon це дослідження підземель під шквалом куль з бандою невдах. Вони стріляють, грабують, ухиляються чи переховуються в пошуках легендарного скарбу Кулеземелля — пістолета, що стирає минуле.",
+    "description_lang_ok": true,
+    "developers": [
+     "Dodge Roll"
+    ],
+    "genres": [
+     "Бойовики",
+     "Пригоди",
+     "Інді"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/311690/ss_bca0036bc452b872a7d9ee3de9e0c9548e8cd4f5.1920x1080.jpg?t=1779733990",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/311690/ss_9d3f304b18e8cd1cf6ac4a886bec474e0b677800.1920x1080.jpg?t=1779733990",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/311690/ss_de49a9579b13337e98719d39df0f5bc46b9fe886.1920x1080.jpg?t=1779733990",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/311690/ss_ecdf8986898c7d866d419943eb7c7cbef42754bd.1920x1080.jpg?t=1779733990",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/311690/ss_009d6fd10948fccb1cbf06ceb4d7f2035cb415a4.1920x1080.jpg?t=1779733990",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/311690/ss_9a74ab65fb19e85cac6a64b7dbe05da5411cfb7b.1920x1080.jpg?t=1779733990",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/311690/ss_0893ef2bd93d4e9e2138006424d088523a5daecd.1920x1080.jpg?t=1779733990",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/311690/ss_16e5c40621bfb6bfe2b9c010861850595e180e48.1920x1080.jpg?t=1779733990",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/311690/ss_4ffa6179076975f7a50ab72a6af52a1d817a4926.1920x1080.jpg?t=1779733990",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/311690/ss_703de0f20d4a817d3a320241f4e9ac7f7fa95bc1.1920x1080.jpg?t=1779733990",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/311690/ss_0f64f96e400162810432f83efec29ebf06412b13.1920x1080.jpg?t=1779733990",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/311690/ss_69eced883d3b97d38b6ff00fcbd34eedf759243a.1920x1080.jpg?t=1779733990",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/311690/ss_5b8e43d38dd2457d7ce71c7330e1ad473a22aecb.1920x1080.jpg?t=1779733990",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/311690/ss_c6963844653b3fb6b8512be1ce599e277ec29c88.1920x1080.jpg?t=1779733990",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/311690/ss_11212ab948cb3b173980aa6f0d08ef5ae9d48b1d.1920x1080.jpg?t=1779733990",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/311690/ss_683ffb71b508fc912e37f5c2d59ac40ca3365295.1920x1080.jpg?t=1779733990",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/311690/ss_73c0292b0da07553600b17e8cfb9a1b01b111470.1920x1080.jpg?t=1779733990",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/311690/ss_b9f9ecc6b4c934edda6c2b1433571fde076fd508.1920x1080.jpg?t=1779733990",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/311690/ss_b18da343ceebda98303cbe6d7eac381e73c40e89.1920x1080.jpg?t=1779733990",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/311690/ss_3f3f243803ded9306aadd1cd2a0b639df403ea73.1920x1080.jpg?t=1779733990",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/311690/ss_27bfe4a527f0721526c049eaf44df2329026ff75.1920x1080.jpg?t=1779733990",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/311690/ss_195e13c7196935cd5fae170a734322dbf94d4a0f.1920x1080.jpg?t=1779733990",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/311690/ss_33186be82e82ee1053b636fa4c00283947b5a868.1920x1080.jpg?t=1779733990",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/311690/ss_8884dfbb3384cda37ecfc4a25c562f07ed8e3c13.1920x1080.jpg?t=1779733990",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/311690/ss_2c661789dfa6d7e0ab1ecfe3eaa1bed8636c91bb.1920x1080.jpg?t=1779733990",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/311690/ss_e78b5bad3846b674f7daf82a66eafa24b01f73a7.1920x1080.jpg?t=1779733990",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/311690/ss_d5fa252bee40e7638d8fbe87b1d0a98cd11f1787.1920x1080.jpg?t=1779733990",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/311690/ss_38a7fa02411ae16633037c7e575562830b1c7e15.1920x1080.jpg?t=1779733990",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/311690/ss_d3c6457f52a96f56b42a8783fe2be388c63c4210.1920x1080.jpg?t=1779733990",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/311690/ss_026b931b9d562b134202877c42dd0f0866b9686e.1920x1080.jpg?t=1779733990",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/311690/ss_9f1ded93d44fbca464451a9a12f120cd13ed01e5.1920x1080.jpg?t=1779733990",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/311690/ss_68acd5ad4afcfd81a0ad9e81b855a869f53ab8f8.1920x1080.jpg?t=1779733990",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/311690/ss_769f8d377b68f7a98d35b63cb29982790c6c7050.1920x1080.jpg?t=1779733990",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/311690/ss_b8764a57f0475d4cdff364022d00626f59896c0d.1920x1080.jpg?t=1779733990"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/311690/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/311690/471d245bd8a37011c16852694342e5ad2d8a4667/header.jpg?t=1779733990"
+    ],
+    "ends_at": 1799085600,
+    "kind": "good",
+    "coop": []
+   },
+   "description": "Це незалежна пригодницька гра від Dodge Roll про відчайдушних героїв, які досліджують небезпечні підземелля та ухиляються від куль у пошуках легендарної зброї, здатної змінити минуле.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
+  },
+  "105": {
+   "deal": {
+    "appid": 10,
+    "name": "Counter-Strike",
+    "discount": 80,
+    "review_percent": 96,
+    "reviews": 35582,
+    "old_price": "240",
+    "new_price": "48",
+    "currency_sign": "₴",
+    "description": "Зіграйте у кращу в світі мережеву стрілянку. Пориньте в неймовірно реалістичні ситуації боротьби з терористами в цій шалено популярній командній грі. Об’єднуйтеся з іншими гравцями для виконання стратегічних місій. Знищуйте ворожі осередки. Рятуйте заручників. Ваша роль впливає на успіх команди. Успіх команди впливає на вашу роль.",
+    "description_lang_ok": true,
+    "developers": [
+     "Valve"
+    ],
+    "genres": [
+     "Бойовики"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/10/0000000132.1920x1080.jpg?t=1745368572",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/10/0000000133.1920x1080.jpg?t=1745368572",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/10/0000000134.1920x1080.jpg?t=1745368572",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/10/0000000135.1920x1080.jpg?t=1745368572",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/10/0000000136.1920x1080.jpg?t=1745368572",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/10/0000002540.1920x1080.jpg?t=1745368572",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/10/0000002539.1920x1080.jpg?t=1745368572",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/10/0000002538.1920x1080.jpg?t=1745368572",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/10/0000002537.1920x1080.jpg?t=1745368572",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/10/0000002536.1920x1080.jpg?t=1745368572",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/10/0000002541.1920x1080.jpg?t=1745368572",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/10/0000002542.1920x1080.jpg?t=1745368572",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/10/0000002543.1920x1080.jpg?t=1745368572"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/10/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/10/header.jpg?t=1745368572"
+    ],
+    "ends_at": 1799085600,
+    "kind": "good",
+    "coop": []
+   },
+   "description": "Це мережевий бойовик від Valve про протистояння спецпризначенців та терористів, де успіх виконання стратегічних завдань залежить від злагодженої командної гри.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
   }
  },
  "commands_set": 2,
@@ -3459,50 +3616,6 @@
     "coop": null
    },
    "t": 1797526631
-  },
-  "219150": {
-   "deal": {
-    "appid": 219150,
-    "name": "Hotline Miami",
-    "discount": 80,
-    "review_percent": 96,
-    "reviews": 43229,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good",
-    "coop": null
-   },
-   "t": 1797531064
-  },
-  "10": {
-   "deal": {
-    "appid": 10,
-    "name": "Counter-Strike",
-    "discount": 80,
-    "review_percent": 96,
-    "reviews": 35582,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good",
-    "coop": null
-   },
-   "t": 1797531064
   },
   "270880": {
    "deal": {
@@ -3965,28 +4078,6 @@
     "coop": null
    },
    "t": 1797531386
-  },
-  "311690": {
-   "deal": {
-    "appid": 311690,
-    "name": "Enter the Gungeon",
-    "discount": 80,
-    "review_percent": 95,
-    "reviews": 39413,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good",
-    "coop": null
-   },
-   "t": 1797531708
   },
   "220200": {
    "deal": {
@@ -5205,5 +5296,5 @@
    "discount": 50
   }
  },
- "last_flush": 1797592749
+ "last_flush": 1797600041
 }
