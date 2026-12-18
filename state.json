@@ -2851,6 +2851,143 @@
    "note": null,
    "shot_idx": 0,
    "cover_idx": 0
+  },
+  "91": {
+   "deal": {
+    "appid": 1449690,
+    "name": "The Walking Dead: The Telltale Definitive Series",
+    "discount": 90,
+    "review_percent": 97,
+    "reviews": 14742,
+    "old_price": "925",
+    "new_price": "92",
+    "currency_sign": "₴",
+    "description": "The Walking Dead: The Telltale Definitive Series contains all 4 Seasons, 400 Days, and The Walking Dead: Michonne, which includes over 50 hours of gameplay across 23 unique episodes.",
+    "description_lang_ok": false,
+    "developers": [
+     "Skybound Games"
+    ],
+    "genres": [
+     "Пригоди"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449690/ss_235eb54ee3c3fa2075e7d1424547e780cf59d48f.1920x1080.jpg?t=1760651835",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449690/ss_eede7e5373bc1bce57cc0c4f7cfeaca3d7fb234f.1920x1080.jpg?t=1760651835",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449690/ss_cb65600711e471b56af95f11e0f771d512765239.1920x1080.jpg?t=1760651835",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449690/ss_6516a5046534828009a9a37b21fe4fc6913b1c9f.1920x1080.jpg?t=1760651835",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449690/ss_d2212f80e78b6d7af99bc17802a8e76dc575cbf3.1920x1080.jpg?t=1760651835",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449690/ss_4c9727d44c50dd749d3f72567ea3cb30e879ce2a.1920x1080.jpg?t=1760651835"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449690/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449690/header.jpg?t=1760651835"
+    ],
+    "ends_at": 1799085600,
+    "kind": "good",
+    "coop": []
+   },
+   "description": "Це пригодницька гра від Skybound Games про боротьбу за виживання у світі зомбі-апокалипсису, що містить усі чотири сезони та понад п'ятдесят годин захопливого сюжету.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
+  },
+  "92": {
+   "deal": {
+    "appid": 35140,
+    "name": "Batman: Arkham Asylum Game of the Year Edition",
+    "discount": 85,
+    "review_percent": 96,
+    "reviews": 32011,
+    "old_price": "279",
+    "new_price": "41",
+    "currency_sign": "₴",
+    "description": "Відчуйте себе Бетменом і киньте виклик найбільшим лиходіям Ґотема. Обшукайте кожен закуток Аркгемської лікарні й вільно пересувайтеся сумнозвісним островом.",
+    "description_lang_ok": true,
+    "developers": [
+     "Rocksteady Studios"
+    ],
+    "genres": [
+     "Бойовики",
+     "Пригоди"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/35140/ss_7c61451755b28ffd5254a22aa9a43003d9896b89.1920x1080.jpg?t=1794604349",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/35140/ss_312e1fccf930e7aad2a531727c4280f05a22c73c.1920x1080.jpg?t=1794604349",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/35140/ss_ff136f39374639b8e407724be1566fbfb9506113.1920x1080.jpg?t=1794604349",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/35140/ss_5e7c44cb994f2de4acdddd558441b172188d6034.1920x1080.jpg?t=1794604349",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/35140/ss_b6517e8c29c03a8348fe9eccc63e039e0478cd02.1920x1080.jpg?t=1794604349",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/35140/ss_3c960e9830529fef675bd1c6811ca0a9cd26d012.1920x1080.jpg?t=1794604349",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/35140/ss_ca43cbad807cd195866db2790a00555a9102fc60.1920x1080.jpg?t=1794604349",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/35140/ss_c3242ba730bfced2414a90bc694de3d22d7e5716.1920x1080.jpg?t=1794604349"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/35140/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/35140/header.jpg?t=1794604349"
+    ],
+    "ends_at": 1799085600,
+    "kind": "good",
+    "coop": []
+   },
+   "description": "Це пригодницький бойовик від Rocksteady Studios про Бетмена, де належить кинути виклик найвідомішим лиходіям Ґотема, дослідити кожен закуток Аркгемської лікарні та вільно пересуватися сумнозвісним островом.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
+  },
+  "93": {
+   "deal": {
+    "appid": 220,
+    "name": "Half-Life 2",
+    "discount": 80,
+    "review_percent": 97,
+    "reviews": 92683,
+    "old_price": "240",
+    "new_price": "48",
+    "currency_sign": "₴",
+    "description": "Ґордон Фрімен пробуджується зі стазису в окупованому місті Сіті-17. Там до нього приєднується Алікс Венс, і він очолює відчайдушний рух спротиву людей. Спробуйте цю визначальну стрілянку від першої особи з безпрецендентним рівнем занурення у створений світ, досі небаченою фізикою та запаморочливими боями.",
+    "description_lang_ok": true,
+    "developers": [
+     "Valve"
+    ],
+    "genres": [
+     "Бойовики"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220/ss_47b4105b396de408cb8b6b4f358c69e5e2a62dae.1920x1080.jpg?t=1745368545",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220/ss_0e499071a60a20b24149ad65a8edb769250f2921.1920x1080.jpg?t=1745368545",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220/ss_ffb00abd45012680e4f209355ec81f961b6dd1fb.1920x1080.jpg?t=1745368545",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220/ss_b822a29b3804e05ab9517cac99a5d978d109a32b.1920x1080.jpg?t=1745368545",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220/ss_c400361f185800786ea984e795f2a0dd4afee990.1920x1080.jpg?t=1745368545",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220/ss_a2aeefb3ad34c46af5c381ff03ac0973892f5530.1920x1080.jpg?t=1745368545",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220/ss_394f4ad714937db2cc90545972b318ddb6db7231.1920x1080.jpg?t=1745368545",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220/ss_412b0e9f8285d3695d0b39840da41c184dff591a.1920x1080.jpg?t=1745368545",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220/ss_93d1112a93572b2826a02456db4195c07bd2221a.1920x1080.jpg?t=1745368545",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220/ss_ed5532325f508728f8481f0109d662352a519e0a.1920x1080.jpg?t=1745368545",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220/ss_4e76506add2af0c438d3c4bc810ccb823353fd13.1920x1080.jpg?t=1745368545",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220/ss_8d6f9f74b33e2b0b296c6bff9836085e063b2d2f.1920x1080.jpg?t=1745368545",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220/ss_1ee62eeed05669128167c2f28c5ece55aa683191.1920x1080.jpg?t=1745368545",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220/ss_1a36c58cd035de49493962da7bb929501a4b3bcc.1920x1080.jpg?t=1745368545",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220/ss_06d5f06190db60187bb7128ae44902d676efef10.1920x1080.jpg?t=1745368545",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220/ss_b3de6987b384b2db61b5dcad2dd6460fd2969612.1920x1080.jpg?t=1745368545",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220/ss_4b9943f1961a35f0cdbeceed2f48c70cb05d791a.1920x1080.jpg?t=1745368545",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220/ss_18841cb9a8fc2cf67039317b601d10c4059b6fa8.1920x1080.jpg?t=1745368545",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220/ss_fe894d70bdfa75236a4b451efbeea7d4ce3e0174.1920x1080.jpg?t=1745368545",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220/ss_70af5835953e5367fe536d90a8ddf2a26c2668dc.1920x1080.jpg?t=1745368545"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220/header.jpg?t=1745368545"
+    ],
+    "ends_at": 1799085600,
+    "kind": "good",
+    "coop": []
+   },
+   "description": "Це культова стрілянка від першої особи Half-Life 2 від студії Valve, у якій Ґордон Фрімен очолює рух спротиву проти окупантів у місті Сіті-17.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
   }
  },
  "commands_set": 2,
@@ -2876,50 +3013,6 @@
     "coop": null
    },
    "t": 1797526631
-  },
-  "1449690": {
-   "deal": {
-    "appid": 1449690,
-    "name": "The Walking Dead: The Telltale Definitive Series",
-    "discount": 90,
-    "review_percent": 97,
-    "reviews": 14742,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good",
-    "coop": null
-   },
-   "t": 1797531064
-  },
-  "35140": {
-   "deal": {
-    "appid": 35140,
-    "name": "Batman: Arkham Asylum Game of the Year Edition",
-    "discount": 85,
-    "review_percent": 96,
-    "reviews": 32011,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good",
-    "coop": null
-   },
-   "t": 1797531064
   },
   "400": {
    "deal": {
@@ -3250,28 +3343,6 @@
     "coop": null
    },
    "t": 1797531064
-  },
-  "220": {
-   "deal": {
-    "appid": 220,
-    "name": "Half-Life 2",
-    "discount": 80,
-    "review_percent": 97,
-    "reviews": 92683,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good",
-    "coop": null
-   },
-   "t": 1797531386
   },
   "264710": {
    "deal": {
@@ -4886,5 +4957,5 @@
    "discount": 50
   }
  },
- "last_flush": 1797563316
+ "last_flush": 1797570683
 }
