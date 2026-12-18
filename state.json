@@ -4169,54 +4169,144 @@
    "note": null,
    "shot_idx": 0,
    "cover_idx": 0
-  }
- },
- "commands_set": 2,
- "queue": {
-  "337340": {
+  },
+  "118": {
    "deal": {
     "appid": 337340,
     "name": "Finding Paradise",
     "discount": 80,
     "review_percent": 98,
     "reviews": 5100,
-    "old_price": "",
-    "new_price": "",
+    "old_price": "225",
+    "new_price": "45",
     "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
+    "description": "Неймовірна історія двох лікарів, які мандрують спогадами людей, що знаходяться при смерті, для виконання їхніх передсмертних бажань.",
+    "description_lang_ok": true,
+    "developers": [
+     "Freebird Games"
+    ],
+    "genres": [
+     "Пригоди",
+     "Інді",
+     "Рольові ігри"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/337340/ss_406ed0b3a84e31eeaec3cb8836dbd716ef861050.1920x1080.jpg?t=1780927618",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/337340/ss_c71237772c1ae94d04b584c2658f447bb590b85a.1920x1080.jpg?t=1780927618",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/337340/e9a11cd6e351bfcb9c3426b8f1dbf42cb522aad7/ss_e9a11cd6e351bfcb9c3426b8f1dbf42cb522aad7.1920x1080.jpg?t=1780927618",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/337340/9c6a380073522899277060018cd63c00c888ae0f/ss_9c6a380073522899277060018cd63c00c888ae0f.1920x1080.jpg?t=1780927618",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/337340/ss_df031532ba5340ae0158d90fd6f5c08bfdd762ee.1920x1080.jpg?t=1780927618",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/337340/ss_fe332c0f78889e8539fce6b247cf533d9b8e4dcb.1920x1080.jpg?t=1780927618",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/337340/ss_fb743c8df5feb6020915ce185fb6f53925f2d428.1920x1080.jpg?t=1780927618",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/337340/ss_1a5819765c30c3bfcc9d08b2e90f545964efe515.1920x1080.jpg?t=1780927618",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/337340/ss_19006f8c52835dc1e0a9f4985c976874a3692142.1920x1080.jpg?t=1780927618"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/337340/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/337340/9ccd2472b64493cce208bb178d8c0705e849465a/header.jpg?t=1780927618"
+    ],
+    "ends_at": 1799085600,
     "kind": "good",
-    "coop": null
+    "coop": []
    },
-   "t": 1797618243
+   "description": "Це зворушлива незалежна пригодницька рольова гра Finding Paradise від студії Freebird Games про неймовірну подорож лікарів спогадами вмираючих людей заради виконання їхніх передсмертних бажань.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
   },
-  "221640": {
+  "119": {
    "deal": {
     "appid": 221640,
     "name": "Super Hexagon",
     "discount": 76,
     "review_percent": 97,
     "reviews": 12223,
-    "old_price": "",
-    "new_price": "",
+    "old_price": "74",
+    "new_price": "18",
     "currency_sign": "₴",
-    "description": "",
+    "description": "Super Hexagon is a minimal action game by Terry Cavanagh, with music by Chipzel.",
     "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
+    "developers": [
+     "Terry Cavanagh"
+    ],
+    "genres": [
+     "Бойовики",
+     "Інді"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221640/ss_534dfe48501ce998f65340db88698fca6aef82c1.1920x1080.jpg?t=1653925774",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221640/ss_43318bdded67af4734c2ecd2c03a47a6927db0eb.1920x1080.jpg?t=1653925774",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221640/ss_2dc106733cc5a529021d7f186eabd54f3a40665c.1920x1080.jpg?t=1653925774",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221640/ss_6752535a43fb9633cebebf1dbf837b428931d30b.1920x1080.jpg?t=1653925774",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221640/ss_b378a6617a78bad95a7be7277dd97c00347f8ed0.1920x1080.jpg?t=1653925774",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221640/ss_e11b90627d70d0b02ae7b9a67bcd8e2ba96ba69a.1920x1080.jpg?t=1653925774"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221640/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221640/header.jpg?t=1653925774"
+    ],
+    "ends_at": 1799085600,
     "kind": "good",
-    "coop": null
+    "coop": []
    },
-   "t": 1797618243
+   "description": "",
+   "note": "Немає українського опису в Steam. Відповідай на це превʼю текстом — і я вставлю його як опис.",
+   "shot_idx": 0,
+   "cover_idx": 0
   },
+  "120": {
+   "deal": {
+    "appid": 264200,
+    "name": "One Finger Death Punch",
+    "discount": 76,
+    "review_percent": 98,
+    "reviews": 9126,
+    "old_price": "99",
+    "new_price": "24",
+    "currency_sign": "₴",
+    "description": "Experience cinematic kung-fu battles in the fastest, most intense brawler the indie world has ever seen! With the unique 1:1 response system of One Finger Death Punch, players will feel the immediate feedback of every bone-crunching hit. Pay tribute to the masters using five classic kung-fu styles mixed with additional weapons.",
+    "description_lang_ok": false,
+    "developers": [
+     "Silver Dollar Games"
+    ],
+    "genres": [
+     "Бойовики",
+     "Казуальні ігри",
+     "Інді"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/264200/ss_b38be9a64491eead8ea82f052800e066a1df1eff.1920x1080.jpg?t=1669226772",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/264200/ss_a1abdbece885d15fdad61fbf7b938e3e7d36afff.1920x1080.jpg?t=1669226772",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/264200/ss_f50b93cf0907cdd2cbe0e7b7d7863e6059b38b49.1920x1080.jpg?t=1669226772",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/264200/ss_a321d8d392ec6697e222ff0dfc1230e2850b34d1.1920x1080.jpg?t=1669226772",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/264200/ss_8f234db77cd3c014d8a6be503988c4178bf76ddd.1920x1080.jpg?t=1669226772",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/264200/ss_bb260004d18fe9e4e1baf491cb02ef0ae07898d6.1920x1080.jpg?t=1669226772",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/264200/ss_3e4e9e7aa5e0d1ca3f10d557aedd1a6955762814.1920x1080.jpg?t=1669226772",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/264200/ss_9db81f49c39dd609ba613f825a33d13e7774fd4e.1920x1080.jpg?t=1669226772",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/264200/ss_fa814fa5dd40abd44795e6f20a19c17e492383a7.1920x1080.jpg?t=1669226772",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/264200/ss_b501912d2ae0448954469eedb983895cd4242a4e.1920x1080.jpg?t=1669226772",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/264200/ss_3a16929f9e6300a26b8477c6e0a7508efab968ae.1920x1080.jpg?t=1669226772",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/264200/ss_c7d7c6fa42c1fc5e51f583732233b76325ef8b97.1920x1080.jpg?t=1669226772"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/264200/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/264200/header.jpg?t=1669226772"
+    ],
+    "ends_at": 1799085600,
+    "kind": "good",
+    "coop": []
+   },
+   "description": "Це динамічний бойовик від Silver Dollar Games про кінематографічні бої східних єдиноборств з унікальною системою керування.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
+  }
+ },
+ "commands_set": 2,
+ "queue": {
   "238460": {
    "deal": {
     "appid": 238460,
@@ -4282,28 +4372,6 @@
     "coop": null
    },
    "t": 1797618243
-  },
-  "264200": {
-   "deal": {
-    "appid": 264200,
-    "name": "One Finger Death Punch",
-    "discount": 76,
-    "review_percent": 98,
-    "reviews": 9126,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good",
-    "coop": null
-   },
-   "t": 1797618558
   },
   "362680": {
    "deal": {
@@ -5243,5 +5311,5 @@
    "discount": 40
   }
  },
- "last_flush": 1797629532
+ "last_flush": 1797637042
 }
