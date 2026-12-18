@@ -2988,6 +2988,143 @@
    "note": null,
    "shot_idx": 0,
    "cover_idx": 0
+  },
+  "94": {
+   "deal": {
+    "appid": 400,
+    "name": "Portal",
+    "discount": 80,
+    "review_percent": 98,
+    "reviews": 85623,
+    "old_price": "240",
+    "new_price": "48",
+    "currency_sign": "₴",
+    "description": "Portal™ — нова гра від Valve для одного гравця. Portal, дії якого відбуваються в загадкових лабораторіях компанії Aperture, був названий однією з найбільш новаторських ігор сучасності і пропонує увазі гравця безліч годин несхожого ні на що ігроладу.",
+    "description_lang_ok": true,
+    "developers": [
+     "Valve"
+    ],
+    "genres": [
+     "Бойовики"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400/0000002582.1920x1080.jpg?t=1745368554",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400/0000002583.1920x1080.jpg?t=1745368554",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400/0000002584.1920x1080.jpg?t=1745368554",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400/0000002585.1920x1080.jpg?t=1745368554",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400/0000002586.1920x1080.jpg?t=1745368554",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400/0000002587.1920x1080.jpg?t=1745368554",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400/0000002588.1920x1080.jpg?t=1745368554",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400/ss_25aa95176ac6319fad955b31554451f3ea61f1e8.1920x1080.jpg?t=1745368554",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400/ss_15c08be59046abbd785ab8e7e8857ba8633f292b.1920x1080.jpg?t=1745368554",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400/ss_5d9a2b799aaaa6f8992128c126e68b7e8d718715.1920x1080.jpg?t=1745368554",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400/ss_3164c436ce7708dcf0f46bb4569e7f7b83ccb01e.1920x1080.jpg?t=1745368554"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400/header.jpg?t=1745368554"
+    ],
+    "ends_at": 1799085600,
+    "kind": "good",
+    "coop": []
+   },
+   "description": "Portal™ — нова гра від Valve для одного гравця.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
+  },
+  "95": {
+   "deal": {
+    "appid": 418240,
+    "name": "Shadow Tactics: Blades of the Shogun",
+    "discount": 90,
+    "review_percent": 94,
+    "reviews": 9130,
+    "old_price": "599",
+    "new_price": "59",
+    "currency_sign": "₴",
+    "description": "Shadow Tactics is a hardcore tactical stealth game set in Japan around the Edo period. A new Shogun seizes power over Japan and enforces nationwide peace. In his battle against conspiracy and rebellion, he recruits five specialists with extraordinary skills for assassination, sabotage and espionage.",
+    "description_lang_ok": false,
+    "developers": [
+     "Mimimi Games"
+    ],
+    "genres": [
+     "Інді",
+     "Стратегії"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418240/ss_410b4a15c97f1d27ab2e2e86bc7a1ffa1d175f3f.1920x1080.jpg?t=1789475696",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418240/ss_2ba39b8a5b0337e9436e393d0b166865b275fd31.1920x1080.jpg?t=1789475696",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418240/ss_c53823af83828a28f3798cdd831c40df1c1a2524.1920x1080.jpg?t=1789475696",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418240/ss_e81ca5a0bf80bf851b48747c23ddf01add0ba202.1920x1080.jpg?t=1789475696",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418240/ss_44f896f63746d9743a6e8f6cb44fbe499e0cbd81.1920x1080.jpg?t=1789475696",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418240/ss_613e55b14d286aa7b57ccb99a879a10c6d03a47d.1920x1080.jpg?t=1789475696",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418240/ss_db0236864cc6fda15f0047309d34e605c9e10e49.1920x1080.jpg?t=1789475696",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418240/ss_9e758d48998aaca550fbbf486aef1142cec5e344.1920x1080.jpg?t=1789475696",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418240/ss_dcd2e1cce3f7b5d60bec20e8eeddd445072c947e.1920x1080.jpg?t=1789475696",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418240/ss_20cfb05c204a45fea2178c46c00d69b80cab2323.1920x1080.jpg?t=1789475696"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418240/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418240/header.jpg?t=1789475696"
+    ],
+    "ends_at": 1799085600,
+    "kind": "good",
+    "coop": []
+   },
+   "description": "Це хардкорна тактична стелс-стратегія та незалежна гра від Mimimi Games про п’ятьох фахівців, яких новий сьогун наймає для боротьби з змовою та повстанням у Японії доби Едо.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
+  },
+  "96": {
+   "deal": {
+    "appid": 379720,
+    "name": "DOOM",
+    "discount": 80,
+    "review_percent": 95,
+    "reviews": 85691,
+    "old_price": "621",
+    "new_price": "124",
+    "currency_sign": "₴",
+    "description": "Now includes all three premium DLC packs (Unto the Evil, Hell Followed, and Bloodfall), maps, modes, and weapons, as well as all feature updates including Arcade Mode, Photo Mode, and the latest Update 6.66, which brings further multiplayer improvements as well as revamps multiplayer progression.",
+    "description_lang_ok": false,
+    "developers": [
+     "id Software"
+    ],
+    "genres": [
+     "Бойовики"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/379720/ss_f989e793786bf1d6459da1139a484203efef1447.1920x1080.jpg?t=1750784856",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/379720/ss_ac05e086b8f0580bc95970fbb6f18a7e4fe65404.1920x1080.jpg?t=1750784856",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/379720/ss_d7ee83faf64036494e4a817b8be55b044fbe7c6c.1920x1080.jpg?t=1750784856",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/379720/ss_4c0b80e027b1095db40cd49bf889c39ca03ec02f.1920x1080.jpg?t=1750784856",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/379720/ss_e1b5acc7a55d96190fcd3b0ae04dfe2254e7dc6d.1920x1080.jpg?t=1750784856",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/379720/ss_2053c7628ba42fecb8e472f74565f880f93a0b30.1920x1080.jpg?t=1750784856",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/379720/ss_b128c3d62bbee81bc28801019a506235a75a27b3.1920x1080.jpg?t=1750784856",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/379720/ss_f07aca2fbb96e104cc79709c2a512ffba8a5d2c9.1920x1080.jpg?t=1750784856",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/379720/ss_28e126c5530b5f81726501ec73e51c66fd325bc2.1920x1080.jpg?t=1750784856",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/379720/ss_edf8aef8c8648582ff89fab9a456e1b59f6c0621.1920x1080.jpg?t=1750784856",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/379720/ss_7f6e761fbc85bddf6a1155da703dbf546096dbd4.1920x1080.jpg?t=1750784856"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/379720/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/379720/header.jpg?t=1750784856"
+    ],
+    "ends_at": 1799085600,
+    "kind": "good",
+    "coop": [
+     "є"
+    ]
+   },
+   "description": "Це динамічний бойовик від id Software про криваві битви з демонами на Марсі з усіма доповненнями та оновленнями.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
   }
  },
  "commands_set": 2,
@@ -3013,50 +3150,6 @@
     "coop": null
    },
    "t": 1797526631
-  },
-  "400": {
-   "deal": {
-    "appid": 400,
-    "name": "Portal",
-    "discount": 80,
-    "review_percent": 98,
-    "reviews": 85623,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good",
-    "coop": null
-   },
-   "t": 1797531064
-  },
-  "418240": {
-   "deal": {
-    "appid": 418240,
-    "name": "Shadow Tactics: Blades of the Shogun",
-    "discount": 90,
-    "review_percent": 94,
-    "reviews": 9130,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good",
-    "coop": null
-   },
-   "t": 1797531064
   },
   "70": {
    "deal": {
@@ -3673,28 +3766,6 @@
     "coop": null
    },
    "t": 1797531386
-  },
-  "379720": {
-   "deal": {
-    "appid": 379720,
-    "name": "DOOM",
-    "discount": 80,
-    "review_percent": 95,
-    "reviews": 85691,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good",
-    "coop": null
-   },
-   "t": 1797531708
   },
   "1426210": {
    "deal": {
@@ -4957,5 +5028,5 @@
    "discount": 50
   }
  },
- "last_flush": 1797570683
+ "last_flush": 1797577977
 }
