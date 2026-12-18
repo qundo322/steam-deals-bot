@@ -2541,6 +2541,177 @@
    "note": null,
    "shot_idx": 0,
    "cover_idx": 0
+  },
+  "85": {
+   "deal": {
+    "appid": 550,
+    "name": "Left 4 Dead 2",
+    "discount": 80,
+    "review_percent": 97,
+    "reviews": 236025,
+    "old_price": "240",
+    "new_price": "48",
+    "currency_sign": "₴",
+    "description": "Set in the zombie apocalypse, Left 4 Dead 2 is a co-operative action horror FPS takes you and your friends through the cities, swamps and cemeteries of the Deep South, from Savannah to New Orleans across five expansive campaigns.",
+    "description_lang_ok": false,
+    "developers": [
+     "Valve"
+    ],
+    "genres": [
+     "Бойовики"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/550/ss_2eae29fbdfe8e5e8999b96d8bb28c5db70507968.1920x1080.jpg?t=1772742214",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/550/ss_29b3b4f2a3994c889f6fc12e0781d9d4726ef33f.1920x1080.jpg?t=1772742214",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/550/ss_9488e329bb42d792a059fb44cb7135d25b6262f5.1920x1080.jpg?t=1772742214",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/550/ss_6ec4ee04d4924b099e25ce79f3d6571c3b623b3b.1920x1080.jpg?t=1772742214",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/550/ss_73ad69168a263ce585e4823d9607d901719ca3c5.1920x1080.jpg?t=1772742214",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/550/ss_a9c1227ffe8a1968e234b3ebda08e773fc619e37.1920x1080.jpg?t=1772742214",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/550/ss_ba2ea2eda245f89626277457ae2ab76ba997f46a.1920x1080.jpg?t=1772742214",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/550/ss_7098be159cfe3cc524fb68b2585f643324cc1078.1920x1080.jpg?t=1772742214",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/550/ss_67275710127ce20b62015718dbf84147fde7fc17.1920x1080.jpg?t=1772742214",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/550/ss_d97ee8bd9a512f350bd9433730db26da76ff7a29.1920x1080.jpg?t=1772742214",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/550/ss_6d2a44e590caa0cc2946d8397d4dd160cbd3f6ed.1920x1080.jpg?t=1772742214",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/550/ss_b7e72ed4d0af894a61d8c6bb5def3d169f56c702.1920x1080.jpg?t=1772742214",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/550/ss_b8bcf2ebdb67a32b4a1e7273a4e9eae92243ed64.1920x1080.jpg?t=1772742214",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/550/ss_40c3f02a01ce435ea776b07fde7710c66532e6b6.1920x1080.jpg?t=1772742214",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/550/ss_13912b20f591bfde622fc87174b3265a579bd9c9.1920x1080.jpg?t=1772742214",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/550/ss_2b06e1786598ab033411c27600de1868f023c663.1920x1080.jpg?t=1772742214",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/550/ss_1d9d6e638c8ad4b04fac0f49ca32947b31396f24.1920x1080.jpg?t=1772742214"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/550/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/550/header.jpg?t=1772742214"
+    ],
+    "ends_at": 1799085600,
+    "kind": "good",
+    "coop": [
+     "онлайн"
+    ]
+   },
+   "description": "Це кооперативний бойовик від Valve про виживання друзів серед натовпу зомбі під час моторошної подорожі містами та болотами Півдня США.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
+  },
+  "86": {
+   "deal": {
+    "appid": 242760,
+    "name": "The Forest",
+    "discount": 81,
+    "review_percent": 95,
+    "reviews": 178806,
+    "old_price": "279",
+    "new_price": "53",
+    "currency_sign": "₴",
+    "description": "As the lone survivor of a passenger jet crash, you find yourself in a mysterious forest battling to stay alive against a society of cannibalistic mutants. Build, explore, survive in this terrifying first person survival horror simulator.",
+    "description_lang_ok": false,
+    "developers": [
+     "Endnight Games Ltd"
+    ],
+    "genres": [
+     "Бойовики",
+     "Пригоди",
+     "Інді",
+     "Симулятори"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242760/ss_8ccb821c4df3fafdf4161d77f38635441a8157f2.1920x1080.jpg?t=1699381053",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242760/ss_53c615d49c4777144ed7359e4bf7c9eb6838cc8e.1920x1080.jpg?t=1699381053",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242760/ss_772eebf0ce7bdb51546055a36185e8ee46e8acac.1920x1080.jpg?t=1699381053",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242760/ss_d03a261fecab226a0ecac5746225c2a50d65c670.1920x1080.jpg?t=1699381053",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242760/ss_d77d402c78451a04b5c370e81ff7767c4008343c.1920x1080.jpg?t=1699381053",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242760/ss_a37e6873baf869be91010b20c30a7e61e4b82cc1.1920x1080.jpg?t=1699381053",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242760/ss_7598551a5bfbf69ae1161c8ebee8e000868add24.1920x1080.jpg?t=1699381053",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242760/ss_7a8d95143af9f801a7b5ba9a6cb23f2e5998344c.1920x1080.jpg?t=1699381053",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242760/ss_471c40435f1811182e47c11486cf9c042dbf7401.1920x1080.jpg?t=1699381053",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242760/ss_a1a871918b4fa3dcc71f19f3aa4ea1fff3ab649b.1920x1080.jpg?t=1699381053",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242760/ss_e50b7c8bc2f4720859ba13aa32703661192f4d62.1920x1080.jpg?t=1699381053",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242760/ss_792069bbfdd795f3e0b139c5b4e5140f2e9ea70c.1920x1080.jpg?t=1699381053",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242760/ss_8b6ee5b52fa2b058c20447b57317f6d50ddb313c.1920x1080.jpg?t=1699381053",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242760/ss_22bcb45aed3cd05332393884af2cc10063fa6b95.1920x1080.jpg?t=1699381053",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242760/ss_233e1d0c71f1bc2d5cdeb96fa3f8974f0ab5e95d.1920x1080.jpg?t=1699381053",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242760/ss_659db358ad023f42d17707d2b4586e4c2f920919.1920x1080.jpg?t=1699381053"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242760/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242760/header.jpg?t=1699381053"
+    ],
+    "ends_at": 1799085600,
+    "kind": "good",
+    "coop": [
+     "онлайн",
+     "по локальній мережі"
+    ]
+   },
+   "description": "Це жахливий симулятор виживання від першої особи з відкритим світом та елементами пригод від Endnight Games Ltd під назвою The Forest, де єдиний уцілілий після авіакатастрофи пасажир намагається вижити в загадковому лісі серед суспільства мутантів-канібалів.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
+  },
+  "87": {
+   "deal": {
+    "appid": 1388770,
+    "name": "Cruelty Squad",
+    "discount": 90,
+    "review_percent": 96,
+    "reviews": 20466,
+    "old_price": "279",
+    "new_price": "27",
+    "currency_sign": "₴",
+    "description": "An immersive power fantasy simulator with tactical stealth elements set in a sewage infused garbage world",
+    "description_lang_ok": false,
+    "developers": [
+     "Consumer Softproducts"
+    ],
+    "genres": [
+     "Бойовики",
+     "Інді",
+     "Симулятори"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1388770/ss_dddae3edc786197aeb01c6db8c0cdf4bce9a8bb9.1920x1080.jpg?t=1740330233",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1388770/ss_5234b051b742a8cf758fc35895ca563880de1001.1920x1080.jpg?t=1740330233",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1388770/ss_19f4f196d243e3c9220c437588ae5d5172b49907.1920x1080.jpg?t=1740330233",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1388770/ss_55bf3180737daae8cde8e9f734dae8aabdd673cb.1920x1080.jpg?t=1740330233",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1388770/ss_043664c908bea3bacf62ff347867f4b7d1a6a0ad.1920x1080.jpg?t=1740330233",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1388770/ss_4ef57729fdabf83a4a76995d0d7b65bba564dc12.1920x1080.jpg?t=1740330233",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1388770/ss_daf6d80f6d5d017e4643eab9618879cd2307b021.1920x1080.jpg?t=1740330233",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1388770/ss_51159c82bf99b6ee60adcf59554991aee62ca130.1920x1080.jpg?t=1740330233",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1388770/ss_66f6009464f9e39d628ce7136dcdeb045fc39dc2.1920x1080.jpg?t=1740330233",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1388770/ss_b962fb2048e7a218f267ae4bdb8da76084cf977e.1920x1080.jpg?t=1740330233",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1388770/ss_a69c6dea1c4411c0155200c09fa7e36d0c738d55.1920x1080.jpg?t=1740330233",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1388770/ss_4103a6d4fc6356b0dbe2c5cf1d6c5743e41bd9d2.1920x1080.jpg?t=1740330233",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1388770/ss_0cf723d7e863d6eb28ad47dfcbf63457f9aa380a.1920x1080.jpg?t=1740330233",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1388770/ss_b405e6dffaaafee19a8e8979139ef2b0a4fc8997.1920x1080.jpg?t=1740330233",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1388770/ss_036113a3d20095effa5b2d6892f2b1ea314a5cdc.1920x1080.jpg?t=1740330233",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1388770/ss_84813ebff43b4ac6664f979a46dc250bec7ec600.1920x1080.jpg?t=1740330233",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1388770/ss_6f5b751f8abcbf5f1c366f37876c972e1a4b63be.1920x1080.jpg?t=1740330233",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1388770/ss_89a6dea4d6c464598a5b5e0aaaed342945669f95.1920x1080.jpg?t=1740330233",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1388770/ss_aec690a2ac46f81dfb2f3d86843fed3c33b68a44.1920x1080.jpg?t=1740330233",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1388770/ss_2e0b34cbe84afbb54d67765ccf91a2088752880a.1920x1080.jpg?t=1740330233",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1388770/ss_3dbe50c7a84e7aee0f094644eba34820e0af12b3.1920x1080.jpg?t=1740330233",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1388770/ss_c0de13e738755033e9e3cab3bdcfd892f7c07c69.1920x1080.jpg?t=1740330233",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1388770/ss_3378a2ab1767fc1b3999439496b6cf0955b6f2e2.1920x1080.jpg?t=1740330233",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1388770/ss_6bd2cc6b7ccb38e8923df55fd5408910969fca99.1920x1080.jpg?t=1740330233",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1388770/ss_0a5702b469bf19c9ae59238fb1c42aeaa9b15220.1920x1080.jpg?t=1740330233",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1388770/ss_7c0cf38c8d2b3244f143ff53c30a4823a481552b.1920x1080.jpg?t=1740330233"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1388770/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1388770/header.jpg?t=1740330233"
+    ],
+    "ends_at": 1799085600,
+    "kind": "good",
+    "coop": []
+   },
+   "description": "Це незалежний симулятор бойовика від Consumer Softproducts, де ви виконуєте тактичні завдання у похмурому світі майбутнього, що наповнений відходами та безвихіддю.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
   }
  },
  "commands_set": 2,
@@ -2566,28 +2737,6 @@
     "coop": null
    },
    "t": 1797526631
-  },
-  "1388770": {
-   "deal": {
-    "appid": 1388770,
-    "name": "Cruelty Squad",
-    "discount": 90,
-    "review_percent": 96,
-    "reviews": 20466,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good",
-    "coop": null
-   },
-   "t": 1797531064
   },
   "620": {
    "deal": {
@@ -3007,28 +3156,6 @@
    },
    "t": 1797531064
   },
-  "550": {
-   "deal": {
-    "appid": 550,
-    "name": "Left 4 Dead 2",
-    "discount": 80,
-    "review_percent": 97,
-    "reviews": 236025,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good",
-    "coop": null
-   },
-   "t": 1797531386
-  },
   "1082430": {
    "deal": {
     "appid": 1082430,
@@ -3402,28 +3529,6 @@
     "coop": null
    },
    "t": 1797531386
-  },
-  "242760": {
-   "deal": {
-    "appid": 242760,
-    "name": "The Forest",
-    "discount": 81,
-    "review_percent": 95,
-    "reviews": 178806,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good",
-    "coop": null
-   },
-   "t": 1797531708
   },
   "379720": {
    "deal": {
@@ -4708,5 +4813,5 @@
    "discount": 50
   }
  },
- "last_flush": 1797548319
+ "last_flush": 1797555806
 }
