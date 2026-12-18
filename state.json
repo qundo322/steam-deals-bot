@@ -4038,76 +4038,141 @@
    "note": null,
    "shot_idx": 0,
    "cover_idx": 0
-  }
- },
- "commands_set": 2,
- "queue": {
-  "213670": {
+  },
+  "115": {
    "deal": {
     "appid": 213670,
     "name": "South Park™: The Stick of Truth™",
     "discount": 75,
     "review_percent": 97,
     "reviews": 31400,
-    "old_price": "",
-    "new_price": "",
+    "old_price": "459",
+    "new_price": "114",
     "currency_sign": "₴",
-    "description": "",
+    "description": "From the perilous battlefields of the fourth-grade playground, a young hero will rise, destined to be South Park’s savior. From the creators of South Park, Trey Parker and Matt Stone, comes an epic quest to become… cool. Introducing South Park™: The Stick of Truth™.For a thousand years, the battle has been waged.",
     "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
+    "developers": [
+     "Obsidian Entertainment"
+    ],
+    "genres": [
+     "Бойовики",
+     "Пригоди",
+     "Рольові ігри"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/213670/ss_0c331dee16e7b6b9fa6af4dd06c413d72c4b4764.1920x1080.jpg?t=1777994062",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/213670/ss_0b8823375d6ecb0969df1e79bf0beee6f1faebdc.1920x1080.jpg?t=1777994062",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/213670/ss_4ab97a060a8ef4fc5a1175aa195dcc9d42cbe171.1920x1080.jpg?t=1777994062",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/213670/ss_4e2b4143153bbd4c066053d6fbc5890b911c2e62.1920x1080.jpg?t=1777994062",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/213670/ss_c852efabbcfdebd89c7c8974b3cc732593130a58.1920x1080.jpg?t=1777994062",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/213670/ss_e22c4284966787dbd51ca513dfe57964cf3ceaad.1920x1080.jpg?t=1777994062"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/213670/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/213670/header.jpg?t=1777994062"
+    ],
+    "ends_at": 1799085600,
     "kind": "good",
-    "coop": null
+    "coop": []
    },
-   "t": 1797618243
+   "description": "Це рольова пригодницька гра від Obsidian Entertainment за мотивами мультсеріалу South Park про епічну битву школярів за володіння магічною гілкою істини.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
   },
-  "206190": {
+  "116": {
    "deal": {
     "appid": 206190,
     "name": "Gunpoint",
     "discount": 80,
     "review_percent": 97,
     "reviews": 8249,
-    "old_price": "",
-    "new_price": "",
+    "old_price": "169",
+    "new_price": "33",
     "currency_sign": "₴",
-    "description": "",
+    "description": "Gunpoint is a stealth puzzle game that lets you rewire its levels to trick people. You play a freelance spy who takes jobs from his clients to break into high security buildings and steal sensitive data.",
     "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
+    "developers": [
+     "Suspicious Developments"
+    ],
+    "genres": [
+     "Бойовики",
+     "Інді",
+     "Стратегії"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/206190/ss_74d9eee2fe86c3d269940349d767509706a52742.1920x1080.jpg?t=1777562335",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/206190/ss_2db94252598e718261d7dd2b81c5dd3724a44fcf.1920x1080.jpg?t=1777562335",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/206190/ss_242ae07b6d1da6c7a75823d63fae55dae8db7724.1920x1080.jpg?t=1777562335",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/206190/ss_1f31860f722401d5a8205735686dd1b0df6d7270.1920x1080.jpg?t=1777562335",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/206190/ss_52ef40b4f5f1c02e3e2479085225a856f96b06cc.1920x1080.jpg?t=1777562335",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/206190/ss_f277218e161d82e42a0c94050ac2cf369afa09f0.1920x1080.jpg?t=1777562335"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/206190/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/206190/header.jpg?t=1777562335"
+    ],
+    "ends_at": 1799085600,
     "kind": "good",
-    "coop": null
+    "coop": []
    },
-   "t": 1797618243
+   "description": "Це стелс-головоломка від Suspicious Developments, де ви граєте за шпигуна-найманця, який перепросовує електричні схеми будівель, щоб проникати на охоронювані об'єкти та красти секретні дані.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
   },
-  "40970": {
+  "117": {
    "deal": {
     "appid": 40970,
     "name": "Stronghold Crusader HD (2012)",
     "discount": 80,
     "review_percent": 97,
     "reviews": 6309,
-    "old_price": "",
-    "new_price": "",
+    "old_price": "169",
+    "new_price": "33",
     "currency_sign": "₴",
-    "description": "",
+    "description": "The highly anticipated sequel to the best-selling Stronghold, Stronghold Crusader HD throws you into historic battles and castle sieges from the Crusades with fiendish AI opponents, new units, 4 historical campaigns and over 100 unique skirmish missions.",
     "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
+    "developers": [
+     "Firefly Studios"
+    ],
+    "genres": [
+     "Симулятори",
+     "Стратегії"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/40970/ss_b2da292b97471df65e7db87ef15b84ae53799be0.1920x1080.jpg?t=1776692098",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/40970/ss_9b06199ee9165fff5cb5fe682c2cbb41016afaaf.1920x1080.jpg?t=1776692098",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/40970/ss_85a9e4eea5b61ffa0adbfcb434c98aa7fc9361ce.1920x1080.jpg?t=1776692098",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/40970/ss_1697adcf07a1465bf520d2d233e57bdcd18fe141.1920x1080.jpg?t=1776692098",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/40970/ss_b95e9d4f017ce31d28ec039f7e6037da1287a21c.1920x1080.jpg?t=1776692098",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/40970/ss_a655b85dd498087bc8046a5fa7354fe4776926bc.1920x1080.jpg?t=1776692098",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/40970/ss_113924ca3cf2efe3f73e6fd063b6dcfe31c3b747.1920x1080.jpg?t=1776692098",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/40970/ss_01e0ece09e821c950ba96a5697d930dbb29592ef.1920x1080.jpg?t=1776692098",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/40970/ss_3cda520522fc823eddd219d75ff4fd6f0ac641c6.1920x1080.jpg?t=1776692098",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/40970/ss_1f310aeb2dded83e0fa684a3282d87a1fdf5a6bd.1920x1080.jpg?t=1776692098",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/40970/ss_816cbc1c3b1422fc0c14f9ec1997503c92a24935.1920x1080.jpg?t=1776692098",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/40970/ss_4f5f4a1d7289b95ceaa4e820d8d863f94189ea64.1920x1080.jpg?t=1776692098"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/40970/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/40970/header.jpg?t=1776692098"
+    ],
+    "ends_at": 1799085600,
     "kind": "good",
-    "coop": null
+    "coop": []
    },
-   "t": 1797618243
-  },
+   "description": "Це історична стратегія та симулятор від Firefly Studios про середньовічні облоги замків та битви часів хрестових походів із новими завданнями, кампаніями та штучним інтелектом.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
+  }
+ },
+ "commands_set": 2,
+ "queue": {
   "337340": {
    "deal": {
     "appid": 337340,
@@ -5173,5 +5238,5 @@
    "discount": 40
   }
  },
- "last_flush": 1797622022
+ "last_flush": 1797629532
 }
