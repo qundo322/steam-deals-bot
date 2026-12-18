@@ -3912,248 +3912,6 @@
  },
  "commands_set": 2,
  "queue": {
-  "288160": {
-   "deal": {
-    "appid": 288160,
-    "name": "The Room",
-    "discount": 81,
-    "review_percent": 97,
-    "reviews": 14615,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good",
-    "coop": null
-   },
-   "t": 1797531386
-  },
-  "3480": {
-   "deal": {
-    "appid": 3480,
-    "name": "Peggle Deluxe",
-    "discount": 81,
-    "review_percent": 97,
-    "reviews": 11307,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good",
-    "coop": null
-   },
-   "t": 1797531386
-  },
-  "425580": {
-   "deal": {
-    "appid": 425580,
-    "name": "The Room Two",
-    "discount": 81,
-    "review_percent": 97,
-    "reviews": 10480,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good",
-    "coop": null
-   },
-   "t": 1797531386
-  },
-  "213670": {
-   "deal": {
-    "appid": 213670,
-    "name": "South Park™: The Stick of Truth™",
-    "discount": 75,
-    "review_percent": 97,
-    "reviews": 31394,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good",
-    "coop": null
-   },
-   "t": 1797531386
-  },
-  "206190": {
-   "deal": {
-    "appid": 206190,
-    "name": "Gunpoint",
-    "discount": 80,
-    "review_percent": 97,
-    "reviews": 8247,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good",
-    "coop": null
-   },
-   "t": 1797531386
-  },
-  "40970": {
-   "deal": {
-    "appid": 40970,
-    "name": "Stronghold Crusader HD (2012)",
-    "discount": 80,
-    "review_percent": 97,
-    "reviews": 6308,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good",
-    "coop": null
-   },
-   "t": 1797531386
-  },
-  "337340": {
-   "deal": {
-    "appid": 337340,
-    "name": "Finding Paradise",
-    "discount": 80,
-    "review_percent": 98,
-    "reviews": 5099,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good",
-    "coop": null
-   },
-   "t": 1797531386
-  },
-  "221640": {
-   "deal": {
-    "appid": 221640,
-    "name": "Super Hexagon",
-    "discount": 76,
-    "review_percent": 97,
-    "reviews": 12221,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good",
-    "coop": null
-   },
-   "t": 1797531386
-  },
-  "238460": {
-   "deal": {
-    "appid": 238460,
-    "name": "BattleBlock Theater®",
-    "discount": 70,
-    "review_percent": 97,
-    "reviews": 23777,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good",
-    "coop": null
-   },
-   "t": 1797531386
-  },
-  "557600": {
-   "deal": {
-    "appid": 557600,
-    "name": "Gorogoa",
-    "discount": 75,
-    "review_percent": 95,
-    "reviews": 5685,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good",
-    "coop": null
-   },
-   "t": 1797531386
-  },
-  "412830": {
-   "deal": {
-    "appid": 412830,
-    "name": "STEINS;GATE",
-    "discount": 75,
-    "review_percent": 95,
-    "reviews": 5639,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good",
-    "coop": null
-   },
-   "t": 1797531386
-  },
   "206440": {
    "deal": {
     "appid": 206440,
@@ -4889,72 +4647,72 @@
    "discount": 75
   },
   "288160": {
-   "t": 1797531386,
+   "t": 1797617925,
    "kind": "good",
    "discount": 81
   },
   "3480": {
-   "t": 1797531386,
+   "t": 1797617925,
    "kind": "good",
    "discount": 81
   },
   "425580": {
-   "t": 1797531386,
+   "t": 1797617925,
    "kind": "good",
    "discount": 81
   },
   "213670": {
-   "t": 1797531386,
+   "t": 1797617925,
    "kind": "good",
    "discount": 75
   },
   "206190": {
-   "t": 1797531386,
+   "t": 1797617925,
    "kind": "good",
    "discount": 80
   },
   "960090": {
-   "t": 1797531386,
+   "t": 1797617925,
    "kind": "good",
    "discount": 65
   },
   "40970": {
-   "t": 1797531386,
+   "t": 1797617925,
    "kind": "good",
    "discount": 80
   },
   "337340": {
-   "t": 1797531386,
+   "t": 1797617925,
    "kind": "good",
    "discount": 80
   },
   "221640": {
-   "t": 1797531386,
+   "t": 1797617925,
    "kind": "good",
    "discount": 76
   },
   "508440": {
-   "t": 1797531386,
+   "t": 1797617925,
    "kind": "good",
    "discount": 66
   },
   "238460": {
-   "t": 1797531386,
+   "t": 1797617925,
    "kind": "good",
    "discount": 70
   },
   "557600": {
-   "t": 1797531386,
+   "t": 1797617925,
    "kind": "good",
    "discount": 75
   },
   "412830": {
-   "t": 1797531386,
+   "t": 1797617925,
    "kind": "good",
    "discount": 75
   },
   "519860": {
-   "t": 1797531386,
+   "t": 1797617925,
    "kind": "good",
    "discount": 67
   },
