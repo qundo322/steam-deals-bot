@@ -3752,54 +3752,166 @@
    "note": null,
    "shot_idx": 0,
    "cover_idx": 0
-  }
- },
- "commands_set": 2,
- "queue": {
-  "274190": {
+  },
+  "109": {
+   "deal": {
+    "appid": 504230,
+    "name": "Celeste",
+    "discount": 75,
+    "review_percent": 97,
+    "reviews": 63685,
+    "old_price": "389",
+    "new_price": "97",
+    "currency_sign": "₴",
+    "description": "Help Madeline survive her inner demons on her journey to the top of Celeste Mountain, in this super-tight platformer from the creators of TowerFall. Brave hundreds of hand-crafted challenges, uncover devious secrets, and piece together the mystery of the mountain.",
+    "description_lang_ok": false,
+    "developers": [
+     "Maddy Makes Games Inc.",
+     "Extremely OK Games, Ltd."
+    ],
+    "genres": [
+     "Бойовики",
+     "Пригоди",
+     "Інді"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504230/ss_1ad297c2044cdcf450ee83e56350cafb590da755.1920x1080.jpg?t=1714089525",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504230/ss_03bfe6bd5ddac7f747c8d2aa1a4f82cfd53c6dcb.1920x1080.jpg?t=1714089525",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504230/ss_4b0f0222341b64a37114033aca9994551f27c161.1920x1080.jpg?t=1714089525",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504230/ss_1012b11ad364ad6c138a25a654108de28de56c5f.1920x1080.jpg?t=1714089525",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504230/ss_832ef0f27c3d6efdaa4b5d1cc896dce0999bc9e8.1920x1080.jpg?t=1714089525",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504230/ss_1098b655a622720cfd549b104736a4eca8948100.1920x1080.jpg?t=1714089525",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504230/ss_0eab901ec5c364aa18225fa608ff9cbcc1f432bf.1920x1080.jpg?t=1714089525",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504230/ss_3140f6f87aa74c20e142c36d74691f930eda88d5.1920x1080.jpg?t=1714089525",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504230/ss_e0159d08620e917e632788c960d9593e5e7f431c.1920x1080.jpg?t=1714089525",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504230/ss_152d7e5459c7d6d676ab837abe4355907757ae2d.1920x1080.jpg?t=1714089525",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504230/ss_726b2d2cd47cfd785c1aed73d65509037c822495.1920x1080.jpg?t=1714089525",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504230/ss_a110fe2f50c5828af4b1ff4e7c1ca773a1a7e5aa.1920x1080.jpg?t=1714089525"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504230/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504230/header.jpg?t=1714089525"
+    ],
+    "ends_at": 1799085600,
+    "kind": "good",
+    "coop": []
+   },
+   "description": "Це складна пригодницька незалежна гра Celeste від студії Maddy Makes Games про подорож героїні до вершини гори та боротьбу з її внутрішніми демонами через сотні випробувань.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
+  },
+  "110": {
    "deal": {
     "appid": 274190,
     "name": "Broforce",
     "discount": 80,
     "review_percent": 96,
     "reviews": 20605,
-    "old_price": "",
-    "new_price": "",
+    "old_price": "325",
+    "new_price": "65",
     "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
+    "description": "Broforce — динамічна ода свободі в форматі шутерного сайд-скроллера, де ви будете керувати не дуже багатою, але дуже військовою організацією, що вирішує справи виключно за допомогою надмірної сили.",
+    "description_lang_ok": true,
+    "developers": [
+     "Free Lives"
+    ],
+    "genres": [
+     "Бойовики",
+     "Пригоди",
+     "Казуальні ігри",
+     "Інді"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/274190/ss_b77d3d5ba767df4b2d58017804331e90a7ae4eaa.1920x1080.jpg?t=1764247760",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/274190/ss_700cda119dab1d0333b8d91771cf216ac7f8cafa.1920x1080.jpg?t=1764247760",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/274190/ss_bda2885ff80a5e383e287270680b0d9d420685ef.1920x1080.jpg?t=1764247760",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/274190/ss_c1963fe76c883f40f8d0c53827dd0c194a9a4a6e.1920x1080.jpg?t=1764247760",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/274190/ss_973dd48d209d4e457ff5845c8067e675f554edd5.1920x1080.jpg?t=1764247760",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/274190/ss_d11ef17ce48cea603c0305029e7c4b5c4be70a27.1920x1080.jpg?t=1764247760",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/274190/ss_85875cdc49ba2afdc817ee9e4c49adacd292f027.1920x1080.jpg?t=1764247760",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/274190/ss_15ff1ae65eed272efe2a0435690457e5f93aaced.1920x1080.jpg?t=1764247760",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/274190/ss_dd03107478a9382d5e42a12fe4e5ca0ac80c4894.1920x1080.jpg?t=1764247760",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/274190/ss_a4e9a00a1bd4e845ee7178c9a7a4ffb14aaf3754.1920x1080.jpg?t=1764247760",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/274190/ss_2d145cc12afeee1658682aea97ce171ab634d940.1920x1080.jpg?t=1764247760",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/274190/ss_9e761b35f973ca49605bace34600209750204dea.1920x1080.jpg?t=1764247760",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/274190/ss_ad7be0831ee576da785a978793a367b8ea1b8a97.1920x1080.jpg?t=1764247760",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/274190/ss_dcc64d11204c51dd6a5e99a37abf6cfa47a41459.1920x1080.jpg?t=1764247760",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/274190/ss_b692bd79c78cbf2a34da3efc0153757ff9947107.1920x1080.jpg?t=1764247760",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/274190/ss_b91bfab4c51bca0027fcc4ab64f399056c81baba.1920x1080.jpg?t=1764247760",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/274190/ss_6251732e2da9375775452863b8b8de763da7a7c9.1920x1080.jpg?t=1764247760",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/274190/ss_c355659fdddd8d68cc96b007d0ad9ec1132403d2.1920x1080.jpg?t=1764247760",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/274190/ss_a30daf8cb3a73b19293462f86cf2b7069dec8138.1920x1080.jpg?t=1764247760",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/274190/ss_9e8d6571aed031a2aa7bdd0e772abee62e686a9b.1920x1080.jpg?t=1764247760"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/274190/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/274190/header.jpg?t=1764247760"
+    ],
+    "ends_at": 1799085600,
     "kind": "good",
-    "coop": null
+    "coop": [
+     "онлайн",
+     "на одному екрані"
+    ]
    },
-   "t": 1797531064
+   "description": "Це динамічний бойовик від Free Lives про криваві пригоди підрозділу патріотів, які звільняють світ від зла за допомогою надмірної сили.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
   },
-  "546560": {
+  "111": {
    "deal": {
     "appid": 546560,
     "name": "Half-Life: Alyx",
     "discount": 75,
     "review_percent": 98,
     "reviews": 62160,
-    "old_price": "",
-    "new_price": "",
+    "old_price": "1400",
+    "new_price": "350",
     "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
+    "description": "﻿Half-Life: Alyx — це віртуально-реальне повернення Valve до серії Half-Life. Це історія майже безнадійної боротьби проти жорстокої чужинської раси комбінантів, дія якої відбувається між подіями Half-Life і Half-Life 2. Ви граєте за Алікс Венс і ви — останній шанс людства вижити.",
+    "description_lang_ok": true,
+    "developers": [
+     "Valve"
+    ],
+    "genres": [
+     "Бойовики",
+     "Пригоди"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/546560/ss_d61365e93f20ceb5a94a1e5b2811cf504cbfa303.1920x1080.jpg?t=1790202165",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/546560/ss_fe7066404a704aa20f7c6f251facb7aef2606bda.1920x1080.jpg?t=1790202165",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/546560/ss_6868ae1644628f857e7df4b72a00fdf506f79c7f.1920x1080.jpg?t=1790202165",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/546560/ss_4236773ab28112613bd7d4c6282331c861bc222a.1920x1080.jpg?t=1790202165",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/546560/ss_5d228b092e93ff148e6a998c33e751fb968cc956.1920x1080.jpg?t=1790202165",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/546560/ss_70fce3236bf252d3814f793744f648cbe35164e4.1920x1080.jpg?t=1790202165",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/546560/ss_fcc7a64234b8b26cac3d69dfc4779dd438582f15.1920x1080.jpg?t=1790202165",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/546560/ss_0360004603a7861cf6781d5449e641f916f1ee07.1920x1080.jpg?t=1790202165",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/546560/ss_e5152f19710aaa91c4a4ab161785af3e1f8d850d.1920x1080.jpg?t=1790202165",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/546560/ss_ac80dfaacaade35a1da835dadd52ab420607603b.1920x1080.jpg?t=1790202165",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/546560/ss_ddc667aa2687543c0baa1a63c6bdb5fa59e0617e.1920x1080.jpg?t=1790202165",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/546560/ss_4912f4c3d259a472e9898f0a7b1f819a533d2c1e.1920x1080.jpg?t=1790202165"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/546560/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/546560/header.jpg?t=1790202165"
+    ],
+    "ends_at": 1799085600,
     "kind": "good",
-    "coop": null
+    "coop": []
    },
-   "t": 1797531064
-  },
+   "description": "Це пригодницький бойовик у віртуальній реальності від Valve про відчайдушну боротьбу Алікс Венс проти чужинців задля порятунку людства.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
+  }
+ },
+ "commands_set": 2,
+ "queue": {
   "500": {
    "deal": {
     "appid": 500,
@@ -3909,28 +4021,6 @@
     "coop": null
    },
    "t": 1797531064
-  },
-  "504230": {
-   "deal": {
-    "appid": 504230,
-    "name": "Celeste",
-    "discount": 75,
-    "review_percent": 97,
-    "reviews": 63685,
-    "old_price": "",
-    "new_price": "",
-    "currency_sign": "₴",
-    "description": "",
-    "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
-    "kind": "good",
-    "coop": null
-   },
-   "t": 1797531386
   },
   "288160": {
    "deal": {
@@ -5374,5 +5464,5 @@
    "discount": 60
   }
  },
- "last_flush": 1797607527
+ "last_flush": 1797614752
 }
