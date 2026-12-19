@@ -4584,55 +4584,103 @@
    "note": null,
    "shot_idx": 0,
    "cover_idx": 0
-  }
- },
- "commands_set": 2,
- "queue": {
-  "1567800": {
+  },
+  "127": {
    "deal": {
     "appid": 1567800,
     "name": "星空列车与白的旅行",
     "discount": 70,
     "review_percent": 98,
     "reviews": 6072,
-    "old_price": "",
-    "new_price": "",
+    "old_price": "279",
+    "new_price": "83",
     "currency_sign": "₴",
-    "description": "",
+    "description": "The train you took, piercing the night sky and galloping under the stars, was refreshing-it was really a great value trip. In the solo journey under the refreshing night breeze, I met casual passengers and the loving and loving flight attendants.",
     "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
+    "developers": [
+     "しらたまこ"
+    ],
+    "genres": [
+     "Пригоди"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1567800/ss_0a867988459c958759b309d3ae3f8e2b08c492a7.1920x1080.jpg?t=1636464184",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1567800/ss_ad089bbbd3d0772108b49957aa9741b572709680.1920x1080.jpg?t=1636464184",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1567800/ss_50e787c76248031ad02856e0c01f4aa62fe4ad77.1920x1080.jpg?t=1636464184",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1567800/ss_76102ca0e3086cd74392505a7ed86f5028518ed3.1920x1080.jpg?t=1636464184",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1567800/ss_63476b6978b052819108d9fd6e22fb67b6012798.1920x1080.jpg?t=1636464184",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1567800/ss_b4ab1913fb3fa4dfc25ad22f7f88152e55280894.1920x1080.jpg?t=1636464184",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1567800/ss_1832aeb2724f195f7437fa41d32ac56b204ba4a4.1920x1080.jpg?t=1636464184",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1567800/ss_ae3665438cffe4eb77788f9b097c6b6a89dc0bda.1920x1080.jpg?t=1636464184"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1567800/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1567800/header.jpg?t=1636464184"
+    ],
+    "ends_at": 1799085600,
     "kind": "good",
-    "coop": null
+    "coop": []
    },
-   "t": 1797618558
+   "description": "Це пригодницька гра 星空列车与白的旅行 від студії しらたまこ про захопливу та незабутню мандрівку нічним потягом під зоряним небом у компанії випадкових пасажирів і турботливих провідників.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
   },
-  "850190": {
+  "128": {
    "deal": {
     "appid": 850190,
     "name": "Goat Simulator 3",
     "discount": 70,
     "review_percent": 97,
     "reviews": 6068,
-    "old_price": "",
-    "new_price": "",
+    "old_price": "600",
+    "new_price": "180",
     "currency_sign": "₴",
-    "description": "",
+    "description": "Pilgor's baaack! Gather your herd and venture forth into Goat Simulator 3; an all-new (at least on Steam), totally realistic, sandbox farmyard experience. Invite up to three friends in local or online co-op, create carnage as a team, or compete in mini-games and then not be friends anymore.",
     "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
+    "developers": [
+     "Coffee Stain North"
+    ],
+    "genres": [
+     "Пригоди",
+     "Казуальні ігри",
+     "Симулятори"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/850190/ss_88ddec97bc688866e9f721bfec70ba789d1b24b2.1920x1080.jpg?t=1796632203",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/850190/ss_62ea64e6444e595117eb355d6a7b76c7c131246a.1920x1080.jpg?t=1796632203",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/850190/ss_712025982bb09e2e6cf5c5d4387f5e20681d573e.1920x1080.jpg?t=1796632203",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/850190/ss_bf05315e3aa4cd4867a579b1d367acfd6c235360.1920x1080.jpg?t=1796632203",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/850190/ss_8ed77ea3b650d72f9030114cbc2e5b39db03a537.1920x1080.jpg?t=1796632203",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/850190/ss_7839c98e47cb2131773b04f41766d7fe739f5246.1920x1080.jpg?t=1796632203",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/850190/ss_a5723d74f01b811658ef06b900987b8a22ac43d3.1920x1080.jpg?t=1796632203",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/850190/ss_749151bc7ed0b043a6f7d1131c43d447ea72232c.1920x1080.jpg?t=1796632203",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/850190/ss_d90b4fd7b2fbd3aed93fa3bb2009547c2492dbb5.1920x1080.jpg?t=1796632203",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/850190/ss_357b358dc4dec78e4d40c6ea46b820e0e813469a.1920x1080.jpg?t=1796632203",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/850190/ss_7f051216a0ab6a82f6da27267a1e46a398de92b3.1920x1080.jpg?t=1796632203",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/850190/ss_d191ba936d7e237524b0e8686a567e57b47a9d3f.1920x1080.jpg?t=1796632203"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/850190/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/850190/8d86157e7fb48b963d95879e81b97ff9f7b619d5/header.jpg?t=1796632203"
+    ],
+    "ends_at": 1799085600,
     "kind": "good",
-    "coop": null
+    "coop": [
+     "онлайн",
+     "на одному екрані"
+    ]
    },
-   "t": 1797618874
+   "description": "Це божевільний симулятор виживання та пригод у пісочниці від Coffee Stain North під назвою Goat Simulator 3 із кооперативним режимом для чотирьох гравців.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
   }
  },
+ "commands_set": 2,
+ "queue": {},
  "cache": {
   "636480": {
    "t": 1797530737,
@@ -5460,5 +5508,5 @@
    "discount": 40
   }
  },
- "last_flush": 1797651620
+ "last_flush": 1797658885
 }
