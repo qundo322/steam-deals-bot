@@ -4449,76 +4449,145 @@
    "note": null,
    "shot_idx": 0,
    "cover_idx": 0
-  }
- },
- "commands_set": 2,
- "queue": {
-  "412830": {
+  },
+  "124": {
    "deal": {
     "appid": 412830,
     "name": "STEINS;GATE",
     "discount": 75,
     "review_percent": 95,
     "reviews": 5639,
-    "old_price": "",
-    "new_price": "",
+    "old_price": "379",
+    "new_price": "94",
     "currency_sign": "₴",
-    "description": "",
+    "description": "Developed by 5pb. and Nitroplus, STEINS;GATE was awarded Famitsu magazine's coveted annual Game of Excellence award and was voted one of the most emotionally charged “tear-inducing games” ever made, in a Famitsu poll.　It is a gripping and moving Visual Novel, which has already spawned manga and anime adaptations.",
     "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
+    "developers": [
+     "MAGES. Inc."
+    ],
+    "genres": [
+     "Пригоди"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/412830/ss_48523dbba66bc7ea79c8bc46eabaee6190e005e9.1920x1080.jpg?t=1715703398",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/412830/ss_56d0a07b2ca57c72eb9c74ca918d49e3cf7a06a6.1920x1080.jpg?t=1715703398",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/412830/ss_18e33276a72437c7728c969fe079e7bda6b7fb08.1920x1080.jpg?t=1715703398",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/412830/ss_2335b7b8d7b5adc666e38443468b4c73ae69e9a3.1920x1080.jpg?t=1715703398",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/412830/ss_a01b4d237570d27a8495a8f96acf55875ddb8ee2.1920x1080.jpg?t=1715703398",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/412830/ss_afae64b9c54cb5c41e61f70a7819d6ddca7d9ef6.1920x1080.jpg?t=1715703398"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/412830/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/412830/header.jpg?t=1715703398"
+    ],
+    "ends_at": 1799085600,
     "kind": "good",
-    "coop": null
+    "coop": []
    },
-   "t": 1797618243
+   "description": "Це захоплива пригодницька гра STEINS;GATE від MAGES. Inc. про подорожі у часі, яка вражає емоційним сюжетним дійством та заслужила визнання критиків і шанувальників у всьому світі.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
   },
-  "362680": {
+  "125": {
    "deal": {
     "appid": 362680,
     "name": "Fran Bow",
     "discount": 70,
     "review_percent": 96,
     "reviews": 8639,
-    "old_price": "",
-    "new_price": "",
+    "old_price": "229",
+    "new_price": "68",
     "currency_sign": "₴",
-    "description": "",
+    "description": "Fran Bow is a creepy adventure game that tells the story of Fran, a young girl struggling with a mental disorder and an unfair destiny.",
     "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
+    "developers": [
+     "Killmonday Games AB"
+    ],
+    "genres": [
+     "Пригоди",
+     "Інді"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/362680/ss_bcdd843d50cea0d8f6ba4d1eb9b1a4006a2dbc9a.1920x1080.jpg?t=1693287362",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/362680/ss_a4b9506830322508c19cd4ce4bd4b9138a5f3bad.1920x1080.jpg?t=1693287362",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/362680/ss_f4af39c785aab532d4afeb07d6cdc6c3834373fe.1920x1080.jpg?t=1693287362",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/362680/ss_987bf12caa85a82380293c2036c828bf42fdeec7.1920x1080.jpg?t=1693287362",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/362680/ss_ed7e5ae7e60a9a24f1ce3b2494e107d6b09e5b81.1920x1080.jpg?t=1693287362",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/362680/ss_164729ca8a6148387211cf8e1577628d90e6089a.1920x1080.jpg?t=1693287362",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/362680/ss_aa59c6a08df075002dd7220fd7d2da74f5486cdd.1920x1080.jpg?t=1693287362",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/362680/ss_762db2e92116aff3b712629c71a633261a621d90.1920x1080.jpg?t=1693287362",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/362680/ss_6566a2e3a25b5748b9dc47e5fcad216092705abb.1920x1080.jpg?t=1693287362",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/362680/ss_9070c3d160abbd991e595ed6fabb4188f170fc9d.1920x1080.jpg?t=1693287362",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/362680/ss_c6cbe6682c8503edcb6bcaa5d15729fd0554cccd.1920x1080.jpg?t=1693287362",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/362680/ss_8a536ec287adb789bbe756f100b2378a5a1622b8.1920x1080.jpg?t=1693287362",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/362680/ss_0fb09602a75160c862ad5a3b6b3718785a8498c4.1920x1080.jpg?t=1693287362",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/362680/ss_0ace1ed7833b59edc5a5967953054d9ce0d49543.1920x1080.jpg?t=1693287362",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/362680/ss_5012e2fad0d3730370ec31c617de0afac9cc5a6c.1920x1080.jpg?t=1693287362"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/362680/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/362680/header.jpg?t=1693287362"
+    ],
+    "ends_at": 1799085600,
     "kind": "good",
-    "coop": null
+    "coop": []
    },
-   "t": 1797618558
+   "description": "Це психологічна пригодницька гра від студії Killmonday Games AB про дівчинку Фран, яка бореться з розладом психіки та важкою долею у моторошному світі.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
   },
-  "1059990": {
+  "126": {
    "deal": {
     "appid": 1059990,
     "name": "Trombone Champ",
     "discount": 70,
     "review_percent": 98,
     "reviews": 7207,
-    "old_price": "",
-    "new_price": "",
+    "old_price": "229",
+    "new_price": "68",
     "currency_sign": "₴",
-    "description": "",
+    "description": "Honk, blow, & toot your way through over 60 songs, collect all 50 unique Tromboner Cards, and uncover the mysteries of the Trombiverse. Do you have what it takes to become the true Trombone Champ?",
     "description_lang_ok": false,
-    "developers": [],
-    "genres": [],
-    "screenshots": [],
-    "covers": [],
-    "ends_at": null,
+    "developers": [
+     "Holy Wow Studios LLC"
+    ],
+    "genres": [
+     "Казуальні ігри",
+     "Інді"
+    ],
+    "screenshots": [
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1059990/bf0ad6ced4e98415f9db9fab9f354f447bbbf68c/ss_bf0ad6ced4e98415f9db9fab9f354f447bbbf68c.1920x1080.jpg?t=1789361594",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1059990/8df015cc7f9147d8785709bd96f8f20e077765d1/ss_8df015cc7f9147d8785709bd96f8f20e077765d1.1920x1080.jpg?t=1789361594",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1059990/5d853a70d97d4ff7dbd3c1a44691f9067415394b/ss_5d853a70d97d4ff7dbd3c1a44691f9067415394b.1920x1080.jpg?t=1789361594",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1059990/e8d75c3143d9b18734fc09c432291d0d362cad16/ss_e8d75c3143d9b18734fc09c432291d0d362cad16.1920x1080.jpg?t=1789361594",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1059990/1262ddd47797bf2c138406e64be2486bd52f9ae5/ss_1262ddd47797bf2c138406e64be2486bd52f9ae5.1920x1080.jpg?t=1789361594",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1059990/9a01ffea804d34e965026c0fc902eaf7d8f80679/ss_9a01ffea804d34e965026c0fc902eaf7d8f80679.1920x1080.jpg?t=1789361594",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1059990/0f792628ff91174ac723d7533cf18a7d082f2653/ss_0f792628ff91174ac723d7533cf18a7d082f2653.1920x1080.jpg?t=1789361594",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1059990/4fa992a70813aa2d42eb57e4e53220a7516e1009/ss_4fa992a70813aa2d42eb57e4e53220a7516e1009.1920x1080.jpg?t=1789361594",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1059990/473d352c17e8ea3409d310ba9a77353d7f6f685d/ss_473d352c17e8ea3409d310ba9a77353d7f6f685d.1920x1080.jpg?t=1789361594",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1059990/f6ba9d4b1c6d4d3a3bad6296abceb85a0d11db03/ss_f6ba9d4b1c6d4d3a3bad6296abceb85a0d11db03.1920x1080.jpg?t=1789361594"
+    ],
+    "covers": [
+     "hero_logo",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1059990/capsule_616x353.jpg",
+     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1059990/header.jpg?t=1789361594"
+    ],
+    "ends_at": 1799085600,
     "kind": "good",
-    "coop": null
+    "coop": []
    },
-   "t": 1797618558
-  },
+   "description": "Це незалежна музична гра від Holy Wow Studios LLC про віртуозне виконання мелодій на тромбоні, колекціонування карток та розкриття таємниць музичного всесвіту.",
+   "note": null,
+   "shot_idx": 0,
+   "cover_idx": 0
+  }
+ },
+ "commands_set": 2,
+ "queue": {
   "1567800": {
    "deal": {
     "appid": 1567800,
@@ -5391,5 +5460,5 @@
    "discount": 40
   }
  },
- "last_flush": 1797644265
+ "last_flush": 1797651620
 }
